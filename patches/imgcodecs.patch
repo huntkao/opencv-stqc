@@ -1,0 +1,197 @@
+diff --git a/modules/imgcodecs/src/grfmt_bmp.cpp b/modules/imgcodecs/src/grfmt_bmp.cpp
+index 880a8cd..32f04da 100644
+--- a/modules/imgcodecs/src/grfmt_bmp.cpp
++++ b/modules/imgcodecs/src/grfmt_bmp.cpp
+@@ -46,7 +46,7 @@
+ namespace cv
+ {
+ 
+-static const char* fmtSignBmp = "BM";
++static const char fmtSignBmp[] = "BM";
+ 
+ /************************ BMP decoder *****************************/
+ 
+@@ -58,6 +58,7 @@ BmpDecoder::BmpDecoder()
+     m_origin = ORIGIN_TL;
+     m_bpp = 0;
+     m_rle_code = BMP_RGB;
++    memset(m_palette, 0, sizeof(m_palette));
+ }
+ 
+ 
+@@ -547,7 +548,7 @@ bool  BmpEncoder::write( const Mat& img, const std::vector<int>& )
+         m_buf->reserve( alignSize(fileSize + 16, 256) );
+ 
+     // write signature 'BM'
+-    strm.putBytes( fmtSignBmp, (int)strlen(fmtSignBmp) );
++    strm.putBytes( fmtSignBmp, (int)(sizeof(fmtSignBmp) - 1) );
+ 
+     // write file header
+     strm.putDWord( validateToInt(fileSize) ); // file size
+diff --git a/modules/imgcodecs/src/grfmt_gdal.cpp b/modules/imgcodecs/src/grfmt_gdal.cpp
+index 17581b5..9061c55 100644
+--- a/modules/imgcodecs/src/grfmt_gdal.cpp
++++ b/modules/imgcodecs/src/grfmt_gdal.cpp
+@@ -148,6 +148,7 @@ GdalDecoder::GdalDecoder(){
+ 
+     m_driver = NULL;
+     m_dataset = NULL;
++    hasColorTable = false;
+ }
+ 
+ /**
+@@ -316,6 +317,7 @@ void write_ctable_pixel( const double& pixelValue,
+ 
+     if( gdalColorTable == NULL ){
+        write_pixel( pixelValue, gdalType, 1, image, y, x, c );
++       return;
+     }
+ 
+     // if we are Grayscale, then do a straight conversion
+diff --git a/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp b/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp
+index 149b34c..6d2c028 100644
+--- a/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp
++++ b/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp
+@@ -84,7 +84,7 @@ public:
+ 
+     pointer operator->() const
+     {
+-        return &(operator*());
++        return ptr_;
+     }
+ 
+     reference operator[](difference_type n) const
+diff --git a/modules/imgcodecs/src/grfmt_pam.cpp b/modules/imgcodecs/src/grfmt_pam.cpp
+index 4db5950..b3d1fbe 100644
+--- a/modules/imgcodecs/src/grfmt_pam.cpp
++++ b/modules/imgcodecs/src/grfmt_pam.cpp
+@@ -687,16 +687,16 @@ bool PAMEncoder::write( const Mat& img, const std::vector<int>& params )
+ 
+     /* write header */
+     tmp = 0;
+-    tmp += sprintf( buffer, "P7\n");
+-    tmp += sprintf( buffer + tmp, "WIDTH %d\n", width);
+-    tmp += sprintf( buffer + tmp, "HEIGHT %d\n", height);
+-    tmp += sprintf( buffer + tmp, "DEPTH %d\n", img.channels());
+-    tmp += sprintf( buffer + tmp, "MAXVAL %d\n", (1 << img.elemSize1()*8) - 1);
++    tmp += snprintf( buffer,       bufsize,       "P7\n");
++    tmp += snprintf( buffer + tmp, bufsize - tmp, "WIDTH %d\n", width);
++    tmp += snprintf( buffer + tmp, bufsize - tmp, "HEIGHT %d\n", height);
++    tmp += snprintf( buffer + tmp, bufsize - tmp, "DEPTH %d\n", img.channels());
++    tmp += snprintf( buffer + tmp, bufsize - tmp, "MAXVAL %d\n", (1 << img.elemSize1()*8) - 1);
+     if (fmt)
+-        tmp += sprintf( buffer + tmp, "TUPLTYPE %s\n", fmt->name );
+-    sprintf( buffer + tmp, "ENDHDR\n" );
++        tmp += snprintf( buffer + tmp, bufsize - tmp, "TUPLTYPE %s\n", fmt->name );
++    tmp += snprintf( buffer + tmp, bufsize - tmp, "ENDHDR\n" );
+ 
+-    strm.putBytes( buffer, (int)strlen(buffer) );
++    strm.putBytes( buffer, tmp );
+     /* write data */
+     if (img.depth() == CV_8U)
+         strm.putBytes( data, stride*height );
+diff --git a/modules/imgcodecs/src/grfmt_pxm.cpp b/modules/imgcodecs/src/grfmt_pxm.cpp
+index c18ac7a..5c8f038 100644
+--- a/modules/imgcodecs/src/grfmt_pxm.cpp
++++ b/modules/imgcodecs/src/grfmt_pxm.cpp
+@@ -107,6 +107,7 @@ PxMDecoder::PxMDecoder()
+     m_bpp = 0;
+     m_binary = false;
+     m_maxval = 0;
++    memset(m_palette, 0, sizeof(m_palette));
+ }
+ 
+ 
+@@ -467,12 +468,12 @@ bool PxMEncoder::write(const Mat& img, const std::vector<int>& params)
+     const int code = ((mode == PXM_TYPE_PBM) ? 1 : (mode == PXM_TYPE_PGM) ? 2 : 3)
+          + (isBinary ? 3 : 0);
+ 
+-    int header_sz = sprintf(buffer, "P%c\n%d %d\n",
++    int header_sz = snprintf(buffer, bufferSize, "P%c\n%d %d\n",
+             (char)('0' + code), width, height);
+     CV_Assert(header_sz > 0);
+     if (mode != PXM_TYPE_PBM)
+     {
+-        int sz = sprintf(&buffer[header_sz], "%d\n", (1 << depth) - 1);
++        int sz = snprintf(&buffer[header_sz], bufferSize - header_sz, "%d\n", (1 << depth) - 1);
+         CV_Assert(sz > 0);
+         header_sz += sz;
+     }
+@@ -560,11 +561,11 @@ bool PxMEncoder::write(const Mat& img, const std::vector<int>& params)
+                     {
+                         for( x = 0; x < width*channels; x += channels )
+                         {
+-                            sprintf( ptr, "% 4d", data[x + 2] );
++                            snprintf( ptr, 5, "% 4d", data[x + 2] );
+                             ptr += 4;
+-                            sprintf( ptr, "% 4d", data[x + 1] );
++                            snprintf( ptr, 5, "% 4d", data[x + 1] );
+                             ptr += 4;
+-                            sprintf( ptr, "% 4d", data[x] );
++                            snprintf( ptr, 5, "% 4d", data[x] );
+                             ptr += 4;
+                             *ptr++ = ' ';
+                             *ptr++ = ' ';
+@@ -574,11 +575,11 @@ bool PxMEncoder::write(const Mat& img, const std::vector<int>& params)
+                     {
+                         for( x = 0; x < width*channels; x += channels )
+                         {
+-                            sprintf( ptr, "% 6d", ((const ushort *)data)[x + 2] );
++                            snprintf( ptr, 7, "% 6d", ((const ushort *)data)[x + 2] );
+                             ptr += 6;
+-                            sprintf( ptr, "% 6d", ((const ushort *)data)[x + 1] );
++                            snprintf( ptr, 7, "% 6d", ((const ushort *)data)[x + 1] );
+                             ptr += 6;
+-                            sprintf( ptr, "% 6d", ((const ushort *)data)[x] );
++                            snprintf( ptr, 7, "% 6d", ((const ushort *)data)[x] );
+                             ptr += 6;
+                             *ptr++ = ' ';
+                             *ptr++ = ' ';
+@@ -591,7 +592,7 @@ bool PxMEncoder::write(const Mat& img, const std::vector<int>& params)
+                     {
+                         for( x = 0; x < width; x++ )
+                         {
+-                            sprintf( ptr, "% 4d", data[x] );
++                            snprintf( ptr, 5, "% 4d", data[x] );
+                             ptr += 4;
+                         }
+                     }
+@@ -599,7 +600,7 @@ bool PxMEncoder::write(const Mat& img, const std::vector<int>& params)
+                     {
+                         for( x = 0; x < width; x++ )
+                         {
+-                            sprintf( ptr, "% 6d", ((const ushort *)data)[x] );
++                            snprintf( ptr, 7, "% 6d", ((const ushort *)data)[x] );
+                             ptr += 6;
+                         }
+                     }
+diff --git a/modules/imgcodecs/src/grfmt_sunras.cpp b/modules/imgcodecs/src/grfmt_sunras.cpp
+index 31c0286..9af7d34 100644
+--- a/modules/imgcodecs/src/grfmt_sunras.cpp
++++ b/modules/imgcodecs/src/grfmt_sunras.cpp
+@@ -48,7 +48,7 @@
+ namespace cv
+ {
+ 
+-static const char* fmtSignSunRas = "\x59\xA6\x6A\x95";
++static const char fmtSignSunRas[] = "\x59\xA6\x6A\x95";
+ 
+ /************************ Sun Raster reader *****************************/
+ 
+@@ -60,6 +60,7 @@ SunRasterDecoder::SunRasterDecoder()
+     m_encoding = RAS_STANDARD;
+     m_maptype = RMT_NONE;
+     m_maplength = 0;
++    memset(m_palette, 0, sizeof(m_palette));
+ }
+ 
+ 
+@@ -410,7 +411,7 @@ bool  SunRasterEncoder::write( const Mat& img, const std::vector<int>& )
+ 
+     if( strm.open(m_filename) )
+     {
+-        strm.putBytes( fmtSignSunRas, (int)strlen(fmtSignSunRas) );
++        strm.putBytes( fmtSignSunRas, (int)(sizeof(fmtSignSunRas) - 1) );
+         strm.putDWord( width );
+         strm.putDWord( height );
+         strm.putDWord( channels*8 );

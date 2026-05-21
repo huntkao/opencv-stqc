@@ -1,0 +1,507 @@
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:2:information:missingInclude:Include file: "common.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.hpp:4:information:missingInclude:Include file: "opencv2/opencv_modules.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.hpp:5:information:missingInclude:Include file: "opencv2/core.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.hpp:6:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:25:style:constParameterReference:Parameter 'v_kp' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:51:style:constParameterReference:Parameter 'v_dm' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/perf_precomp.hpp:4:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/perf_precomp.hpp:5:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/opencl/perf_brute_force_matcher.cpp:47:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/opencl/perf_brute_force_matcher.cpp:73:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If OCL_TEST_CYCLE is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/opencl/perf_feature2d.cpp:2:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/perf_feature2d.hpp:30:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/perf/perf_batchDistance.cpp:7:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:46:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:47:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:49:information:missingInclude:Include file: "opencv2/core/utility.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:50:information:missingInclude:Include file: "opencv2/core/private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:51:information:missingInclude:Include file: "opencv2/core/ocl.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/precomp.hpp:52:information:missingInclude:Include file: "opencv2/core/hal/hal.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/affine_feature.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7791:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7792:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7796:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7797:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7801:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7802:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7807:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7808:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:8153:style:redundantAssignment:Variable 'nmsFlags[curr_idx]' is assigned an expression that holds the same value.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:54:information:checkLevelNormal:Limiting ValueFlow analysis in function 'AGAST_5_8' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:817:information:checkLevelNormal:Limiting ValueFlow analysis in function 'AGAST_7_12d' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:3262:information:checkLevelNormal:Limiting ValueFlow analysis in function 'AGAST_7_12s' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:5343:information:checkLevelNormal:Limiting ValueFlow analysis in function 'OAST_9_16' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:5354:style:variableScope:The scope of the variable 'x' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9805:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9808:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9811:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9815:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9821:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9384:style:variableScope:The scope of the variable 'offset' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9410:style:variableScope:The scope of the variable 'result' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9379:style:constParameter:Parameter 'pixel_' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:97:information:checkLevelNormal:Limiting ValueFlow analysis in function 'agast_cornerScore < AgastFeatureDetector :: OAST_9_16 >' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:2172:information:checkLevelNormal:Limiting ValueFlow analysis in function 'agast_cornerScore < AgastFeatureDetector :: AGAST_7_12d >' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:3384:information:checkLevelNormal:Limiting ValueFlow analysis in function 'agast_cornerScore < AgastFeatureDetector :: AGAST_7_12s >' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:9018:information:checkLevelNormal:Limiting ValueFlow analysis in function 'agast_cornerScore < AgastFeatureDetector :: AGAST_5_8 >' since it is too complex. Please specify --check-level=exhaustive to perform full analysis.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast_score.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.h:35:performance:useInitializationList:Variable 'size' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.h:102:style:noExplicitConstructor:Class 'AKAZEFeatures' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/blobdetector.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/blobdetector.cpp:51:information:missingInclude:Include file: "opencv2/highgui.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:2130:performance:useInitializationList:Variable 'img_' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:2131:performance:useInitializationList:Variable 'scores_' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:184:style:noExplicitConstructor:Class 'BriskLayer' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:250:style:noExplicitConstructor:Class 'BriskScaleSpace' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:2185:style:cstyleCast:C-style reference casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:838:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1096:style:variableScope:The scope of the variable 'sixth_x' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1097:style:variableScope:The scope of the variable 'quarter_x' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1099:style:variableScope:The scope of the variable 'sixth_y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1100:style:variableScope:The scope of the variable 'quarter_y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1332:style:variableScope:The scope of the variable 'max_below' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:343:performance:passedByValue:Function parameter 'indexChange' should be passed by const reference.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:355:performance:passedByValue:Function parameter 'indexChange' should be passed by const reference.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:380:style:useStlAlgorithm:Consider using std::accumulate algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:416:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1332:style:unreadVariable:Variable 'max_below' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/draw.cpp:166:style:redundantAssignment:Variable 'outImg' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/draw.cpp:112:style:constVariableReference:Variable 'rng' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/draw.cpp:188:style:constVariableReference:Variable 'rng' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:141:performance:useInitializationList:Variable 'center' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:142:performance:useInitializationList:Variable 'ellipse' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:314:style:noExplicitConstructor:Struct 'UsedFinder' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:484:style:noExplicitConstructor:Struct 'DMatchForEvaluation' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:100:style:variableScope:The scope of the variable 'p3_2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:541:style:shadowFunction:Local variable 'recall' shadows outer function
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:494:style:clarifyCalculation:Clarify calculation precedence for '+' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:285:style:constParameterReference:Parameter 'ac' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:46:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:71:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:76:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:77:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:78:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:79:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:105:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:64:style:missingOverride:The function 'process' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:168:style:missingOverride:The destructor '~FAST_t_patternSize16_AVX2_Impl' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.cpp:47:information:missingInclude:Include file: "opencl_kernels_features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/hal_replacement.hpp:45:information:missingInclude:Include file: "opencv2/core/hal/interface.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/hal_replacement.hpp:112:information:missingInclude:Include file: "custom_hal.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.cpp:49:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.cpp:50:information:missingInclude:Include file: "opencv2/core/utils/buffer_area.private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.cpp:52:information:missingInclude:Include file: "opencv2/core/openvx/ovx_defs.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.cpp:504:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast_score.cpp:45:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/feature2d.cpp:143:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/feature2d.cpp:152:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.h:45:style:noExplicitConstructor:Class 'KAZEFeatures' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:14:information:missingInclude:Include file: "opencl_kernels_features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1928:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1928:portability:invalidPointerCast:Casting from float * to signed int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2252:style:redundantInitialization:Redundant initialization for 'comps'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:49:style:variableScope:The scope of the variable 'rfactor' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:50:style:variableScope:The scope of the variable 'level_height' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:50:style:variableScope:The scope of the variable 'level_width' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1499:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1628:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1632:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:variableScope:The scope of the variable 'di' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:variableScope:The scope of the variable 'dx' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:variableScope:The scope of the variable 'dy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:873:style:constParameterReference:Parameter 'keypoints_by_layers' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:586:style:constVariablePointer:Variable 'lxx' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:587:style:constVariablePointer:Variable 'lxy' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:588:style:constVariablePointer:Variable 'lyy' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2225:warning:incorrectStringBooleanError:Conversion of string literal "Descriptor size can't be bigger than full descriptor (486 = 162*3 - 3 channels)" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:49:style:unreadVariable:Variable 'rfactor' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:50:style:unreadVariable:Variable 'level_height' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:50:style:unreadVariable:Variable 'level_width' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:144:style:unreadVariable:Variable 'step_r' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1490:style:unreadVariable:Variable 'dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1490:style:unreadVariable:Variable 'dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1490:style:unreadVariable:Variable 'mdx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1490:style:unreadVariable:Variable 'mdy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1490:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1491:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1491:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1492:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1492:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1493:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1493:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1494:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1499:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1623:style:unreadVariable:Variable 'dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1623:style:unreadVariable:Variable 'dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1623:style:unreadVariable:Variable 'mdx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1623:style:unreadVariable:Variable 'mdy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1623:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1624:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1624:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1625:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1625:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1627:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1627:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1627:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1627:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1628:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1628:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1628:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:1632:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2001:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2001:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:unreadVariable:Variable 'di' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:unreadVariable:Variable 'dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2107:style:unreadVariable:Variable 'dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2109:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2109:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2110:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/AKAZEFeatures.cpp:2110:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:398:style:variableScope:The scope of the variable 'x' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:398:style:variableScope:The scope of the variable 'y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:variableScope:The scope of the variable 'Dx' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:variableScope:The scope of the variable 'Dy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:variableScope:The scope of the variable 'Ds' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dxx' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dyy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dss' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dxy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dxs' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:variableScope:The scope of the variable 'Dys' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:variableScope:The scope of the variable 'sumX' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:variableScope:The scope of the variable 'sumY' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:variableScope:The scope of the variable 'ang2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:667:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:789:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:795:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:924:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1072:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1078:style:variableScope:The scope of the variable 'cy' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:158:style:unreadVariable:Variable 'lxx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:158:style:unreadVariable:Variable 'lxy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:158:style:unreadVariable:Variable 'lyy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:248:style:unreadVariable:Variable 'value' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:249:style:unreadVariable:Variable 'is_extremum' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:313:style:unreadVariable:Variable 'level' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:314:style:unreadVariable:Variable 'dist' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:316:style:unreadVariable:Variable 'left_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:316:style:unreadVariable:Variable 'right_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:316:style:unreadVariable:Variable 'up_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:316:style:unreadVariable:Variable 'down_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:317:style:unreadVariable:Variable 'is_extremum' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:317:style:unreadVariable:Variable 'is_repeated' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:317:style:unreadVariable:Variable 'is_out' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:398:style:unreadVariable:Variable 'x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:398:style:unreadVariable:Variable 'y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:unreadVariable:Variable 'Dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:unreadVariable:Variable 'Dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:unreadVariable:Variable 'Ds' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:399:style:unreadVariable:Variable 'dsc' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dxx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dyy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dss' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dxy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dxs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:400:style:unreadVariable:Variable 'Dys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:577:style:unreadVariable:Variable 'ix' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:577:style:unreadVariable:Variable 'iy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:578:style:unreadVariable:Variable 'gweight' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:unreadVariable:Variable 'sumX' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:unreadVariable:Variable 'sumY' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:582:style:unreadVariable:Variable 'ang2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'mdx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'mdy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:656:style:unreadVariable:Variable 'gauss_s2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:657:style:unreadVariable:Variable 'rx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:657:style:unreadVariable:Variable 'ry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:657:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:657:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:658:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:658:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:659:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:659:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:660:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'fx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'fy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'res1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'res2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'res3' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:661:style:unreadVariable:Variable 'res4' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:667:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'dx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'dy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'mdx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'mdy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:784:style:unreadVariable:Variable 'gauss_s2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'rx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'ry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'rrx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'rry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:785:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:786:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:786:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'fx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'fy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'res1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'res2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'res3' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:787:style:unreadVariable:Variable 'res4' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:788:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:788:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:788:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:788:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:789:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:789:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:789:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:795:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:913:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:913:style:unreadVariable:Variable 'gauss_s2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:914:style:unreadVariable:Variable 'rx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:914:style:unreadVariable:Variable 'ry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:914:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:914:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:915:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:915:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:916:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:916:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:917:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'fx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'fy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'res1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'res2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'res3' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:918:style:unreadVariable:Variable 'res4' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:919:style:unreadVariable:Variable 'dxp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:919:style:unreadVariable:Variable 'dyp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:919:style:unreadVariable:Variable 'mdxp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:919:style:unreadVariable:Variable 'mdyp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:920:style:unreadVariable:Variable 'dxn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:920:style:unreadVariable:Variable 'dyn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:920:style:unreadVariable:Variable 'mdxn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:920:style:unreadVariable:Variable 'mdyn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:924:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1065:style:unreadVariable:Variable 'gauss_s1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1065:style:unreadVariable:Variable 'gauss_s2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'rx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'ry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'rrx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'rry' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'ys' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1066:style:unreadVariable:Variable 'xs' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1067:style:unreadVariable:Variable 'sample_x' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1067:style:unreadVariable:Variable 'sample_y' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'fx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'fy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'res1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'res2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'res3' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1068:style:unreadVariable:Variable 'res4' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1069:style:unreadVariable:Variable 'dxp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1069:style:unreadVariable:Variable 'dyp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1069:style:unreadVariable:Variable 'mdxp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1069:style:unreadVariable:Variable 'mdyp' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1070:style:unreadVariable:Variable 'dxn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1070:style:unreadVariable:Variable 'dyn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1070:style:unreadVariable:Variable 'mdxn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1070:style:unreadVariable:Variable 'mdyn' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1071:style:unreadVariable:Variable 'x1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1071:style:unreadVariable:Variable 'y1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1071:style:unreadVariable:Variable 'x2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1071:style:unreadVariable:Variable 'y2' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1072:style:unreadVariable:Variable 'kx' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1072:style:unreadVariable:Variable 'ky' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1072:style:unreadVariable:Variable 'j' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/KAZEFeatures.cpp:1078:style:unreadVariable:Variable 'cy' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:170:style:knownConditionTrueFalse:Condition 'number==1' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:128:style:variableScope:The scope of the variable 'kappa' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:128:style:variableScope:The scope of the variable 'prime' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:165:style:variableScope:The scope of the variable 'is_prime' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:128:style:unreadVariable:Variable 'kappa' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:128:style:unreadVariable:Variable 'prime' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/fed.cpp:165:style:unreadVariable:Variable 'is_prime' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/nldiffusion_functions.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/nldiffusion_functions.cpp:232:style:unreadVariable:Variable 'nbin' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/nldiffusion_functions.cpp:233:style:unreadVariable:Variable 'modg' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:49:style:noExplicitConstructor:Struct 'KeypointResponseGreaterThanThreshold' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:94:style:noExplicitConstructor:Struct 'RoiPredicate' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:146:style:noExplicitConstructor:Class 'MaskPredicate' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:169:style:noExplicitConstructor:Struct 'KeyPoint_LessThan' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:205:style:constVariableReference:Variable 'kp1' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/keypoint.cpp:206:style:constVariableReference:Variable 'kp2' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/matchers.cpp:47:information:missingInclude:Include file: "opencl_kernels_features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/matchers.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/matchers.cpp:417:style:sameIteratorExpression:Same iterators expression are used for algorithm.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/matchers.cpp:44:information:missingInclude:Include file: "opencv2/flann/miniflann.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:43:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:111:warning:thisSubtraction:Suspicious pointer subtraction. Did you intend to write '->'?
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:56:style:noExplicitConstructor:Struct 'Params' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:107:style:noExplicitConstructor:Struct 'Pixel' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:918:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:920:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:921:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:265:style:selfAssignment:Redundant assignment of 'result' to itself.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:469:style:selfAssignment:Redundant assignment of 'result' to itself.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:130:style:constParameterPointer:Parameter 's_query' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:131:style:constParameterPointer:Parameter 's_train' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:146:style:constParameterPointer:Parameter 's_query' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:147:style:constParameterPointer:Parameter 's_train' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:162:style:constParameterPointer:Parameter 's_query' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:163:style:constParameterPointer:Parameter 's_train' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/fast.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/fast.cl:66:style:unusedVariable:Unused variable: k
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/orb.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:38:information:missingInclude:Include file: "opencl_kernels_features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:57:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:1154:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:216:style:constParameterReference:Parameter 'keypoints' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:867:style:unusedVariable:Unused variable: ukeypoints_buf
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:927:warning:identicalInnerCondition:Identical inner 'if' condition is always true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/sift.simd.hpp:75:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/sift.dispatch.cpp:77:information:missingInclude:Include file: "sift.simd_declarations.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/sift.dispatch.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/sift.dispatch.cpp:152:warning:shiftTooManyBits:Shifting 32-bit value by 127 bits is undefined behaviour. See condition at line 151.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_precomp.hpp:7:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_precomp.hpp:8:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_brute_force_matcher.cpp:52:information:missingInclude:Include file: "cvconfig.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_brute_force_matcher.cpp:53:information:missingInclude:Include file: "opencv2/ts/ocl_test.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_brute_force_matcher.cpp:117:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_brute_force_matcher.cpp:115:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_feature2d.cpp:6:information:missingInclude:Include file: "cvconfig.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_feature2d.cpp:7:information:missingInclude:Include file: "opencv2/ts/ocl_test.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/ocl/test_feature2d.cpp:47:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_affine_feature.cpp:29:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_agast.cpp:136:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_akaze.cpp:37:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_brisk.cpp:106:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_descriptors_invariance.impl.hpp:78:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_descriptors_regression.cpp:28:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_detectors_invariance.impl.hpp:78:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_detectors_regression.cpp:27:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_drawing.cpp:44:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_fast.cpp:136:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_keypoints.cpp:43:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_keypoints.cpp:120:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_matchers_algorithmic.cpp:535:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_mser.cpp:159:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_nearestneighbors.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_nearestneighbors.cpp:103:style:redundantInitialization:Redundant initialization for 'code'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_nearestneighbors.cpp:324:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/test/test_orb.cpp:93:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:62:style:unusedFunction:The function 'Mat_to_vector_vector_KeyPoint' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:75:style:unusedFunction:The function 'vector_vector_KeyPoint_to_Mat' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:88:style:unusedFunction:The function 'Mat_to_vector_vector_DMatch' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/misc/java/src/cpp/features2d_converters.cpp:101:style:unusedFunction:The function 'vector_vector_DMatch_to_Mat' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/affine_feature.cpp:126:style:unusedFunction:The function 'setViewParams' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/affine_feature.cpp:134:style:unusedFunction:The function 'getViewParams' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7985:style:unusedFunction:The function 'get' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7996:style:unusedFunction:The function 'getThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7998:style:unusedFunction:The function 'setNonmaxSuppression' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:7999:style:unusedFunction:The function 'getNonmaxSuppression' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:8001:style:unusedFunction:The function 'setType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/agast.cpp:8002:style:unusedFunction:The function 'getType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:80:style:unusedFunction:The function 'setDescriptorType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:81:style:unusedFunction:The function 'getDescriptorType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:83:style:unusedFunction:The function 'setDescriptorSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:84:style:unusedFunction:The function 'getDescriptorSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:86:style:unusedFunction:The function 'setDescriptorChannels' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:87:style:unusedFunction:The function 'getDescriptorChannels' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:92:style:unusedFunction:The function 'setNOctaves' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:93:style:unusedFunction:The function 'getNOctaves' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:95:style:unusedFunction:The function 'setNOctaveLayers' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:96:style:unusedFunction:The function 'getNOctaveLayers' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:98:style:unusedFunction:The function 'setDiffusivity' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/akaze.cpp:99:style:unusedFunction:The function 'getDiffusivity' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1049:style:unusedFunction:The function 'getScoreAbove' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/brisk.cpp:1092:style:unusedFunction:The function 'getScoreBelow' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/draw.cpp:205:style:unusedFunction:The function 'drawMatches' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/evaluation.cpp:285:style:unusedFunction:The function 'join' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast.avx2.cpp:178:style:unusedFunction:The function 'getImpl' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/fast_score.cpp:50:style:unusedFunction:The function 'makeOffsets' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:58:style:unusedFunction:The function 'setMaxFeatures' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:59:style:unusedFunction:The function 'getMaxFeatures' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:61:style:unusedFunction:The function 'setQualityLevel' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:62:style:unusedFunction:The function 'getQualityLevel' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:64:style:unusedFunction:The function 'setMinDistance' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:65:style:unusedFunction:The function 'getMinDistance' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:67:style:unusedFunction:The function 'setBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:68:style:unusedFunction:The function 'getBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:73:style:unusedFunction:The function 'setHarrisDetector' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:74:style:unusedFunction:The function 'getHarrisDetector' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:76:style:unusedFunction:The function 'setK' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/gftt.cpp:77:style:unusedFunction:The function 'getK' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze.cpp:72:style:unusedFunction:The function 'setExtended' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze.cpp:73:style:unusedFunction:The function 'getExtended' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze.cpp:75:style:unusedFunction:The function 'setUpright' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze.cpp:76:style:unusedFunction:The function 'getUpright' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/nldiffusion_functions.cpp:81:style:unusedFunction:The function 'image_derivatives_scharr' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/kaze/nldiffusion_functions.cpp:496:style:unusedFunction:The function 'halfsample_image' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:90:style:unusedFunction:The function 'setDelta' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:91:style:unusedFunction:The function 'getDelta' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:93:style:unusedFunction:The function 'setMinArea' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:94:style:unusedFunction:The function 'getMinArea' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:96:style:unusedFunction:The function 'setMaxArea' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:97:style:unusedFunction:The function 'getMaxArea' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:99:style:unusedFunction:The function 'setPass2Only' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/mser.cpp:100:style:unusedFunction:The function 'getPass2Only' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/akaze.cl:15:style:unusedFunction:The function 'AKAZE_pm_g2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/akaze.cl:30:style:unusedFunction:The function 'AKAZE_nld_step_scalar' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/akaze.cl:111:style:unusedFunction:The function 'AKAZE_compute_determinant' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:145:style:unusedFunction:The function 'reduce_block_match' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:178:style:unusedFunction:The function 'BruteForceMatch_Match' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:308:style:unusedFunction:The function 'BruteForceMatch_RadiusMatch' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:381:style:unusedFunction:The function 'BruteForceMatch_knnMatch' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/fast.cl:53:style:unusedFunction:The function 'FAST_findKeypoints' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/fast.cl:128:style:unusedFunction:The function 'FAST_nonmaxSupression' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/orb.cl:20:style:unusedFunction:The function 'ORB_HarrisResponses' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/orb.cl:86:style:unusedFunction:The function 'ORB_ICAngle' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/orb.cl:134:style:unusedFunction:The function 'ORB_computeDescriptor' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:667:style:unusedFunction:The function 'setScaleFactor' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:668:style:unusedFunction:The function 'getScaleFactor' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:670:style:unusedFunction:The function 'setNLevels' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:671:style:unusedFunction:The function 'getNLevels' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:673:style:unusedFunction:The function 'setEdgeThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:674:style:unusedFunction:The function 'getEdgeThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:676:style:unusedFunction:The function 'setFirstLevel' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:677:style:unusedFunction:The function 'getFirstLevel' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:679:style:unusedFunction:The function 'setWTA_K' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:680:style:unusedFunction:The function 'getWTA_K' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:682:style:unusedFunction:The function 'setScoreType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:683:style:unusedFunction:The function 'getScoreType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:685:style:unusedFunction:The function 'setPatchSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:686:style:unusedFunction:The function 'getPatchSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:688:style:unusedFunction:The function 'setFastThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/orb.cpp:689:style:unusedFunction:The function 'getFastThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:129:style:staticFunction:The function 'reduce_block' should have static linkage since it is not used outside of its translation unit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/features2d/src/opencl/brute_force_match.cl:161:style:staticFunction:The function 'reduce_multi_block' should have static linkage since it is not used outside of its translation unit.
+nofile:0:information:checkersReport:Active checkers: There was critical errors (use --checkers-report=<filename> to see details)

@@ -1,0 +1,1750 @@
+src/modules/core/misc/java/src/cpp/core_manual.cpp:2:information:missingInclude:Include file: "common.h" not found.
+src/modules/core/misc/java/src/cpp/core_manual.hpp:3:information:missingInclude:Include file: "opencv2/core.hpp" not found.
+src/modules/core/misc/java/src/cpp/core_manual.cpp:4:information:missingInclude:Include file: "opencv2/core/utility.hpp" not found.
+src/modules/core/perf/perf_precomp.hpp:7:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+src/modules/core/perf/cuda/perf_gpumat.cpp:47:information:missingInclude:Include file: "opencv2/core/cuda.hpp" not found.
+src/modules/core/perf/cuda/perf_gpumat.cpp:48:information:missingInclude:Include file: "opencv2/ts/cuda_perf.hpp" not found.
+src/modules/core/perf/cuda/perf_gpumat.cpp:74:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/opencl/perf_arithm.cpp:43:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_arithm.cpp:353:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+src/modules/core/perf/opencl/perf_bufferpool.cpp:8:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_bufferpool.cpp:50:error:syntaxError:syntax error
+src/modules/core/perf/opencl/perf_channels.cpp:48:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_channels.cpp:88:error:syntaxError:syntax error
+src/modules/core/perf/opencl/perf_dxt.cpp:48:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_dxt.cpp:68:error:syntaxError:syntax error
+src/modules/core/perf/opencl/perf_gemm.cpp:48:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_gemm.cpp:57:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+src/modules/core/perf/opencl/perf_matop.cpp:9:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_matop.cpp:267:error:syntaxError:syntax error
+src/modules/core/perf/opencl/perf_usage_flags.cpp:8:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/opencl/perf_usage_flags.cpp:24:error:syntaxError:syntax error
+src/modules/core/perf/perf_abs.cpp:11:error:syntaxError:syntax error
+src/modules/core/perf/perf_addWeighted.cpp:10:error:syntaxError:syntax error
+src/modules/core/perf/perf_arithm.cpp:396:error:syntaxError:syntax error
+src/modules/core/perf/perf_bitwise.cpp:38:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/perf_compare.cpp:7:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+src/modules/core/perf/perf_convertTo.cpp:34:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE_MULTIRUN is a macro then please configure it.
+src/modules/core/perf/perf_cvround.cpp:46:error:syntaxError:syntax error
+src/modules/core/perf/perf_dft.cpp:11:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+src/modules/core/perf/perf_dot.cpp:10:error:syntaxError:syntax error
+src/modules/core/perf/perf_inRange.cpp:21:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/perf_io_base64.cpp:15:error:syntaxError:syntax error
+src/modules/core/perf/perf_lut.cpp:22:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/perf_mat.cpp:7:error:syntaxError:syntax error
+src/modules/core/perf/perf_math.cpp:142:error:syntaxError:syntax error
+src/modules/core/perf/perf_merge.cpp:34:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE_MULTIRUN is a macro then please configure it.
+src/modules/core/perf/perf_minmaxloc.cpp:29:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/perf_norm.cpp:10:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_FLAGS is a macro then please configure it.
+src/modules/core/perf/perf_reduce.cpp:2:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+src/modules/core/perf/perf_reduce.cpp:8:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+src/modules/core/perf/perf_sort.cpp:15:error:syntaxError:syntax error
+src/modules/core/perf/perf_split.cpp:28:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE_MULTIRUN is a macro then please configure it.
+src/modules/core/perf/perf_stat.cpp:64:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+src/modules/core/perf/perf_umat.cpp:6:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+src/modules/core/perf/perf_umat.cpp:33:error:syntaxError:syntax error
+src/modules/core/src/precomp.hpp:46:information:missingInclude:Include file: "opencv2/opencv_modules.hpp" not found.
+src/modules/core/src/precomp.hpp:47:information:missingInclude:Include file: "cvconfig.h" not found.
+src/modules/core/src/precomp.hpp:49:information:missingInclude:Include file: "opencv2/core/utility.hpp" not found.
+src/modules/core/src/precomp.hpp:50:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+src/modules/core/src/precomp.hpp:51:information:missingInclude:Include file: "opencv2/core/cuda.hpp" not found.
+src/modules/core/src/precomp.hpp:52:information:missingInclude:Include file: "opencv2/core/opengl.hpp" not found.
+src/modules/core/src/precomp.hpp:53:information:missingInclude:Include file: "opencv2/core/va_intel.hpp" not found.
+src/modules/core/src/precomp.hpp:55:information:missingInclude:Include file: "opencv2/core/private.hpp" not found.
+src/modules/core/src/precomp.hpp:56:information:missingInclude:Include file: "opencv2/core/private.cuda.hpp" not found.
+src/modules/core/src/precomp.hpp:84:information:missingInclude:Include file: "opencv2/core/hal/hal.hpp" not found.
+src/modules/core/src/precomp.hpp:85:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+src/modules/core/src/precomp.hpp:86:information:missingInclude:Include file: "opencv2/core/sse_utils.hpp" not found.
+src/modules/core/src/precomp.hpp:87:information:missingInclude:Include file: "opencv2/core/neon_utils.hpp" not found.
+src/modules/core/src/precomp.hpp:88:information:missingInclude:Include file: "opencv2/core/vsx_utils.hpp" not found.
+src/modules/core/src/hal_replacement.hpp:48:information:missingInclude:Include file: "opencv2/core/hal/interface.h" not found.
+src/modules/core/src/hal_replacement.hpp:741:information:missingInclude:Include file: "custom_hal.hpp" not found.
+src/modules/core/src/hal_replacement.hpp:76:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:77:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:78:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:79:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:80:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:81:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:82:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:84:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:85:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:86:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:87:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:88:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:89:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:90:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:103:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:104:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:105:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:106:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:107:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:108:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:109:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:111:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:112:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:113:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:114:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:115:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:116:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:117:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:130:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:131:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:132:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:133:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:134:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:135:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:136:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:151:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:152:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:153:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:154:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:209:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:210:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:211:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:212:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:213:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:214:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:215:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:238:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:239:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:240:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:241:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:242:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:243:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:244:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:257:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:258:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:259:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:260:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:261:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:262:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:263:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:275:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:276:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:277:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:278:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:279:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:280:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:281:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:318:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:319:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:320:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:321:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:322:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:323:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:324:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:366:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:367:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:368:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:369:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:388:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:389:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:405:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:406:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:422:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:423:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:439:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:440:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:456:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:457:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:473:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:474:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:510:style:constParameterPointer:Parameter 'needBuffer' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:516:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:516:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:520:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:543:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:543:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:547:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:567:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:567:style:constParameterPointer:Parameter 'dst_data' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:571:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:595:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:595:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:595:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:596:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:596:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:596:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:613:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:613:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:613:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:614:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:614:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:614:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:633:style:constParameterPointer:Parameter 'src' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:633:style:constParameterPointer:Parameter 'w' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:633:style:constParameterPointer:Parameter 'u' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:633:style:constParameterPointer:Parameter 'vt' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:634:style:constParameterPointer:Parameter 'src' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:634:style:constParameterPointer:Parameter 'w' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:634:style:constParameterPointer:Parameter 'u' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:634:style:constParameterPointer:Parameter 'vt' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:654:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:654:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:654:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:654:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:655:style:constParameterPointer:Parameter 'src1' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:655:style:constParameterPointer:Parameter 'src2' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:655:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:655:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:695:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:698:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:701:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:704:style:constParameterPointer:Parameter 'dst' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:724:style:constParameterPointer:Parameter 'minVal' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:724:style:constParameterPointer:Parameter 'maxVal' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:725:style:constParameterPointer:Parameter 'minIdx' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:725:style:constParameterPointer:Parameter 'maxIdx' can be declared as pointer to const
+src/modules/core/src/hal_replacement.hpp:725:style:constParameterPointer:Parameter 'mask' can be declared as pointer to const
+src/modules/core/src/precomp.hpp:58:information:missingInclude:Include file: "opencv2/core/ocl.hpp" not found.
+src/modules/core/src/alloc.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 18 configurations. Use --force to check all configurations.
+src/modules/core/src/alloc.cpp:52:information:missingInclude:Include file: "opencv2/core/utils/allocator_stats.impl.hpp" not found.
+src/modules/core/src/alloc.cpp:150:style:cstyleCast:C-style pointer casting
+src/modules/core/src/alloc.cpp:174:style:cstyleCast:C-style pointer casting
+src/modules/core/src/alloc.cpp:175:style:cstyleCast:C-style pointer casting
+src/modules/core/src/alloc.cpp:176:style:cstyleCast:C-style pointer casting
+src/modules/core/src/alloc.cpp:153:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/alloc.cpp:150:warning:pointerSize:Size of pointer 'udata' used instead of size of its data.
+src/modules/core/src/arithm.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/arithm.cpp:51:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/arithm.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/arithm.cpp:239:style:knownConditionTrueFalse:Condition 'type1==type2' is always true
+src/modules/core/src/arithm.cpp:480:style:knownConditionTrueFalse:Condition 'minval>=0' is always false
+src/modules/core/src/arithm.cpp:354:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:355:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:356:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:357:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:368:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:369:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:370:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:371:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:384:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:392:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:400:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:408:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:892:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:893:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:894:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:895:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:906:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:907:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:908:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:909:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:920:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:921:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:922:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:923:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:973:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:974:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:975:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:985:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:986:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:987:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:997:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:998:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:999:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1043:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1044:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1045:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1074:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1075:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1076:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1077:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1610:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1611:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1612:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1804:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1908:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:1919:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:1930:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:1963:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:1974:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:2030:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:2051:style:cstyleCast:C-style reference casting
+src/modules/core/src/arithm.cpp:1294:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1808:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1809:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:256:style:variableScope:The scope of the variable 'scbuf' can be reduced.
+src/modules/core/src/arithm.cpp:1072:style:constVariable:Variable 'cmpTab' can be declared as const array
+src/modules/core/src/arithm.cpp:1608:style:constVariable:Variable 'inRangeTab' can be declared as const array
+src/modules/core/src/arithm.cpp:256:style:unreadVariable:Variable 'scbuf' is assigned a value that is never used.
+src/modules/core/src/arithm.cpp:1391:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1443:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1154:style:knownConditionTrueFalse:Return value 'dst.setTo(Scalar::all(op==CMP_GT||op==CMP_GE||op==CMP_NE?255:0)),true' is always true
+src/modules/core/src/arithm.cpp:1157:style:knownConditionTrueFalse:Return value 'dst.setTo(Scalar::all(op==CMP_LT||op==CMP_LE||op==CMP_NE?255:0)),true' is always true
+src/modules/core/src/arithm.cpp:1167:style:knownConditionTrueFalse:Return value 'dst.setTo(Scalar::all(op==CMP_NE?255:0)),true' is always true
+src/modules/core/src/arithm.cpp:531:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:532:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:1689:style:cstyleCast:C-style pointer casting
+src/modules/core/src/arithm.cpp:144:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:540:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:562:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1148:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1152:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1169:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1693:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:1694:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/arithm.cpp:533:style:variableScope:The scope of the variable 'usrdata_f' can be reduced.
+src/modules/core/src/arithm.cpp:534:style:variableScope:The scope of the variable 'i' can be reduced.
+src/modules/core/src/arithm.cpp:489:style:constParameterPointer:Parameter 'usrdata' can be declared as pointer to const
+src/modules/core/src/arithm.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 21 configurations. Use --force to check all configurations.
+src/modules/core/src/arithm.simd.hpp:5:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+src/modules/core/src/arithm.dispatch.cpp:8:information:missingInclude:Include file: "arithm.simd_declarations.hpp" not found.
+src/modules/core/src/arithm.simd.hpp:535:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If __CV_CAT is a macro then please configure it.
+src/modules/core/src/array.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/array.cpp:126:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:159:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:263:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:289:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:476:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:551:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:569:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:631:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:671:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:682:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:701:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:709:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:720:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:722:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:725:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:763:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:815:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:816:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:832:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:879:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:881:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:915:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:942:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:960:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1473:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1480:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1487:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1494:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1499:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1503:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1507:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1522:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1546:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1550:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1554:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1558:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1562:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1566:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1570:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1584:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1586:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1588:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1590:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1592:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1594:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1596:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1611:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1614:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1617:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1620:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1623:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1632:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1635:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:1774:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:2831:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:2877:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:2887:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3133:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3233:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3236:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3239:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3242:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3245:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3248:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3251:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3254:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3274:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3276:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3289:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:3291:style:cstyleCast:C-style pointer casting
+src/modules/core/src/array.cpp:340:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:343:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:347:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:414:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:475:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:625:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:799:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:821:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:853:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:900:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:922:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:952:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:982:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:987:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1011:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1024:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1046:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1087:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1090:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1107:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1118:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1129:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1141:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1162:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1178:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1194:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1203:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1225:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1232:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1257:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1302:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1353:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1395:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1649:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1679:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1687:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1722:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1724:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1737:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1756:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1771:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1819:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1832:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1834:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1852:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1869:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1890:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1894:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1925:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1927:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1940:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1943:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1962:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1976:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:1999:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2019:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2036:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2038:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2051:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2054:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2077:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2091:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2119:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2145:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2166:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2168:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2181:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2184:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2199:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2213:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2231:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2247:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2258:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2260:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2273:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2276:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2294:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2310:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2331:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2350:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2372:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2386:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2397:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2401:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2461:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2536:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2545:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2601:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2604:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2612:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2623:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2646:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2714:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2790:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2797:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:2815:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/array.cpp:3081:style:redundantInitialization:Redundant initialization for 'rect'. The initialized value is overwritten before it is read.
+src/modules/core/src/array.cpp:317:style:constVariablePointer:Variable 'data0' can be declared as pointer to const
+src/modules/core/src/array.cpp:643:style:constParameterPointer:Parameter 'precalc_hashval' can be declared as pointer to const
+src/modules/core/src/array.cpp:676:style:constVariablePointer:Variable 'nodeidx' can be declared as pointer to const
+src/modules/core/src/array.cpp:738:style:constParameterPointer:Parameter 'precalc_hashval' can be declared as pointer to const
+src/modules/core/src/array.cpp:768:style:constVariablePointer:Variable 'nodeidx' can be declared as pointer to const
+src/modules/core/src/array.cpp:1107:style:constVariablePointer:Variable 'mat' can be declared as pointer to const
+src/modules/core/src/array.cpp:1118:style:constVariablePointer:Variable 'img' can be declared as pointer to const
+src/modules/core/src/array.cpp:1141:style:constVariablePointer:Variable 'mat' can be declared as pointer to const
+src/modules/core/src/array.cpp:1162:style:constVariablePointer:Variable 'mat' can be declared as pointer to const
+src/modules/core/src/array.cpp:1225:style:constVariablePointer:Variable 'mat' can be declared as pointer to const
+src/modules/core/src/array.cpp:1833:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:1868:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:1923:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:1958:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:1975:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:1992:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:1998:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2014:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2034:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2073:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2090:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2112:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2118:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2140:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2212:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2230:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2256:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2290:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2309:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2324:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2330:style:constVariable:Variable 'idx' can be declared as const array
+src/modules/core/src/array.cpp:2345:style:constVariablePointer:Variable 'ptr' can be declared as pointer to const
+src/modules/core/src/array.cpp:2504:style:constParameterPointer:Parameter 'new_sizes' can be declared as pointer to const
+src/modules/core/src/async.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations.
+src/modules/core/src/async.cpp:7:information:missingInclude:Include file: "opencv2/core/async.hpp" not found.
+src/modules/core/src/async.cpp:8:information:missingInclude:Include file: "opencv2/core/detail/async_promise.hpp" not found.
+src/modules/core/src/async.cpp:10:information:missingInclude:Include file: "opencv2/core/cvstd.hpp" not found.
+src/modules/core/src/stat.hpp:9:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/batch_distance.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/batch_distance.cpp:231:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:355:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:357:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:359:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:361:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:363:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:365:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:367:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:372:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:374:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:376:style:cstyleCast:C-style pointer casting
+src/modules/core/src/batch_distance.cpp:224:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/bindings_utils.cpp:6:information:missingInclude:Include file: "opencv2/core/bindings_utils.hpp" not found.
+src/modules/core/src/buffer_area.cpp:5:information:missingInclude:Include file: "opencv2/core/utils/buffer_area.private.hpp" not found.
+src/modules/core/src/buffer_area.cpp:6:information:missingInclude:Include file: "opencv2/core/utils/configuration.private.hpp" not found.
+src/modules/core/src/buffer_area.cpp:127:style:useStlAlgorithm:Consider using std::find_if algorithm instead of a raw loop.
+src/modules/core/src/channels.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations.
+src/modules/core/src/channels.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/convert.hpp:9:information:missingInclude:Include file: "opencv2/core/types.hpp" not found.
+src/modules/core/src/channels.cpp:443:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_IPP_RUN_FAST is a macro then please configure it.
+src/modules/core/src/check.cpp:7:information:missingInclude:Include file: "opencv2/core/check.hpp" not found.
+src/modules/core/src/command_line_parser.cpp:88:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:93:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:96:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:98:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:100:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:102:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:104:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:107:style:cstyleCast:C-style pointer casting
+src/modules/core/src/command_line_parser.cpp:234:style:unsignedLessThanZero:Checking if unsigned expression 'p.keys.size()' is less than zero.
+src/modules/core/src/command_line_parser.cpp:330:style:useStlAlgorithm:Consider using std::find_if algorithm instead of a raw loop.
+src/modules/core/src/conjugate_gradient.cpp:181:performance:useInitializationList:Variable '_Function' is assigned in constructor body. Consider performing initialization in initialization list.
+src/modules/core/src/conjugate_gradient.cpp:102:style:cstyleCast:C-style pointer casting
+src/modules/core/src/conjugate_gradient.cpp:106:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/convert.dispatch.cpp:6:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/convert.dispatch.cpp:9:information:missingInclude:Include file: "convert.simd_declarations.hpp" not found.
+src/modules/core/src/convert.simd.hpp:24:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_CPU_OPTIMIZATION_NAMESPACE_END is a macro then please configure it.
+src/modules/core/src/convert_scale.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations.
+src/modules/core/src/convert_scale.dispatch.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/convert_scale.dispatch.cpp:10:information:missingInclude:Include file: "convert_scale.simd_declarations.hpp" not found.
+src/modules/core/src/convert_scale.simd.hpp:220:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:221:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:222:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:223:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:224:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:225:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:226:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:228:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:229:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:230:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:231:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:232:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:233:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:234:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:235:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:237:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:238:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:239:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:240:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:241:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:242:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:243:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:244:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:246:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:247:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:248:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:249:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:250:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:251:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:252:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:253:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:255:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:256:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:257:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:258:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:259:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:260:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:261:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:262:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:264:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:265:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:266:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:267:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:268:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:269:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:270:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:271:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:273:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:274:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:275:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:276:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:277:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:278:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:279:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:280:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:282:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:283:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:284:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:285:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:286:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:287:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:288:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:289:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:291:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:292:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:293:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:294:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:295:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:296:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:297:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:298:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:304:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:305:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:306:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:317:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:318:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:319:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:322:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:323:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:324:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:327:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:328:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:329:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:332:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:333:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:334:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:337:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:338:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:339:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:342:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:343:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:344:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:347:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:348:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:349:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:352:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:353:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:354:style:cstyleCast:C-style pointer casting
+src/modules/core/src/convert_scale.simd.hpp:220:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:221:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:222:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:223:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:224:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:225:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:226:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:228:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:229:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:230:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:231:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:232:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:233:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:234:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:235:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:237:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:238:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:239:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:240:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:241:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:242:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:243:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:244:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:246:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:247:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:248:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:249:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:250:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:251:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:252:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:253:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:255:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:256:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:257:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:258:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:259:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:260:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:261:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:262:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:264:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:265:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:266:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:267:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:268:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:269:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:270:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:271:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:273:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:274:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:275:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:276:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:277:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:278:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:279:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:280:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:282:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:283:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:284:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:285:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:286:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:287:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:288:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:289:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:291:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:292:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:293:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:294:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:295:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:296:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:297:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:298:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.dispatch.cpp:230:style:suspiciousFloatingPointCast:Floating-point cast causes loss of precision.
+src/modules/core/src/convert_scale.simd.hpp:302:style:constVariable:Variable 'cvtScaleAbsTab' can be declared as const array
+src/modules/core/src/convert_scale.simd.hpp:40:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:76:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:110:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:146:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.simd.hpp:181:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/convert_scale.dispatch.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/copy.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 27 configurations. Use --force to check all configurations.
+src/modules/core/src/copy.cpp:50:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/copy.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/copy.cpp:155:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:429:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:451:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:575:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1500:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1511:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1512:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1527:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1535:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1538:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1548:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:1550:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:90:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:91:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:118:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:122:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:123:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:873:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:874:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:876:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:877:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:879:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:880:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:882:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:883:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:885:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:886:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:888:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:889:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:891:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:892:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:894:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:895:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:900:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:901:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:903:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:904:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:1265:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:1266:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:1585:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:61:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:62:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:1592:style:redundantInitialization:Redundant initialization for 'm'. The initialized value is overwritten before it is read.
+src/modules/core/src/copy.cpp:790:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:709:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:710:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:711:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:712:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:732:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:733:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:783:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:784:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:785:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:786:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:788:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:849:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:850:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:851:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:852:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:620:style:cstyleCast:C-style pointer casting
+src/modules/core/src/copy.cpp:616:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:617:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:621:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:629:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:630:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:631:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:632:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:643:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:644:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:670:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:671:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:672:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:673:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:674:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:675:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:676:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:677:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:702:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/copy.cpp:703:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/count_non_zero.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations.
+src/modules/core/src/count_non_zero.dispatch.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/count_non_zero.dispatch.cpp:11:information:missingInclude:Include file: "count_non_zero.simd_declarations.hpp" not found.
+src/modules/core/src/count_non_zero.dispatch.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/count_non_zero.simd.hpp:207:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.simd.hpp:208:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.simd.hpp:209:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.simd.hpp:210:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.dispatch.cpp:181:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/count_non_zero.dispatch.cpp:187:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/count_non_zero.dispatch.cpp:193:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/count_non_zero.dispatch.cpp:199:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/count_non_zero.simd.hpp:205:style:constVariable:Variable 'countNonZeroTab' can be declared as const array
+src/modules/core/src/count_non_zero.dispatch.cpp:86:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.dispatch.cpp:88:style:cstyleCast:C-style pointer casting
+src/modules/core/src/count_non_zero.dispatch.cpp:55:style:knownConditionTrueFalse:Return value 'res=saturate_cast<int>(cv::sum(db.getMat(ACCESS_READ))[0]),true' is always true
+src/modules/core/src/cuda_gpu_mat.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/cuda_host_mem.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/cuda_host_mem.cpp:236:style:cstyleCast:C-style pointer casting
+src/modules/core/src/cuda_host_mem.cpp:239:style:cstyleCast:C-style pointer casting
+src/modules/core/src/cuda_info.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/cuda_info.cpp:1034:style:noExplicitConstructor:Struct 'ErrorEntryComparer' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/cuda_stream.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/cuda_stream.cpp:272:style:noExplicitConstructor:Class 'Impl' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/cuda_stream.cpp:746:style:noExplicitConstructor:Class 'Impl' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/cuda_stream.cpp:295:style:noExplicitConstructor:Class 'Impl' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/cuda_stream.cpp:651:style:cstyleCast:C-style pointer casting
+src/modules/core/src/cuda_stream.cpp:228:style:useStlAlgorithm:Consider using std::find_if algorithm instead of a raw loop.
+src/modules/core/src/cuda_stream.cpp:248:style:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+src/modules/core/src/datastructs.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/datastructs.cpp:110:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:226:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:343:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:382:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:483:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:548:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:611:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:619:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:655:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:662:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:688:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:689:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:890:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:992:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:1456:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:1525:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:1643:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2190:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2229:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2385:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2398:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2451:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2622:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2784:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:2986:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3029:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3055:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3073:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3224:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3273:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3274:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3286:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3297:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3302:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3318:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3388:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3389:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3409:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3410:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3448:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3464:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:3505:style:cstyleCast:C-style pointer casting
+src/modules/core/src/datastructs.cpp:948:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:1756:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:1764:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2229:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2492:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2514:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2516:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2519:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2520:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2523:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2563:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2593:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2608:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2622:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2659:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2690:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:3068:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:3224:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:3281:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:3313:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/datastructs.cpp:2031:style:redundantAssignment:Variable 'left' is assigned an expression that holds the same value.
+src/modules/core/src/datastructs.cpp:445:style:variableScope:The scope of the variable 'count' can be reduced.
+src/modules/core/src/datastructs.cpp:1042:style:variableScope:The scope of the variable 'count' can be reduced.
+src/modules/core/src/datastructs.cpp:1252:style:variableScope:The scope of the variable 'elem_size' can be reduced.
+src/modules/core/src/datastructs.cpp:1253:style:variableScope:The scope of the variable 'block_size' can be reduced.
+src/modules/core/src/datastructs.cpp:1255:style:variableScope:The scope of the variable 'delta_index' can be reduced.
+src/modules/core/src/datastructs.cpp:1370:style:variableScope:The scope of the variable 'ptr' can be reduced.
+src/modules/core/src/datastructs.cpp:1371:style:variableScope:The scope of the variable 'elem_size' can be reduced.
+src/modules/core/src/datastructs.cpp:1372:style:variableScope:The scope of the variable 'block_size' can be reduced.
+src/modules/core/src/datastructs.cpp:1374:style:variableScope:The scope of the variable 'delta_index' can be reduced.
+src/modules/core/src/datastructs.cpp:1375:style:variableScope:The scope of the variable 'front' can be reduced.
+src/modules/core/src/datastructs.cpp:1605:style:variableScope:The scope of the variable 'count' can be reduced.
+src/modules/core/src/datastructs.cpp:2203:style:variableScope:The scope of the variable 'elem_size' can be reduced.
+src/modules/core/src/datastructs.cpp:378:style:unsignedLessThanZero:Checking if unsigned expression 'elem_size' is less than zero.
+src/modules/core/src/datastructs.cpp:285:style:constParameterPointer:Parameter 'pos' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:444:style:constVariablePointer:Variable 'block' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:486:style:constVariablePointer:Variable 'first_block' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:859:style:constVariablePointer:Variable 'block' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:890:style:constVariablePointer:Variable 'storage_block_max' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:2501:style:constParameterPointer:Parameter 'element' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:2734:style:constVariablePointer:Variable 'start_vtx' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:2735:style:constVariablePointer:Variable 'end_vtx' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:3029:style:constVariablePointer:Variable 'flag_ptr' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:3386:style:constParameterPointer:Parameter '_frame' can be declared as pointer to const
+src/modules/core/src/datastructs.cpp:1375:style:unreadVariable:Variable 'front' is assigned a value that is never used.
+src/modules/core/src/directx.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 18 configurations. Use --force to check all configurations.
+src/modules/core/src/directx.cpp:44:information:missingInclude:Include file: "opencv2/core.hpp" not found.
+src/modules/core/src/directx.cpp:45:information:missingInclude:Include file: "opencv2/core/ocl.hpp" not found.
+src/modules/core/src/directx.cpp:46:information:missingInclude:Include file: "opencv2/core/directx.hpp" not found.
+src/modules/core/src/directx.cpp:47:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/directx.inc.hpp:48:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_core.hpp" not found.
+src/modules/core/src/directx.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/directx.cpp:379:style:knownConditionTrueFalse:Condition 'found<0' is always true
+src/modules/core/src/downhill_simplex.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/downhill_simplex.cpp:148:performance:useInitializationList:Variable '_Function' is assigned in constructor body. Consider performing initialization in initialization list.
+src/modules/core/src/downhill_simplex.cpp:149:performance:useInitializationList:Variable '_step' is assigned in constructor body. Consider performing initialization in initialization list.
+src/modules/core/src/downhill_simplex.cpp:425:style:constVariablePointer:Variable 'p_ihi' can be declared as pointer to const
+src/modules/core/src/downhill_simplex.cpp:427:style:constVariablePointer:Variable 'coord_sum_' can be declared as pointer to const
+src/modules/core/src/downhill_simplex.cpp:443:style:constVariablePointer:Variable 'coord_sum_' can be declared as pointer to const
+src/modules/core/src/dxt.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations.
+src/modules/core/src/dxt.cpp:43:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_clamdfft.hpp" not found.
+src/modules/core/src/dxt.cpp:44:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_core.hpp" not found.
+src/modules/core/src/dxt.cpp:45:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/dxt.cpp:3221:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/gl_core_3_1.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 30 configurations. Use --force to check all configurations.
+src/modules/core/src/gl_core_3_1.cpp:781:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:787:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:793:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:799:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:805:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:811:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:817:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:823:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:829:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:835:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:841:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:847:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:853:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:859:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:865:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:871:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:877:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:883:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:889:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:895:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:901:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:907:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:913:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:919:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:925:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:931:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:937:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:943:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:949:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:955:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:961:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:967:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:973:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:979:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:985:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:991:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:997:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1003:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1009:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1015:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1021:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1027:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1033:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1039:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1045:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1051:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1057:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1063:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1069:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1075:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1081:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1087:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1093:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1099:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1105:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1111:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1117:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1123:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1129:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1135:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1141:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1147:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1153:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1159:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1167:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1173:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1179:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1185:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1191:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1199:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1205:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1211:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1217:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1223:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1229:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1235:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1241:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1247:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1255:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1261:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1267:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1273:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1279:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1285:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1291:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1299:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1305:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1311:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1317:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1323:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1329:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1335:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1341:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1347:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1353:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1359:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1365:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1371:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1377:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1383:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1389:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1395:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1401:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1407:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1415:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1421:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1427:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1433:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1439:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1445:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1451:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1457:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1463:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1469:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1475:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1481:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1487:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1493:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1499:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1505:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1511:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1517:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1523:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1529:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1535:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1541:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1547:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1553:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1559:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1565:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1571:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1577:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1583:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1589:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1595:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1601:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1607:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1613:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1619:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1625:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1631:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1637:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1643:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1649:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1655:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1661:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1667:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1673:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1679:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1685:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1691:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1697:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1703:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1709:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1715:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1721:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1727:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1733:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1739:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1745:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1751:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1759:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1765:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1771:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1777:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1783:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1789:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1797:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1803:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1809:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1815:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1823:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1829:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1837:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1843:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1849:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1855:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1861:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1867:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1873:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1879:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1885:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1891:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1897:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1903:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1909:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1915:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1921:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1927:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1933:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1939:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1945:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1951:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1959:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1965:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1971:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1977:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1983:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1989:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:1995:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2001:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2007:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2013:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2019:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2025:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2031:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2037:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2043:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2049:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2055:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2061:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2067:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2073:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2079:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2085:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2091:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2097:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2103:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2109:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2115:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2121:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2127:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2133:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2139:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2145:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2151:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2157:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2163:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2169:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2175:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2181:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2187:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2193:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2199:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2205:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2211:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2217:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2223:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2229:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2235:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2241:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2247:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2253:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2259:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2265:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2271:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2277:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2283:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2289:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2295:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2301:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2309:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2315:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2321:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2327:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2333:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2339:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2345:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2353:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2361:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2367:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2373:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2379:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2387:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2393:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2399:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2405:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2411:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2417:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2423:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2429:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2435:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2441:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:2447:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:138:style:cstyleCast:C-style pointer casting
+src/modules/core/src/gl_core_3_1.cpp:53:style:variableScope:The scope of the variable 'initialized' can be reduced.
+src/modules/core/src/glob.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations.
+src/modules/core/src/glob.cpp:45:information:missingInclude:Include file: "opencv2/core/utils/filesystem.hpp" not found.
+src/modules/core/src/glob.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/glob.cpp:68:warning:uninitMemberVar:Member variable 'DIR::ent' is not initialized in the constructor.
+src/modules/core/src/hal_internal.cpp:50:information:missingInclude:Include file: "opencv_lapack.h" not found.
+src/modules/core/src/hal_internal.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/hal_internal.cpp:229:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:231:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:290:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:292:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:311:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:313:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:330:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:332:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:505:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:507:style:cstyleCast:C-style pointer casting
+src/modules/core/src/hal_internal.cpp:112:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:114:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:124:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:126:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:135:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:137:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:165:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:167:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:176:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:178:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:187:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:189:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:229:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:231:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:237:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:239:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:290:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:292:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:299:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:301:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:311:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:313:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:320:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:322:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:330:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:332:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:339:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:341:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:426:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:428:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:495:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:497:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:502:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:505:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:507:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/hal_internal.cpp:102:style:variableScope:The scope of the variable 'sign' can be reduced.
+src/modules/core/src/hal_internal.cpp:261:style:variableScope:The scope of the variable 'mode' can be reduced.
+src/modules/core/src/kmeans.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/kmeans.cpp:55:style:constParameterReference:Parameter 'rng' can be declared as reference to const
+src/modules/core/src/kmeans.cpp:96:style:constParameterReference:Parameter 'rng' can be declared as reference to const
+src/modules/core/src/lapack.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 19 configurations. Use --force to check all configurations.
+src/modules/core/src/lapack.cpp:624:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/lapack.cpp:58:information:missingInclude:Include file: "opencv2/core/eigen.hpp" not found.
+src/modules/core/src/lda.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/lda.cpp:278:style:unusedPrivateFunction:Unused private function: 'EigenvalueDecomposition::alloc_2d'
+src/modules/core/src/lda.cpp:682:style:variableScope:The scope of the variable 'vr' can be reduced.
+src/modules/core/src/lda.cpp:682:style:variableScope:The scope of the variable 'vi' can be reduced.
+src/modules/core/src/lda.cpp:998:style:constVariablePointer:Variable 'pSrc' can be declared as pointer to const
+src/modules/core/src/logger.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/utils/logtagmanager.hpp:230:style:noExplicitConstructor:Class 'LogTagManager' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/utils/logtagconfigparser.hpp:24:style:noExplicitConstructor:Class 'LogTagConfigParser' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/lpsolver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/lpsolver.cpp:321:style:constParameterReference:Parameter 'c' can be declared as reference to const
+src/modules/core/src/lpsolver.cpp:321:style:constParameterReference:Parameter 'b' can be declared as reference to const
+src/modules/core/src/lpsolver.cpp:361:style:constParameterReference:Parameter 'A' can be declared as reference to const
+src/modules/core/src/lpsolver.cpp:54:performance:passedByValue:Function parameter 'N' should be passed by const reference.
+src/modules/core/src/lpsolver.cpp:54:performance:passedByValue:Function parameter 'B' should be passed by const reference.
+src/modules/core/src/lut.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 15 configurations. Use --force to check all configurations.
+src/modules/core/src/lut.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/lut.cpp:9:information:missingInclude:Include file: "opencv2/core/openvx/ovx_defs.hpp" not found.
+src/modules/core/src/lut.cpp:377:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_OVX_RUN is a macro then please configure it.
+src/modules/core/src/mathfuncs.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 15 configurations. Use --force to check all configurations.
+src/modules/core/src/mathfuncs.cpp:45:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/mathfuncs.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/mathfuncs.cpp:1266:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:1267:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:1296:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:1297:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:170:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:171:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:176:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:177:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:209:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:210:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:215:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:216:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:296:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:297:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:303:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:304:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:305:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:603:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:604:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:631:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:632:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:686:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:688:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:719:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:721:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1308:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1310:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1335:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1337:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1606:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:1922:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:520:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:528:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mathfuncs.cpp:545:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs.cpp:553:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mathfuncs_core.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations.
+src/modules/core/src/mathfuncs_core.dispatch.cpp:8:information:missingInclude:Include file: "mathfuncs_core.simd_declarations.hpp" not found.
+src/modules/core/src/mathfuncs_core.dispatch.cpp:18:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/matmul.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 24 configurations. Use --force to check all configurations.
+src/modules/core/src/matmul.dispatch.cpp:45:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/matmul.dispatch.cpp:46:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_clamdblas.hpp" not found.
+src/modules/core/src/matmul.dispatch.cpp:47:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_core.hpp" not found.
+src/modules/core/src/matmul.dispatch.cpp:51:information:missingInclude:Include file: "matmul.simd_declarations.hpp" not found.
+src/modules/core/src/matmul.dispatch.cpp:266:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/bufferpool.impl.hpp:10:information:missingInclude:Include file: "opencv2/core/bufferpool.hpp" not found.
+src/modules/core/src/matrix.cpp:72:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:147:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:220:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:221:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:495:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:506:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix.cpp:714:style:redundantInitialization:Redundant initialization for 'part'. The initialized value is overwritten before it is read.
+src/modules/core/src/matrix_c.cpp:1:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/matrix_c.cpp:2:information:missingInclude:Include file: "opencv2/core/types_c.h" not found.
+src/modules/core/src/matrix_c.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_c.cpp:110:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_c.cpp:121:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_c.cpp:154:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:156:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:159:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:166:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:196:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:209:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_c.cpp:283:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_decomp.cpp:78:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/matrix_expressions.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_expressions.cpp:1707:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_expressions.cpp:1712:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_iterator.cpp:6:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/matrix_iterator.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_iterator.cpp:336:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_iterator.cpp:249:style:variableScope:The scope of the variable 'ofs0' can be reduced.
+src/modules/core/src/matrix_operations.cpp:6:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/matrix_operations.cpp:7:information:missingInclude:Include file: "opencv2/core/types_c.h" not found.
+src/modules/core/src/matrix_operations.cpp:8:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/matrix_operations.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_operations.cpp:1270:style:noExplicitConstructor:Class 'LessThanIdx' has a constructor with 1 argument that is not explicit.
+src/modules/core/src/matrix_operations.cpp:577:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_operations.cpp:578:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_operations.cpp:588:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_operations.cpp:589:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_operations.cpp:1303:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_operations.cpp:330:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:333:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:304:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:319:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:277:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:278:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:279:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:280:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:284:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:285:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:286:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:287:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:297:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:309:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:310:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:311:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:312:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_operations.cpp:937:style:knownConditionTrueFalse:Condition 'useOptimized' is always false
+src/modules/core/src/matrix_sparse.cpp:6:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/matrix_sparse.cpp:7:information:missingInclude:Include file: "opencv2/core/types_c.h" not found.
+src/modules/core/src/matrix_sparse.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_sparse.cpp:15:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:16:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:27:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:28:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:575:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:800:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_sparse.cpp:135:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:144:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:375:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:397:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:419:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:443:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:466:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:485:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:506:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:540:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:571:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:572:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:588:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:590:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_sparse.cpp:466:style:constVariablePointer:Variable 'elem' can be declared as pointer to const
+src/modules/core/src/matrix_sparse.cpp:485:style:constVariablePointer:Variable 'elem' can be declared as pointer to const
+src/modules/core/src/matrix_sparse.cpp:506:style:constVariablePointer:Variable 'elem' can be declared as pointer to const
+src/modules/core/src/matrix_wrap.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/matrix_wrap.cpp:6:information:missingInclude:Include file: "opencv2/core/mat.hpp" not found.
+src/modules/core/src/matrix_wrap.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/matrix_wrap.cpp:22:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:30:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:46:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:48:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:55:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:72:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:76:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:81:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:89:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:97:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:119:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:134:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:142:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:150:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:166:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:171:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:172:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:182:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:188:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:195:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:207:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:215:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:222:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:233:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:244:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:269:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:280:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:291:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:302:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:309:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:324:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:330:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:349:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:358:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:386:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:392:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:404:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:405:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:413:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:422:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:426:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:434:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:444:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:454:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:463:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:474:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:481:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:488:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:505:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:514:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:522:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:532:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:542:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:572:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:574:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:576:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:583:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:585:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:587:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:606:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:612:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:632:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:641:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:651:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:661:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:697:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:703:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:708:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:718:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:728:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:744:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:747:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:757:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:769:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:781:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:793:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:804:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:807:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:810:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:830:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:833:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:840:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:846:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:855:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:861:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:872:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:877:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:880:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:884:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:889:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:899:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:902:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:910:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:917:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:924:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:930:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:940:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:943:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:951:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:958:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:965:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:980:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:987:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:996:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1006:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1015:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1023:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1029:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1044:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1050:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1059:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1068:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1077:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1085:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1089:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1109:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1130:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1154:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1155:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1156:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1161:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1162:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1163:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1168:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1169:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1170:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1175:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1176:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1177:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1182:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1183:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1184:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1196:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1197:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1198:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1203:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1204:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1205:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1210:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1211:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1212:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1217:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1218:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1219:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1224:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1225:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1226:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1250:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1280:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1329:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1333:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1435:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1494:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1553:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1627:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1633:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1639:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1645:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1651:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1666:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1672:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1678:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1683:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1696:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1714:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1721:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1727:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1739:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1744:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1754:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1760:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1767:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1774:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1789:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1794:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1806:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1810:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1828:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1832:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1859:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1865:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1891:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1899:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1920:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1934:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1958:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1972:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1350:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1354:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1357:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1360:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1363:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1366:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1369:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1372:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1375:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1378:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1381:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1384:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1387:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1390:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1393:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1396:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1399:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1402:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1405:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1408:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1411:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1414:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1417:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:1420:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/matrix_wrap.cpp:302:style:constVariableReference:Variable 'v' can be declared as reference to const
+src/modules/core/src/matrix_wrap.cpp:1721:style:constVariableReference:Variable 'v' can be declared as reference to const
+src/modules/core/src/matrix_wrap.cpp:1744:style:constVariableReference:Variable 'v' can be declared as reference to const
+src/modules/core/src/matrix_wrap.cpp:1251:warning:incorrectStringBooleanError:Conversion of string literal "Can't reallocate empty Mat with locked layout (probably due to misused 'const' modifier)" to bool always evaluates to true.
+src/modules/core/src/matrix_wrap.cpp:1281:warning:incorrectStringBooleanError:Conversion of string literal "Can't reallocate empty UMat with locked layout (probably due to misused 'const' modifier)" to bool always evaluates to true.
+src/modules/core/src/matrix_wrap.cpp:1857:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1897:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1112:style:cstyleCast:C-style pointer casting
+src/modules/core/src/matrix_wrap.cpp:1133:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mean.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/mean.dispatch.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/mean.dispatch.cpp:8:information:missingInclude:Include file: "opencv2/core/openvx/ovx_defs.hpp" not found.
+src/modules/core/src/mean.dispatch.cpp:18:information:missingInclude:Include file: "mean.simd_declarations.hpp" not found.
+src/modules/core/src/mean.dispatch.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/mean.simd.hpp:316:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mean.simd.hpp:317:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mean.dispatch.cpp:143:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mean.dispatch.cpp:541:style:cstyleCast:C-style pointer casting
+src/modules/core/src/mean.dispatch.cpp:164:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mean.dispatch.cpp:542:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mean.dispatch.cpp:553:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mean.dispatch.cpp:566:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/mean.dispatch.cpp:542:portability:invalidPointerCast:Casting from double * to signed int * is not portable due to different binary data representations on different platforms.
+src/modules/core/src/mean.dispatch.cpp:553:portability:invalidPointerCast:Casting from double * to signed int * is not portable due to different binary data representations on different platforms.
+src/modules/core/src/mean.simd.hpp:314:style:constVariable:Variable 'sumSqrTab' can be declared as const array
+src/modules/core/src/mean.dispatch.cpp:198:style:shadowFunction:Local variable 'mean' shadows outer function
+src/modules/core/src/mean.dispatch.cpp:340:style:shadowFunction:Local variable 'mean' shadows outer function
+src/modules/core/src/merge.dispatch.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 13 configurations. Use --force to check all configurations.
+src/modules/core/src/merge.dispatch.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/merge.dispatch.cpp:10:information:missingInclude:Include file: "merge.simd_declarations.hpp" not found.
+src/modules/core/src/merge.dispatch.cpp:17:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/minmax.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations.
+src/modules/core/src/minmax.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/minmax.cpp:8:information:missingInclude:Include file: "opencv2/core/openvx/ovx_defs.hpp" not found.
+src/modules/core/src/minmax.cpp:1503:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CVAUX_STR is a macro then please configure it.
+src/modules/core/src/norm.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 16 configurations. Use --force to check all configurations.
+src/modules/core/src/norm.cpp:7:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/norm.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/norm.cpp:376:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:377:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:380:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:381:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:384:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:385:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:397:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:398:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:399:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:400:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:403:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:404:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:405:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:406:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:409:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:410:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:411:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:412:style:cstyleCast:C-style pointer casting
+src/modules/core/src/norm.cpp:734:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:760:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:761:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:773:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1221:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1249:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1250:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1251:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1264:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+src/modules/core/src/norm.cpp:1197:style:unusedStructMember:union member 'Anonymous2::i' is never used.
+src/modules/core/src/norm.cpp:1103:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_OCL_RUN_ is a macro then please configure it.
+src/modules/core/src/ocl.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 26 configurations. Use --force to check all configurations.
+src/modules/core/src/ocl_disabled.impl.hpp:5:information:missingInclude:Include file: "opencv2/core/ocl_genbase.hpp" not found.
+src/modules/core/src/ocl_disabled.impl.hpp:196:style:constParameterReference:Parameter 'dst' can be declared as reference to const
+src/modules/core/src/ocl_disabled.impl.hpp:197:style:constParameterReference:Parameter 'dst' can be declared as reference to const
+src/modules/core/src/ocl_disabled.impl.hpp:199:style:constParameterReference:Parameter 'ctx' can be declared as reference to const
+src/modules/core/src/ocl_disabled.impl.hpp:320:style:constParameterReference:Parameter 'platform_info' can be declared as reference to const
+src/modules/core/src/ocl_disabled.impl.hpp:341:style:constParameterReference:Parameter 'buildOptions' can be declared as reference to const
+src/modules/core/src/ocl_disabled.impl.hpp:195:style:constParameterPointer:Parameter 'platformID' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:195:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:195:style:constParameterPointer:Parameter 'deviceID' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:196:style:constParameterPointer:Parameter 'cl_mem_buffer' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:197:style:constParameterPointer:Parameter 'cl_mem_image' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:199:style:constParameterPointer:Parameter 'platform' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:199:style:constParameterPointer:Parameter 'context' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:199:style:constParameterPointer:Parameter 'device' can be declared as pointer to const
+src/modules/core/src/ocl_disabled.impl.hpp:314:style:constParameterPointer:Parameter 'buf' can be declared as pointer to const
+src/modules/core/src/ocl.cpp:67:information:missingInclude:Include file: "opencv2/core/ocl_genbase.hpp" not found.
+src/modules/core/src/ocl.cpp:68:information:missingInclude:Include file: "opencl_kernels_core.hpp" not found.
+src/modules/core/src/ocl.cpp:70:information:missingInclude:Include file: "opencv2/core/utils/lock.private.hpp" not found.
+src/modules/core/src/ocl.cpp:71:information:missingInclude:Include file: "opencv2/core/utils/filesystem.hpp" not found.
+src/modules/core/src/ocl.cpp:72:information:missingInclude:Include file: "opencv2/core/utils/filesystem.private.hpp" not found.
+src/modules/core/src/ocl.cpp:75:information:missingInclude:Include file: "opencv2/core/utils/allocator_stats.impl.hpp" not found.
+src/modules/core/src/ocl.cpp:88:information:missingInclude:Include file: "opencv2/core/bufferpool.hpp" not found.
+src/modules/core/src/ocl.cpp:111:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_clamdblas.hpp" not found.
+src/modules/core/src/ocl.cpp:112:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_clamdfft.hpp" not found.
+src/modules/core/src/ocl.cpp:114:information:missingInclude:Include file: "opencv2/core/opencl/runtime/opencl_core.hpp" not found.
+src/modules/core/src/ocl.cpp:2429:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_LOG_INFO is a macro then please configure it.
+src/modules/core/src/opencl/arithm.cl:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 54 configurations. Use --force to check all configurations.
+src/modules/core/src/opencl/arithm.cl:75:error:preprocessorErrorDirective:#error "Kernel configuration error: DEPTH_dst value is required"
+src/modules/core/src/opencl/arithm.cl:0:information:noValidConfiguration:This file is not analyzed. Cppcheck failed to extract a valid configuration. Use -v for more details.
+src/modules/core/src/opencl/fft.cl:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 14 configurations. Use --force to check all configurations.
+src/modules/core/src/opencl/fft.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/opencl/fft.cl:837:style:knownConditionTrueFalse:Condition 'x==0' is always true
+src/modules/core/src/opencl/fft.cl:837:style:shadowVariable:Local variable 'ind' shadows outer variable
+src/modules/core/src/opencl/fft.cl:332:style:unreadVariable:Variable 'tw_ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:487:style:unreadVariable:Variable 'k' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:543:style:unreadVariable:Variable 'ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:547:style:unreadVariable:Variable 'scale' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:623:style:unreadVariable:Variable 'ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:625:style:unreadVariable:Variable 'scale' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:682:style:unreadVariable:Variable 'scale' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:689:style:unreadVariable:Variable 'ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:817:style:unreadVariable:Variable 'ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:792:style:unreadVariable:Variable 'ind' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:545:style:unreadVariable:Variable 'scale' is assigned a value that is never used.
+src/modules/core/src/opencl/fft.cl:680:style:unreadVariable:Variable 'scale' is assigned a value that is never used.
+src/modules/core/src/opencl/gemm.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+src/modules/core/src/opencl/gemm.cl:54:style:unreadVariable:Variable 'lidx' is assigned a value that is never used.
+src/modules/core/src/opencl/gemm.cl:55:style:unreadVariable:Variable 'lidy' is assigned a value that is never used.
+src/modules/core/src/opencl/intel_gemm.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.

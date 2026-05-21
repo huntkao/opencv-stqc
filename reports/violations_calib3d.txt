@@ -1,0 +1,687 @@
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_precomp.hpp:7:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_precomp.hpp:8:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/opencl/perf_stereobm.cpp:44:information:missingInclude:Include file: "opencv2/ts/ocl_perf.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/opencl/perf_stereobm.cpp:70:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If OCL_TEST_CYCLE is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_affine2d.cpp:50:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_cicrlesGrid.cpp:37:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_pnp.cpp:7:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_stereosgbm.cpp:51:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_stereosgbm.cpp:53:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/perf/perf_undistort.cpp:15:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If TEST_CYCLE is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:45:information:missingInclude:Include file: "opencv2/core/utility.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:47:information:missingInclude:Include file: "opencv2/core/private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:49:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:50:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:51:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/precomp.hpp:54:information:missingInclude:Include file: "opencv2/core/ocl.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.h:46:style:noExplicitConstructor:Class 'ap3p' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:165:style:constVariable:Variable 'w1' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:166:style:constVariable:Variable 'w2' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:167:style:constVariable:Variable 'w3' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:177:style:constVariable:Variable 'b2' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:178:style:constVariable:Variable 'b3' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:226:style:constVariable:Variable 'coeffs' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ap3p.cpp:282:style:constVariable:Variable 'rp3' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.hpp:57:style:noExplicitConstructor:Class 'CirclesGridClusterFinder' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.hpp:90:style:noExplicitConstructor:Class 'Graph' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.hpp:112:style:noExplicitConstructor:Struct 'Path' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:138:style:noExplicitConstructor:Struct 'ChessBoardCorner' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:174:style:noExplicitConstructor:Struct 'ChessBoardQuad' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:236:style:noExplicitConstructor:Class 'ChessBoardDetector' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1014:style:cstyleCast:C-style reference casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1316:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1623:style:cstyleCast:C-style reference casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:2041:style:redundantAssignment:Variable 'count' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1175:style:constParameterReference:Parameter 'corner' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1349:style:constParameterReference:Parameter 'quad_group' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:659:style:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:754:style:useStlAlgorithm:Consider using std::find_if algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1269:warning:negativeContainerIndex:Array index -1 is out of bounds.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:1298:warning:negativeContainerIndex:Array index -1 is out of bounds.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:89:information:missingInclude:Include file: "opencv2/highgui.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:90:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:44:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calib3d_c_api.h:47:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calib3d_c_api.h:48:information:missingInclude:Include file: "opencv2/calib3d/calib3d_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:96:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:97:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:107:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:108:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:125:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:126:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:136:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:137:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:597:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:598:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1180:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1181:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1964:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1965:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2467:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2831:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2847:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2848:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2849:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2850:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:4001:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:4038:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:4074:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:4238:style:redundantInitialization:Redundant initialization for 'R3'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:395:style:variableScope:The scope of the variable 't' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1053:style:variableScope:The scope of the variable 'i' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1117:style:variableScope:The scope of the variable 'h1_norm' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1117:style:variableScope:The scope of the variable 'h2_norm' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1896:style:variableScope:The scope of the variable 'nimages' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1898:style:variableScope:The scope of the variable 'i' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1898:style:variableScope:The scope of the variable 'ni' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2331:style:variableScope:The scope of the variable 'iofs' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2802:style:variableScope:The scope of the variable 'i' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2802:style:variableScope:The scope of the variable 'j' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3589:style:variableScope:The scope of the variable 'ndistCoeffs' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:344:style:constVariable:Variable 'drrt' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:347:style:constVariable:Variable 'd_r_x_' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:915:style:constVariable:Variable 'dxdt' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:915:style:constVariable:Variable 'dydt' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:935:style:constVariable:Variable 'dx0dr' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:941:style:constVariable:Variable 'dy0dr' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:947:style:constVariable:Variable 'dz0dr' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:974:style:constVariable:Variable 'dxdo' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:977:style:constVariable:Variable 'dydo' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:319:style:unreadVariable:Variable 'J[7]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:319:style:unreadVariable:Variable 'J[11]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:319:style:unreadVariable:Variable 'J[21]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:356:style:unreadVariable:Variable 'J[i*9+k]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:419:style:unreadVariable:Variable 'J[7]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:419:style:unreadVariable:Variable 'J[11]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:419:style:unreadVariable:Variable 'J[21]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1350:style:unreadVariable:Variable 'a[4]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3196:style:unreadVariable:Variable 'matR[0][0]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3197:style:unreadVariable:Variable 'matR[0][1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3198:style:unreadVariable:Variable 'matR[1][1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3211:style:unreadVariable:Variable 'matR[0][0]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3212:style:unreadVariable:Variable 'matR[0][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3213:style:unreadVariable:Variable 'matR[1][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3214:style:unreadVariable:Variable 'matR[2][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3232:style:unreadVariable:Variable 'matR[0][1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3233:style:unreadVariable:Variable 'matR[0][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3234:style:unreadVariable:Variable 'matR[1][1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3235:style:unreadVariable:Variable 'matR[1][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3236:style:unreadVariable:Variable 'matR[2][2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration_handeye.cpp:6:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration_handeye.cpp:790:style:constParameterReference:Parameter 'wtb' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration_handeye.cpp:790:style:constParameterReference:Parameter 'ctg' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/checkchessboard.cpp:43:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/checkchessboard.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:6:information:missingInclude:Include file: "opencv2/flann.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:8:information:missingInclude:Include file: "opencv2/core.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:9:information:missingInclude:Include file: "opencv2/features2d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:8:information:missingInclude:Include file: "math.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:166:warning:uninitMemberVar:Member variable 'Parameters::max_tests' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:166:warning:uninitMemberVar:Member variable 'Parameters::super_resolution' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:166:warning:uninitMemberVar:Member variable 'Parameters::larger' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:166:warning:uninitMemberVar:Member variable 'Parameters::marker' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2316:style:unusedPrivateFunction:Unused private function: 'Board::drawEllipses'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:156:performance:useInitializationList:Variable 'chessboard_size' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:171:performance:useInitializationList:Variable 'chessboard_size' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:45:style:noExplicitConstructor:Class 'FastX' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:785:style:noExplicitConstructor:Class 'Chessboard' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:301:style:noExplicitConstructor:Class 'Board' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.hpp:788:performance:returnByReference:Function 'getPara()' should return member 'parameters' by const reference.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:427:style:knownConditionTrueFalse:Condition 'val1>val2' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:446:style:knownConditionTrueFalse:Condition 'val1>val2' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1253:style:knownConditionTrueFalse:Condition '!init(ipoints)' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2178:style:knownConditionTrueFalse:Condition '_row' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3191:style:knownConditionTrueFalse:Condition 'btop' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3200:style:knownConditionTrueFalse:Condition 'bbottom' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3211:style:knownConditionTrueFalse:Condition 'bleft' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3229:style:knownConditionTrueFalse:Condition 'bleft' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3229:style:knownConditionTrueFalse:Condition 'btop' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3229:style:knownConditionTrueFalse:Condition 'bright' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3229:style:knownConditionTrueFalse:Condition 'bbottom' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3824:style:knownConditionTrueFalse:Condition '!useProvidedKeyPoints' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3927:style:redundantInitialization:Redundant initialization for 'meta'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:391:style:variableScope:The scope of the variable 'signal' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:391:style:variableScope:The scope of the variable 'noise' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:391:style:variableScope:The scope of the variable 'rating' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:392:style:variableScope:The scope of the variable 'count1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:393:style:variableScope:The scope of the variable 'val1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:393:style:variableScope:The scope of the variable 'val2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:394:style:variableScope:The scope of the variable 'wrap_around' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:395:style:variableScope:The scope of the variable 'pend' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:488:style:variableScope:The scope of the variable 'val1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:488:style:variableScope:The scope of the variable 'val2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:488:style:variableScope:The scope of the variable 'wrap_around' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:489:style:variableScope:The scope of the variable 'pimages1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:489:style:variableScope:The scope of the variable 'pimages2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:489:style:variableScope:The scope of the variable 'pimages3' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:489:style:variableScope:The scope of the variable 'pimages4' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1892:performance:passedByValue:Function parameter 'points' should be passed by const reference.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3610:style:constVariableReference:Variable 'board' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1328:style:constVariableReference:Variable 'cell' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2468:style:constVariablePointer:Variable 'p3' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2557:style:constVariablePointer:Variable 'p3' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2646:style:constVariablePointer:Variable 'p3' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2736:style:constVariablePointer:Variable 'p3' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3021:style:constVariablePointer:Variable 'start_cell' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1331:style:useStlAlgorithm:Consider using std::find_if algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:407:style:unreadVariable:Variable 'rating' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:600:style:unusedVariable:Unused variable: windows
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:1337:warning:invalidFunctionArg:Invalid longestPaths.at() argument nr 1. The value is -1 but the valid values are '0:'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:650:style:constParameterReference:Parameter 'rng' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:1279:style:constParameterReference:Parameter 'basisGraphs' can be declared as reference to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:52:information:missingInclude:Include file: "opencv2/opencv_modules.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:54:information:missingInclude:Include file: "opencv2/highgui.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/compat_ptsetreg.cpp:44:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.cpp:637:style:unusedPrivateFunction:Unused private function: 'dls::mean'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.h:118:style:unusedPrivateFunction:Unused private function: 'EigenvalueDecomposition::alloc_2d'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.h:729:style:noExplicitConstructor:Class 'EigenvalueDecomposition' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.h:174:style:knownConditionTrueFalse:Condition 'i<low' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.cpp:236:style:redundantInitialization:Redundant initialization for 'H'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/dls.cpp:21:information:missingInclude:Include file: "opencv2/core/eigen.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.h:5:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:201:warning:funcArgOrderDifferent:Function 'copy_R_and_t' argument order different: declaration 'R_dst, t_dst, R_src, t_src' definition 'R_src, t_src, R_dst, t_dst'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:95:style:constVariablePointer:Variable 'ci' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:97:style:constVariablePointer:Variable 'pi' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:144:style:constVariablePointer:Variable 'a' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:253:style:constVariablePointer:Variable 'pc' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:254:style:constVariablePointer:Variable 'pw' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:317:style:constVariablePointer:Variable 'pw' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:621:style:constVariablePointer:Variable 'ppAij' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:92:style:unreadVariable:Variable 'cc[3*i+j-1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:257:style:unreadVariable:Variable 'abt[3*j]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:258:style:unreadVariable:Variable 'abt[3*j+1]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:259:style:unreadVariable:Variable 'abt[3*j+2]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:166:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:169:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:507:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:508:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:507:portability:invalidPointerCast:Casting from float * to signed short * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:759:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:760:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:761:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:762:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:763:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:764:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:765:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:767:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:768:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:783:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:784:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:785:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:786:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:937:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:938:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:939:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:940:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:941:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:942:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:943:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:944:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:945:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:947:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:948:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:949:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:950:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:951:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:952:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:953:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:954:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:955:style:clarifyCalculation:Clarify calculation precedence for '&' and '?'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:957:style:unreadVariable:Variable 'intrinsicLeft_errors.isEstimate' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fisheye.cpp:958:style:unreadVariable:Variable 'intrinsicRight_errors.isEstimate' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/five-point.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac.hpp:424:warning:uninitMemberVar:Member variable 'SPRT_history::epsilon' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac.hpp:424:warning:uninitMemberVar:Member variable 'SPRT_history::delta' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac.hpp:424:warning:uninitMemberVar:Member variable 'SPRT_history::A' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac.hpp:311:warning:duplInheritedMember:The class 'EssentialDegeneracy' defines member function with name 'create' also defined in its parent class 'EpipolarGeometryDegeneracy'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/five-point.cpp:42:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/five-point.cpp:375:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/five-point.cpp:151:style:constParameterPointer:Parameter 'e' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/five-point.cpp:361:style:constVariable:Variable 'perm' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:221:performance:useInitializationList:Variable 'src' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:67:style:missingOverride:The function 'checkSubset' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:118:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:193:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:774:style:missingOverride:The function 'checkSubset' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:780:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:796:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:324:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:325:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:326:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:336:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:168:style:constVariable:Variable 'Lx' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:169:style:constVariable:Variable 'Ly' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:200:style:constVariable:Variable 'Hf' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:501:style:constVariablePointer:Variable 'f2' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/fundam.cpp:173:style:unreadVariable:Variable 'LtL[j][k]' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:107:style:missingOverride:The destructor '~HomographyDecompZhang' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:110:style:missingOverride:The function 'decompose' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:118:style:missingOverride:The destructor '~HomographyDecompInria' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:121:style:missingOverride:The function 'decompose' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:560:style:useStlAlgorithm:Consider using std::copy_if algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:244:style:unusedPrivateFunction:Unused private function: 'PoseSolver::generateSquareObjectCorners3D'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:254:style:unusedPrivateFunction:Unused private function: 'PoseSolver::generateSquareObjectCorners2D'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:264:style:unusedPrivateFunction:Unused private function: 'PoseSolver::meanSceneDepth'
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:855:style:redundantInitialization:Redundant initialization for 'R'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:308:style:variableScope:The scope of the variable 'd' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:285:style:constParameterPointer:Parameter 'input' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:314:style:constParameterPointer:Parameter 'input' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:60:style:constParameterPointer:Parameter 'cost' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:61:style:constParameterPointer:Parameter 'bestDisp' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.h:11:style:noExplicitConstructor:Class 'p3p' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:182:style:knownConditionTrueFalse:Condition '!align(M_orig,X0,Y0,Z0,X1,Y1,Z1,X2,Y2,Z2,R[nb_solutions],t[nb_solutions])' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:223:style:constParameter:Parameter 'distances' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:223:style:constParameter:Parameter 'cosines' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:315:style:constParameter:Parameter 'M_end' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/p3p.cpp:390:style:constVariable:Variable 'Id' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/polynom_solver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/polynom_solver.cpp:108:style:variableScope:The scope of the variable 'b3' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:82:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:90:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:91:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:92:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:90:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:91:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:92:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:144:style:constVariablePointer:Variable 'objectVectors' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:145:style:constVariablePointer:Variable 'invMatrix' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/posit.cpp:270:style:constParameterPointer:Parameter 'a' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:770:performance:useInitializationList:Variable 'src' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:828:performance:useInitializationList:Variable 'src' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:81:style:noExplicitConstructor:Class 'RANSACPointSetRegistrator' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:268:style:noExplicitConstructor:Class 'LMeDSPointSetRegistrator' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:160:style:missingOverride:The function 'run' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:256:style:missingOverride:The function 'setCallback' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:272:style:missingOverride:The function 'run' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:410:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:448:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:475:style:missingOverride:The function 'checkSubset' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:527:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:551:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:579:style:missingOverride:The function 'checkSubset' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:605:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:665:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:694:style:missingOverride:The function 'checkSubset' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:718:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/quadsubpix.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/quadsubpix.cpp:114:warning:negativeContainerIndex:Array index -1 is out of bounds.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:58:information:missingInclude:Include file: "opencv2/core/utils/buffer_area.private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:555:warning:uninitDerivedMemberVar:Member variable 'RHO_HEST::prng' is not initialized in the constructor. Maybe it should be initialized directly in the class RHO_HEST?
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::arg' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::ctrl' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::curr' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::best' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::nr' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::eval' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitMemberVarPrivate:Member variable 'RHO_HEST_REFC::lm' is not initialized in the copy constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:611:warning:uninitDerivedMemberVarPrivate:Member variable 'RHO_HEST::prng' is not initialized in the copy constructor. Maybe it should be initialized directly in the class RHO_HEST?
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:333:style:missingOverride:The destructor '~RHO_HEST_REFC' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:336:style:missingOverride:The function 'initialize' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:337:style:missingOverride:The function 'finalize' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:338:style:missingOverride:The function 'ensureCapacity' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:339:style:missingOverride:The function 'rhoHest' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1238:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1376:style:variableScope:The scope of the variable 'isInlier' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:2065:style:variableScope:The scope of the variable 'gain' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1238:style:constVariablePointer:Variable 'src' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1238:style:constVariablePointer:Variable 'dst' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1350:style:constVariablePointer:Variable 'H' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:1797:style:constParameterPointer:Parameter 'packedPoints' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:512:performance:useInitializationList:Variable 'objectPoints' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:144:style:noExplicitConstructor:Class 'PnPRansacCallback' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:151:style:missingOverride:The function 'runKernel' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:167:style:missingOverride:The function 'computeError' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:796:style:duplicateCondition:The if condition is the same as the previous if condition
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:549:style:redundantAssignment:Variable 'err' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:873:style:variableScope:The scope of the variable 'reprojErr1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:873:style:variableScope:The scope of the variable 'reprojErr2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:946:style:variableScope:The scope of the variable 'reprojErr1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:946:style:variableScope:The scope of the variable 'reprojErr2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:725:style:unreadVariable:Variable 'residuals_1' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:52:information:missingInclude:Include file: "opencl_kernels_calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:53:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:54:information:missingInclude:Include file: "opencv2/core/utils/buffer_area.private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:72:performance:useInitializationList:Variable 'roi2' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1152:performance:useInitializationList:Variable 'params' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1157:performance:useInitializationList:Variable 'params' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:61:style:noExplicitConstructor:Struct 'StereoBMParams' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1092:style:redundantAssignment:Variable 'part' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1097:style:redundantAssignment:Variable 'part' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1128:style:redundantAssignment:Variable 'part' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1133:style:redundantAssignment:Variable 'part' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:689:style:constVariablePointer:Variable 'hsad_sub' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:511:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:634:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:417:style:variableScope:The scope of the variable 'lptr_sub' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:961:style:constParameterPointer:Parameter 'state' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:55:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:56:information:missingInclude:Include file: "opencv2/core/utils/buffer_area.private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2190:performance:useInitializationList:Variable 'params' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2198:performance:useInitializationList:Variable 'params' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2179:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2180:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2046:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2353:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2355:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2357:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2037:style:redundantInitialization:Redundant initialization for 'cur_disp'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1490:style:variableScope:The scope of the variable 'INVALID_DISP_SCALED' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1874:style:variableScope:The scope of the variable 'tmp' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1980:style:variableScope:The scope of the variable 'tmp' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2175:style:variableScope:The scope of the variable 'dst_row' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2176:style:variableScope:The scope of the variable 'src_row' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1302:style:constVariablePointer:Variable 'Lr_ppr' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1344:style:constVariablePointer:Variable 'Lr_ppr' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2040:style:constVariablePointer:Variable 'horPassCostVolume' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2176:style:constVariablePointer:Variable 'src_row' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:872:style:redundantInitialization:Redundant initialization for 'minL0'. The initialized value is overwritten before it is read.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:1371:style:redundantAssignment:Variable 'minLr' is reassigned a value before the old one has been used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:43:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:316:style:duplicateExpression:Same expression on both sides of '/='.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:327:style:duplicateExpression:Same expression on both sides of '/='.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:198:style:variableScope:The scope of the variable 'x1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:198:style:variableScope:The scope of the variable 'y1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:198:style:variableScope:The scope of the variable 'x2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:198:style:variableScope:The scope of the variable 'y2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:199:style:variableScope:The scope of the variable 'scale' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'f1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'f2' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'a' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'b' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'c' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:200:style:variableScope:The scope of the variable 'd' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:203:style:variableScope:The scope of the variable 't_min' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/triangulate.cpp:203:style:variableScope:The scope of the variable 's_val' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.simd.hpp:44:information:missingInclude:Include file: "opencv2/core/hal/intrin.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:49:information:missingInclude:Include file: "undistort.simd_declarations.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:327:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:328:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:329:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:330:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.simd.hpp:113:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.simd.hpp:114:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.simd.hpp:113:portability:invalidPointerCast:Casting from float * to signed short * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:346:style:variableScope:The scope of the variable 'x0' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:346:style:variableScope:The scope of the variable 'y0' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:481:style:constVariablePointer:Variable 'pR' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:481:style:constVariablePointer:Variable 'pP' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:481:style:constVariablePointer:Variable 'pD' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:346:style:unreadVariable:Variable 'x0' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:346:style:unreadVariable:Variable 'y0' is assigned a value that is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/upnp.h:52:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:337:warning:duplInheritedMember:The class 'EssentialDegeneracy' defines member function with name 'create' also defined in its parent class 'EpipolarGeometryDegeneracy'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:16:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:37:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:86:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/degeneracy.cpp:167:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:61:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:137:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:153:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:45:information:missingInclude:Include file: "opencv_lapack.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/dls_solver.cpp:162:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:255:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:31:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:123:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:144:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:178:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:321:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:43:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:44:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:46:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:47:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:10:information:missingInclude:Include file: "opencv_lapack.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:155:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/essential_solver.cpp:186:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:231:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:240:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:246:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:295:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:303:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:345:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:353:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:412:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:420:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:471:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:480:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:531:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:539:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:573:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:627:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:594:style:variableScope:The scope of the variable 'x1_m' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:594:style:variableScope:The scope of the variable 'y1_m' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:594:style:variableScope:The scope of the variable 'x2_m' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/estimator.cpp:594:style:variableScope:The scope of the variable 'y2_m' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:19:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:126:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:162:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:209:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:252:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:31:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:32:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:34:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:35:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:177:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:178:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:180:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:181:style:truncLongCastAssignment:float result is assigned to double variable. If the variable is double to avoid loss of information, then you have loss of information.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/fundamental_solver.cpp:313:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:18:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:49:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:102:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:199:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:250:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/homography_solver.cpp:171:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/local_optimization.cpp:7:information:missingInclude:Include file: "opencv2/imgproc/detail/gcgraph.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/local_optimization.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/local_optimization.cpp:583:performance:useInitializationList:Variable 'inliers' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/local_optimization.cpp:101:style:variableScope:The scope of the variable 'tmp_squared_distance' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:26:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:118:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:160:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:276:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:240:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/pnp_solver.cpp:12:information:missingInclude:Include file: "opencv_lapack.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/quality.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/quality.cpp:381:performance:useInitializationList:Variable 'points_random_pool' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/quality.cpp:92:style:variableScope:The scope of the variable 'err' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/quality.cpp:313:style:useStlAlgorithm:Consider using std::count_if algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:636:performance:useInitializationList:Variable 'sampler' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:639:performance:useInitializationList:Variable 'score' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:839:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:962:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:969:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/ransac_solvers.cpp:22:style:unusedStructMember:class member 'RansacOutputImpl::errors' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/termination.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:7:information:missingInclude:Include file: "opencv2/flann/miniflann.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:216:performance:useInitializationList:Variable 'subset' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:24:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:25:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:33:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:41:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:58:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:59:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:67:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:81:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:85:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:86:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:418:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:419:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:476:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:235:style:variableScope:The scope of the variable 'num' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:257:style:variableScope:The scope of the variable 'num' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:271:style:variableScope:The scope of the variable 'num' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:241:style:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:262:style:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/usac/utils.cpp:276:style:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_precomp.hpp:10:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_precomp.hpp:11:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/opencl/test_stereobm.cpp:44:information:missingInclude:Include file: "cvconfig.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/opencl/test_stereobm.cpp:45:information:missingInclude:Include file: "opencv2/ts/ocl_test.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/opencl/test_stereobm.cpp:80:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_affine2d_estimator.cpp:46:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_affine3.cpp:44:information:missingInclude:Include file: "opencv2/core/affine.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_affine3.cpp:82:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_affine3d_estimator.cpp:188:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_affine_partial2d_estimator.cpp:46:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If CV_ENUM is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:6:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:651:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:43:information:missingInclude:Include file: "opencv2/calib3d/calib3d_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1727:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:424:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_badarg.cpp:44:information:missingInclude:Include file: "opencv2/core/types_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_badarg.cpp:395:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_tilt.cpp:44:information:missingInclude:Include file: "opencv2/ts/cuda_test.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_tilt.cpp:402:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chessboardgenerator.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chessboardgenerator.hpp:23:style:noExplicitConstructor:Class 'ChessBoardGenerator' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chessboardgenerator.cpp:71:style:noExplicitConstructor:Struct 'Mult' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:632:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_badarg.cpp:44:information:missingInclude:Include file: "opencv2/calib3d/calib3d_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_badarg.cpp:113:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:43:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:44:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:158:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_compose_rt.cpp:213:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:43:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:241:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_decompose_projection.cpp:138:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_filter_homography_decomp.cpp:44:information:missingInclude:Include file: "opencv2/calib3d.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_filter_homography_decomp.cpp:573:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_fisheye.cpp:46:information:missingInclude:Include file: "opencv2/videoio.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_fisheye.cpp:72:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_fundam.cpp:43:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_fundam.cpp:44:information:missingInclude:Include file: "opencv2/calib3d/calib3d_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_fundam.cpp:1653:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_homography.cpp:576:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_homography_decomp.cpp:135:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_reproject_image_to_3d.cpp:171:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_solvepnp_ransac.cpp:699:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:854:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_translation3d_estimator.cpp:47:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_undistort.cpp:44:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_undistort.cpp:724:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_undistort_badarg.cpp:43:information:missingInclude:Include file: "opencv2/core/core_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_undistort_badarg.cpp:265:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_undistort_points.cpp:95:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_usac.cpp:226:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:486:style:unusedFunction:The function 'findChessboardCorners' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:2078:style:unusedFunction:The function 'drawChessboardCorners' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1883:style:unusedFunction:The function 'cvCalibrateCamera4' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:1935:style:unusedFunction:The function 'cvCalibrationMatrixValues' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:2445:style:unusedFunction:The function 'cvStereoCalibrate' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration.cpp:3094:style:unusedFunction:The function 'cvReprojectImageTo3D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration_handeye.cpp:693:style:unusedFunction:The function 'calibrateHandEye' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibration_handeye.cpp:879:style:unusedFunction:The function 'calibrateRobotWorldHandEye' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:800:style:unusedFunction:The function 'getAxes' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:858:style:unusedFunction:The function 'isInside' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:940:style:unusedFunction:The function 'valid' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:953:style:unusedFunction:The function 'checkCorner' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1278:style:unusedFunction:The function 'setAngles' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1315:style:unusedFunction:The function 'isHorizontal' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1366:style:unusedFunction:The function 'getCells' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1504:style:unusedFunction:The function 'estimatePose' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1539:style:unusedFunction:The function 'getBlackAngle' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:1544:style:unusedFunction:The function 'getWhiteAngle' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:2274:style:unusedFunction:The function 'isCellEmpty' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3095:style:unusedFunction:The function 'maskImage' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3168:style:unusedFunction:The function 'findNextPoint' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3233:style:unusedFunction:The function 'getMapping' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3404:style:unusedFunction:The function 'getPara' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3844:style:unusedFunction:The function 'findChessboardCornersSB' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/chessboard.cpp:3953:style:unusedFunction:The function 'estimateChessboardSharpness' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:1348:style:unusedFunction:The function 'drawBasis' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:1357:style:unusedFunction:The function 'drawBasisGraphs' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/circlesgrid.cpp:1394:style:unusedFunction:The function 'drawHoles' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/compat_ptsetreg.cpp:368:style:unusedFunction:The function 'cvFindFundamentalMat' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/epnp.cpp:201:style:unusedFunction:The function 'copy_R_and_t' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:455:style:unusedFunction:The function 'decomposeHomographyMat' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/homography_decomp.cpp:502:style:unusedFunction:The function 'filterHomographyDecompByVisibleRefpoints' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:244:style:unusedFunction:The function 'generateSquareObjectCorners3D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:254:style:unusedFunction:The function 'generateSquareObjectCorners2D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ippe.cpp:264:style:unusedFunction:The function 'meanSceneDepth' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:198:style:unusedFunction:The function 'setMaxIters' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:140:style:unusedFunction:The function 'stereoBM' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:285:style:unusedFunction:The function 'prefilter_norm' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:314:style:unusedFunction:The function 'prefilter_xsobel' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:879:style:unusedFunction:The function 'estimateAffine3D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:903:style:unusedFunction:The function 'estimateTranslation3D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/ptsetreg.cpp:1018:style:unusedFunction:The function 'estimateAffinePartial2D' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/quadsubpix.cpp:77:style:unusedFunction:The function 'fitCurve2Order' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/quadsubpix.cpp:82:style:unusedFunction:The function 'findCurvesCross' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:484:style:unusedFunction:The function 'rhoSeed' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:91:style:unusedFunction:The function 'drawFrameAxes' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:756:style:unusedFunction:The function 'solvePnPRefineLM' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/solvepnp.cpp:765:style:unusedFunction:The function 'solvePnPRefineVVS' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1299:style:unusedFunction:The function 'getMinDisparity' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1300:style:unusedFunction:The function 'setMinDisparity' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1302:style:unusedFunction:The function 'getNumDisparities' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1303:style:unusedFunction:The function 'setNumDisparities' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1305:style:unusedFunction:The function 'getBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1306:style:unusedFunction:The function 'setBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1308:style:unusedFunction:The function 'getSpeckleWindowSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1309:style:unusedFunction:The function 'setSpeckleWindowSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1311:style:unusedFunction:The function 'getSpeckleRange' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1312:style:unusedFunction:The function 'setSpeckleRange' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1314:style:unusedFunction:The function 'getDisp12MaxDiff' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1315:style:unusedFunction:The function 'setDisp12MaxDiff' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1317:style:unusedFunction:The function 'getPreFilterType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1318:style:unusedFunction:The function 'setPreFilterType' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1320:style:unusedFunction:The function 'getPreFilterSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1321:style:unusedFunction:The function 'setPreFilterSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1323:style:unusedFunction:The function 'getPreFilterCap' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1324:style:unusedFunction:The function 'setPreFilterCap' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1326:style:unusedFunction:The function 'getTextureThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1327:style:unusedFunction:The function 'setTextureThreshold' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1329:style:unusedFunction:The function 'getUniquenessRatio' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1330:style:unusedFunction:The function 'setUniquenessRatio' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1332:style:unusedFunction:The function 'getSmallerBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1333:style:unusedFunction:The function 'setSmallerBlockSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1335:style:unusedFunction:The function 'getROI1' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1336:style:unusedFunction:The function 'setROI1' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1338:style:unusedFunction:The function 'getROI2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1339:style:unusedFunction:The function 'setROI2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1341:style:unusedFunction:The function 'write' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereobm.cpp:1358:style:unusedFunction:The function 'read' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:426:style:unusedFunction:The function 'swapLr' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2255:style:unusedFunction:The function 'getP1' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2256:style:unusedFunction:The function 'setP1' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2258:style:unusedFunction:The function 'getP2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2259:style:unusedFunction:The function 'setP2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2261:style:unusedFunction:The function 'getMode' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/stereosgbm.cpp:2262:style:unusedFunction:The function 'setMode' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:218:style:unusedFunction:The function 'cvUndistort2' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/undistort.dispatch.cpp:556:style:unusedFunction:The function 'initWideAngleProjMap' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chessboardgenerator.cpp:63:style:unusedFunction:The function 'cornersSize' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:60:style:staticFunction:The function 'calcDisp' should have static linkage since it is not used outside of its translation unit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:88:style:staticFunction:The function 'calcCostBorder' should have static linkage since it is not used outside of its translation unit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/opencl/stereobm.cl:122:style:staticFunction:The function 'calcCostInside' should have static linkage since it is not used outside of its translation unit.
+nofile:0:information:checkersReport:Active checkers: There was critical errors (use --checkers-report=<filename> to see details)

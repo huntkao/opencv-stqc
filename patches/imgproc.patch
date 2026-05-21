@@ -1,0 +1,153 @@
+diff --git a/modules/imgproc/src/box_filter.dispatch.cpp b/modules/imgproc/src/box_filter.dispatch.cpp
+index c9ec693..698f2ae 100644
+--- a/modules/imgproc/src/box_filter.dispatch.cpp
++++ b/modules/imgproc/src/box_filter.dispatch.cpp
+@@ -89,7 +89,7 @@ static bool ocl_boxFilter3x3_8UC1( InputArray _src, OutputArray _dst, int ddepth
+     globalsize[1] = size.height / 2;
+ 
+     char build_opts[1024];
+-    sprintf(build_opts, "-D %s %s", borderMap[borderType], normalize ? "-D NORMALIZE" : "");
++    snprintf(build_opts, sizeof(build_opts), "-D %s %s", borderMap[borderType], normalize ? "-D NORMALIZE" : "");
+ 
+     ocl::Kernel kernel("boxFilter3x3_8UC1_cols16_rows2", cv::ocl::imgproc::boxFilter3x3_oclsrc, build_opts);
+     if (kernel.empty())
+@@ -196,7 +196,7 @@ static bool ocl_boxFilter( InputArray _src, OutputArray _dst, int ddepth,
+         globalsize[0] = roundUp(globalsize[0], wgRound);
+ 
+         char build_options[1024], cvt[2][40];
+-        sprintf(build_options, "-D cn=%d "
++        snprintf(build_options, sizeof(build_options), "-D cn=%d "
+                 "-D ANCHOR_X=%d -D ANCHOR_Y=%d -D KERNEL_SIZE_X=%d -D KERNEL_SIZE_Y=%d "
+                 "-D PX_LOAD_VEC_SIZE=%d -D PX_LOAD_NUM_PX=%d "
+                 "-D PX_PER_WI_X=%d -D PX_PER_WI_Y=%d -D PRIV_DATA_WIDTH=%d -D %s -D %s "
+diff --git a/modules/imgproc/src/color.hpp b/modules/imgproc/src/color.hpp
+index e4a5052..2d99fbb 100644
+--- a/modules/imgproc/src/color.hpp
++++ b/modules/imgproc/src/color.hpp
+@@ -219,6 +219,7 @@ struct OclHelper
+     OclHelper( InputArray _src, OutputArray _dst, int dcn) :
+         nArgs(0)
+     {
++        globalSize[0] = globalSize[1] = 0;
+         src = _src.getUMat();
+         Size sz = src.size(), dstSz;
+         int scn = src.channels();
+diff --git a/modules/imgproc/src/connectedcomponents.cpp b/modules/imgproc/src/connectedcomponents.cpp
+index c3a3f6f..7258ea9 100644
+--- a/modules/imgproc/src/connectedcomponents.cpp
++++ b/modules/imgproc/src/connectedcomponents.cpp
+@@ -303,7 +303,7 @@ namespace cv{
+             FirstScan8Connectivity(const cv::Mat& img, cv::Mat& imgLabels, LabelT *P, int *chunksSizeAndLabels)
+                 : img_(img), imgLabels_(imgLabels), P_(P), chunksSizeAndLabels_(chunksSizeAndLabels){}
+ 
+-            FirstScan8Connectivity&  operator=(const FirstScan8Connectivity& ) { return *this; }
++            FirstScan8Connectivity& operator=(const FirstScan8Connectivity&) = delete;
+ 
+             void operator()(const cv::Range& range2) const CV_OVERRIDE
+             {
+@@ -407,7 +407,7 @@ namespace cv{
+             FirstScan4Connectivity(const cv::Mat& img, cv::Mat& imgLabels, LabelT *P, int *chunksSizeAndLabels)
+                 : img_(img), imgLabels_(imgLabels), P_(P), chunksSizeAndLabels_(chunksSizeAndLabels){}
+ 
+-            FirstScan4Connectivity&  operator=(const FirstScan4Connectivity& ) { return *this; }
++            FirstScan4Connectivity& operator=(const FirstScan4Connectivity&) = delete;
+ 
+             void operator()(const cv::Range& range2) const CV_OVERRIDE
+             {
+@@ -486,7 +486,7 @@ namespace cv{
+             SecondScan(cv::Mat& imgLabels, const LabelT *P, StatsOp& sop, StatsOp *sopArray, LabelT& nLabels)
+                 : imgLabels_(imgLabels), P_(P), sop_(sop), sopArray_(sopArray), nLabels_(nLabels){}
+ 
+-            SecondScan&  operator=(const SecondScan& ) { return *this; }
++            SecondScan& operator=(const SecondScan&) = delete;
+ 
+             void operator()(const cv::Range& range2) const CV_OVERRIDE
+             {
+@@ -859,7 +859,7 @@ namespace cv{
+             FirstScan(const cv::Mat& img, cv::Mat& imgLabels, LabelT *P, int *chunksSizeAndLabels)
+                 : img_(img), imgLabels_(imgLabels), P_(P), chunksSizeAndLabels_(chunksSizeAndLabels){}
+ 
+-            FirstScan&  operator=(const FirstScan&) { return *this; }
++            FirstScan& operator=(const FirstScan&) = delete;
+ 
+             void operator()(const cv::Range& range2) const CV_OVERRIDE
+             {
+diff --git a/modules/imgproc/src/deriv.cpp b/modules/imgproc/src/deriv.cpp
+index 2d8b599..fb7e778 100644
+--- a/modules/imgproc/src/deriv.cpp
++++ b/modules/imgproc/src/deriv.cpp
+@@ -384,7 +384,7 @@ static bool ocl_sepFilter3x3_8UC1(InputArray _src, OutputArray _dst, int ddepth,
+ 
+     const char * const borderMap[] = { "BORDER_CONSTANT", "BORDER_REPLICATE", "BORDER_REFLECT", 0, "BORDER_REFLECT_101" };
+     char build_opts[1024];
+-    sprintf(build_opts, "-D %s %s%s", borderMap[borderType],
++    snprintf(build_opts, sizeof(build_opts), "-D %s %s%s", borderMap[borderType],
+             ocl::kernelToStr(kernelX, CV_32F, "KERNEL_MATRIX_X").c_str(),
+             ocl::kernelToStr(kernelY, CV_32F, "KERNEL_MATRIX_Y").c_str());
+ 
+@@ -684,7 +684,7 @@ static bool ocl_Laplacian3_8UC1(InputArray _src, OutputArray _dst, int ddepth,
+ 
+     const char * const borderMap[] = { "BORDER_CONSTANT", "BORDER_REPLICATE", "BORDER_REFLECT", 0, "BORDER_REFLECT_101" };
+     char build_opts[1024];
+-    sprintf(build_opts, "-D %s %s", borderMap[borderType],
++    snprintf(build_opts, sizeof(build_opts), "-D %s %s", borderMap[borderType],
+             ocl::kernelToStr(kernel, CV_32F, "KERNEL_MATRIX").c_str());
+ 
+     ocl::Kernel k("laplacian3_8UC1_cols16_rows2", cv::ocl::imgproc::laplacian3_oclsrc, build_opts);
+diff --git a/modules/imgproc/src/filter.dispatch.cpp b/modules/imgproc/src/filter.dispatch.cpp
+index c9d1bb4..097dd32 100644
+--- a/modules/imgproc/src/filter.dispatch.cpp
++++ b/modules/imgproc/src/filter.dispatch.cpp
+@@ -637,7 +637,7 @@ static bool ocl_filter2D( InputArray _src, OutputArray _dst, int ddepth,
+         globalsize[0] = ROUNDUP(globalsize[0], wgRound);
+ 
+         char build_options[1024];
+-        sprintf(build_options, "-D cn=%d "
++        snprintf(build_options, sizeof(build_options), "-D cn=%d "
+                 "-D ANCHOR_X=%d -D ANCHOR_Y=%d -D KERNEL_SIZE_X=%d -D KERNEL_SIZE_Y=%d "
+                 "-D PX_LOAD_VEC_SIZE=%d -D PX_LOAD_NUM_PX=%d "
+                 "-D PX_PER_WI_X=%d -D PX_PER_WI_Y=%d -D PRIV_DATA_WIDTH=%d -D %s -D %s "
+diff --git a/modules/imgproc/src/grabcut.cpp b/modules/imgproc/src/grabcut.cpp
+index 5ec5af2..9015d40 100644
+--- a/modules/imgproc/src/grabcut.cpp
++++ b/modules/imgproc/src/grabcut.cpp
+@@ -89,6 +89,13 @@ private:
+ 
+ GMM::GMM( Mat& _model )
+ {
++    memset(inverseCovs, 0, sizeof(inverseCovs));
++    memset(covDeterms,  0, sizeof(covDeterms));
++    memset(sums,        0, sizeof(sums));
++    memset(prods,       0, sizeof(prods));
++    memset(sampleCounts, 0, sizeof(sampleCounts));
++    totalSampleCount = 0;
++
+     const int modelSize = 3/*mean*/ + 9/*covariance*/ + 1/*component weight*/;
+     if( _model.empty() )
+     {
+diff --git a/modules/imgproc/src/hough.cpp b/modules/imgproc/src/hough.cpp
+index 79f3452..42a9b63 100644
+--- a/modules/imgproc/src/hough.cpp
++++ b/modules/imgproc/src/hough.cpp
+@@ -1643,6 +1643,8 @@ static void HoughCirclesGradient(InputArray _image, OutputArray _circles,
+     if(nzSz <= 0)
+         return;
+ 
++    if(accumVec.empty())
++        return;
+     Mat accum = accumVec[0];
+     for(size_t i = 1; i < accumVec.size(); i++)
+     {
+diff --git a/modules/imgproc/src/smooth.dispatch.cpp b/modules/imgproc/src/smooth.dispatch.cpp
+index 69d0758..ba31a49 100644
+--- a/modules/imgproc/src/smooth.dispatch.cpp
++++ b/modules/imgproc/src/smooth.dispatch.cpp
+@@ -354,7 +354,7 @@ static bool ocl_GaussianBlur_8UC1(InputArray _src, OutputArray _dst, Size ksize,
+ 
+     const char * const borderMap[] = { "BORDER_CONSTANT", "BORDER_REPLICATE", "BORDER_REFLECT", 0, "BORDER_REFLECT_101" };
+     char build_opts[1024];
+-    sprintf(build_opts, "-D %s %s%s", borderMap[borderType & ~BORDER_ISOLATED],
++    snprintf(build_opts, sizeof(build_opts), "-D %s %s%s", borderMap[borderType & ~BORDER_ISOLATED],
+             ocl::kernelToStr(kernelX, CV_32F, "KERNEL_MATRIX_X").c_str(),
+             ocl::kernelToStr(kernelY, CV_32F, "KERNEL_MATRIX_Y").c_str());
+ 

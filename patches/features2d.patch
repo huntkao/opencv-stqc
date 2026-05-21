@@ -1,0 +1,27 @@
+diff --git a/modules/features2d/src/orb.cpp b/modules/features2d/src/orb.cpp
+index 881fc01..df18f20 100644
+--- a/modules/features2d/src/orb.cpp
++++ b/modules/features2d/src/orb.cpp
+@@ -924,8 +924,7 @@ static void computeKeyPoints(const Mat& imagePyramid,
+     if( useOCL )
+     {
+         UMat uumax;
+-        if( useOCL )
+-            copyVectorToUMat(umax, uumax);
++        copyVectorToUMat(umax, uumax);
+ 
+         uploadORBKeypoints(allKeypoints, ukeypoints_buf, ukeypoints);
+         useOCL = ocl_ICAngles(uimagePyramid, ulayerInfo, ukeypoints, uresponses, uumax,
+diff --git a/modules/features2d/src/sift.dispatch.cpp b/modules/features2d/src/sift.dispatch.cpp
+index 8317508..4496fef 100644
+--- a/modules/features2d/src/sift.dispatch.cpp
++++ b/modules/features2d/src/sift.dispatch.cpp
+@@ -149,7 +149,7 @@ unpackOctave(const KeyPoint& kpt, int& octave, int& layer, float& scale)
+     octave = kpt.octave & 255;
+     layer = (kpt.octave >> 8) & 255;
+     octave = octave < 128 ? octave : (-128 | octave);
+-    scale = octave >= 0 ? 1.f/(1 << octave) : (float)(1 << -octave);
++    scale = ldexpf(1.f, -octave);  // avoids INT32-C UB from large shift amounts
+ }
+ 
+ static Mat createInitialImage( const Mat& img, bool doubleImageSize, float sigma )

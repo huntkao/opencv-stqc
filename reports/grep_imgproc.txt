@@ -1,0 +1,120 @@
+src/modules/imgproc/test/test_canny.cpp:107:    ts->printf(cvtest::TS::LOG, "Canny(size = %d x %d, aperture_size = %d, threshold1 = %g, threshold2 = %g, L2 = %s) test_cpp = %s (test case #%d)\n",
+src/modules/imgproc/test/test_canny.cpp:299:        ts->printf( cvtest::TS::LOG, "Some of the pixels, produced by Canny, are not 0's or 255's; the difference is %g\n", err );
+src/modules/imgproc/test/test_canny.cpp:308:        ts->printf( cvtest::TS::LOG, "Too high percentage of non-matching edge pixels = %g%%\n", err);
+src/modules/imgproc/test/test_imgwarp.cpp:1125:                cvtest::TS::ptr()->printf(cvtest::TS::SUMMARY, "Inf norm: %f\n", static_cast<float>(cvtest::norm(actual, expected, NORM_INF)));
+src/modules/imgproc/test/test_imgwarp.cpp:1126:                cvtest::TS::ptr()->printf(cvtest::TS::SUMMARY, "Error in : (%d, %d)\n", dx, dy);
+src/modules/imgproc/test/test_filter.cpp:1951:            ts->printf(cvtest::TS::LOG, "Combination of depths %d => %d in %s is not supported (yet it should be)",
+src/modules/imgproc/test/test_goodfeaturetotrack.cpp:474:        ts->printf(cvtest::TS::CONSOLE, "actual error: %g, expected: %g", e, eps);
+src/modules/imgproc/test/test_goodfeaturetotrack.cpp:479:                printf("i = %i X %2.2f Xref %2.2f Y %2.2f Yref %2.2f\n",i,corners[i].x,Refcorners[i].x,corners[i].y,Refcorners[i].y);
+src/modules/imgproc/test/test_emd.cpp:81:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_contours.cpp:296:        ts->printf( cvtest::TS::LOG, "The number of contours retrieved with different "
+src/modules/imgproc/test/test_contours.cpp:337:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_contours.cpp:358:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_contours.cpp:370:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_contours.cpp:387:                    ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_contours.cpp:462:    printf("ncontours = %d, contour[0].npoints=%d\n", (int)contours.size(), (int)contours[0].size());
+src/modules/imgproc/test/test_convhull.cpp:607:                ts->printf( cvtest::TS::LOG, "Invalid convex hull point #%d\n", i );
+src/modules/imgproc/test/test_convhull.cpp:628:                ts->printf( cvtest::TS::LOG, "The convex hull is not convex or has a wrong orientation (vtx %d)\n", i );
+src/modules/imgproc/test/test_convhull.cpp:645:            ts->printf( cvtest::TS::LOG, "The point #%d is outside of the convex hull\n", i );
+src/modules/imgproc/test/test_convhull.cpp:656:        ts->printf( cvtest::TS::LOG, "Not every convex hull vertex coincides with some input point\n" );
+src/modules/imgproc/test/test_convhull.cpp:732:            ts->printf( cvtest::TS::LOG, "The bounding box is not a rectangle\n" );
+src/modules/imgproc/test/test_convhull.cpp:765:            ts->printf( cvtest::TS::LOG, "The point #%d is outside of the box\n", i );
+src/modules/imgproc/test/test_convhull.cpp:783:        ts->printf( cvtest::TS::LOG, "Not every box side has a point nearby\n" );
+src/modules/imgproc/test/test_convhull.cpp:910:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:916:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:922:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1006:            ts->printf( cvtest::TS::LOG, "The point #%d is outside of the circle\n", i );
+src/modules/imgproc/test/test_convhull.cpp:1017:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1080:        ts->printf( cvtest::TS::LOG, "Delta center and calcCenter > %f\n", eps );
+src/modules/imgproc/test/test_convhull.cpp:1262:        ts->printf( cvtest::TS::LOG, "cvArcLength() returned invalid value (%g)\n", result );
+src/modules/imgproc/test/test_convhull.cpp:1267:        ts->printf( cvtest::TS::LOG, "The function returned %g, while the correct result is %g\n", result, result0 );
+src/modules/imgproc/test/test_convhull.cpp:1401:        ts->printf( cvtest::TS::LOG, "Some of the computed ellipse parameters are invalid (x=%g,y=%g,w=%g,h=%g,angle=%g)\n",
+src/modules/imgproc/test/test_convhull.cpp:1418:        ts->printf( cvtest::TS::LOG, "The computed ellipse center and/or size are incorrect:\n\t"
+src/modules/imgproc/test/test_convhull.cpp:1432:        ts->printf( cvtest::TS::LOG, "Incorrect ellipse angle (=%1.f, should be %1.f)\n",
+src/modules/imgproc/test/test_convhull.cpp:1699:            ts->printf( cvtest::TS::LOG, "Some of the computed line parameters are invalid (line[%d]=%g)\n",
+src/modules/imgproc/test/test_convhull.cpp:1726:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1730:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1747:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1751:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1941:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:1949:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:2026:        /*printf( "%d. (%d, %d) of %d, length = %d, length1 = %d\n",
+src/modules/imgproc/test/test_convhull.cpp:2034:            ts->printf(cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:2044:            ts->printf(cvtest::TS::LOG,
+src/modules/imgproc/test/test_convhull.cpp:2249:            //printf("%d. ind=%d, pt=(%d, %d)\n", (int)i, ind, pt.x, pt.y);
+src/modules/imgproc/test/test_convhull.cpp:2258:        //printf("defect %d. start=%d, end=%d, farthest=%d, depth=%d\n", (int)i, d[0], d[1], d[2], d[3]);
+src/modules/imgproc/test/test_histograms.cpp:376:        //printf( "total_size = %d, cdims = %d, iters = %d\n", total_size, cdims, iters );
+src/modules/imgproc/test/test_histograms.cpp:537:            ts->printf( cvtest::TS::LOG, "The bin #%d has invalid value\n", i );
+src/modules/imgproc/test/test_histograms.cpp:542:            ts->printf( cvtest::TS::LOG, "The bin #%d = %g, while it should be %g\n", i, v, v0 );
+src/modules/imgproc/test/test_histograms.cpp:548:            ts->printf( cvtest::TS::LOG, "The bin index = (" );
+src/modules/imgproc/test/test_histograms.cpp:550:                ts->printf( cvtest::TS::LOG, "%d%s", indices.at<int>(i*cdims + j),
+src/modules/imgproc/test/test_histograms.cpp:640:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:647:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:659:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:758:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:764:        ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:902:                ts->printf( cvtest::TS::LOG, "The %d-th bin is invalid (=%g)\n", i, v );
+src/modules/imgproc/test/test_histograms.cpp:908:                ts->printf( cvtest::TS::LOG, "The %d-th bin is incorrect (=%g, should be =%g)\n", i, v, v0 );
+src/modules/imgproc/test/test_histograms.cpp:919:            ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:1083:            ts->printf( cvtest::TS::LOG, "The comparison result using the method #%d (%s) is invalid (=%g)\n",
+src/modules/imgproc/test/test_histograms.cpp:1090:            ts->printf( cvtest::TS::LOG, "The comparison result using the method #%d (%s)\n\tis inaccurate (=%g, should be =%g)\n",
+src/modules/imgproc/test/test_histograms.cpp:1358:        ts->printf( cvtest::TS::LOG, "The histogram does not match to the reference one\n" );
+src/modules/imgproc/test/test_histograms.cpp:1892:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_histograms.cpp:1900:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_grabcut.cpp:67:    ts->printf( cvtest::TS::LOG, "nonIntersectArea/expArea = %f\n", curRatio );
+src/modules/imgproc/test/test_grabcut.cpp:119:        ts->printf(cvtest::TS::LOG, "sumBgdModel = %f, sumFgdModel = %f\n", sumBgdModel, sumFgdModel);
+src/modules/imgproc/test/test_moments.cpp:163:            printf("%g\n", ttime/ncalls/u.total()));
+src/modules/imgproc/test/test_imgwarp_strict.cpp:52:    cvtest::TS::ptr()->printf(cvtest::TS::SUMMARY, buffer);
+src/modules/imgproc/test/test_bilateral_filter.cpp:272:            ts->printf(cvtest::TS::CONSOLE, "actual error: %g, expected: %g", e, eps);
+src/modules/imgproc/test/test_approxpoly.cpp:327:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_approxpoly.cpp:336:                ts->printf( cvtest::TS::LOG,
+src/modules/imgproc/test/test_drawing.cpp:73:        ts->printf( ts->LOG, "test image can not be read");
+src/modules/imgproc/test/test_drawing.cpp:77:        ts->printf( ts->LOG, "PNG image support is not available");
+src/modules/imgproc/test/test_drawing.cpp:89:            ts->printf( ts->LOG, "NORM_L1 between testImg and valImg is equal %f (larger than %f)\n", err, Eps );
+src/modules/imgproc/test/test_drawing.cpp:243:            ts->printf( ts->LOG, "LineIterator works incorrect" );
+src/modules/imgproc/test/test_drawing.cpp:273:           ts->printf( ts->LOG, "virtual LineIterator works incorrectly" );
+src/modules/imgproc/test/test_drawing.cpp:285:                    ts->printf( ts->LOG, "virtual LineIterator works incorrectly" );
+src/modules/imgproc/test/test_color.cpp:1969:        ts->printf(cvtest::TS::SUMMARY, "No input image\n");
+src/modules/imgproc/test/test_color.cpp:1996:            ts->printf(cvtest::TS::SUMMARY, "\nReference channels: %d\n"
+src/modules/imgproc/test/test_color.cpp:1998:            ts->printf(cvtest::TS::SUMMARY, "\nReference depth: %d\n"
+src/modules/imgproc/test/test_color.cpp:2000:            ts->printf(cvtest::TS::SUMMARY, "\nReference rows: %d\n"
+src/modules/imgproc/test/test_color.cpp:2002:            ts->printf(cvtest::TS::SUMMARY, "\nReference cols: %d\n"
+src/modules/imgproc/test/test_color.cpp:2016:            ts->printf(cvtest::TS::SUMMARY, "\nCount non zero in absdiff: %d\n", nonZero);
+src/modules/imgproc/test/test_color.cpp:2067:                ts->printf(cvtest::TS::SUMMARY, "Error in: (%d, %d)\n", x / cn,  y);
+src/modules/imgproc/test/test_color.cpp:2068:                ts->printf(cvtest::TS::SUMMARY, "Reference value: %f\n", rD[x]);
+src/modules/imgproc/test/test_color.cpp:2069:                ts->printf(cvtest::TS::SUMMARY, "Actual value: %f\n", D[x]);
+src/modules/imgproc/test/test_color.cpp:2071:                    ts->printf(cvtest::TS::SUMMARY, "Src value: %f\n", src.ptr<float>(y)[x]);
+src/modules/imgproc/test/test_color.cpp:2072:                ts->printf(cvtest::TS::SUMMARY, "Size: (%d, %d)\n", reference.rows, reference.cols);
+src/modules/imgproc/test/test_color.cpp:2914:                ts->printf(SUM, "\nReference value: %d\n", static_cast<int>(R[x]));
+src/modules/imgproc/test/test_color.cpp:2915:                ts->printf(SUM, "Actual value: %d\n", static_cast<int>(A[x]));
+src/modules/imgproc/test/test_color.cpp:2916:                ts->printf(SUM, "(y, x): (%d, %d)\n", y, x / reference.channels());
+src/modules/imgproc/test/test_color.cpp:2917:                ts->printf(SUM, "Channel pos: %d\n", x % reference.channels());
+src/modules/imgproc/test/test_color.cpp:2918:                ts->printf(SUM, "Pattern: %s\n", type);
+src/modules/imgproc/test/test_color.cpp:2919:                ts->printf(SUM, "Bayer image type: %s", bayer_type);
+src/modules/imgproc/test/test_color.cpp:2947:        ts->printf(cvtest::TS::SUMMARY, "No input image\n");
+src/modules/imgproc/test/test_color.cpp:3023:                    ts->printf(cvtest::TS::SUMMARY, "Error in: (%d, %d)\n", x / cn,  y);
+src/modules/imgproc/test/test_color.cpp:3024:                    ts->printf(cvtest::TS::SUMMARY, "Reference value: %d\n", rD[x]);
+src/modules/imgproc/test/test_color.cpp:3025:                    ts->printf(cvtest::TS::SUMMARY, "Actual value: %d\n", D[x]);
+src/modules/imgproc/test/test_color.cpp:3026:                    ts->printf(cvtest::TS::SUMMARY, "Src value: %d\n", raw.ptr<uchar>(y)[x]);
+src/modules/imgproc/test/test_color.cpp:3027:                    ts->printf(cvtest::TS::SUMMARY, "Size: (%d, %d)\n", reference.rows, reference.cols);
+src/modules/imgproc/include/opencv2/imgproc/imgproc_c.h:835:/** @brief Fills the connected component until the color difference gets large enough
+src/modules/imgproc/include/opencv2/imgproc.hpp:371:    /** each zero pixel (and all the non-zero pixels closest to it) gets its own label. */
+src/modules/imgproc/perf/perf_houghlines.cpp:42:    printf("%dx%d: %d lines\n", image.cols, image.rows, (int)lines.size());
+src/modules/imgproc/perf/perf_houghlines.cpp:103:    printf("%dx%d: %d lines\n", image.cols, image.rows, (int)lines.size());
+src/modules/imgproc/src/shapedescr.cpp:243:                            printf("error!\n");
+src/modules/imgproc/src/shapedescr.cpp:259:                            printf("error!\n");
+src/modules/imgproc/src/filter.dispatch.cpp:640:        sprintf(build_options, "-D cn=%d "
+src/modules/imgproc/src/sumpixels.avx512_skx.hpp:97:        // This function handles full 64 byte chunks of the source data at a time until it gets to the part of
+src/modules/imgproc/src/sumpixels.avx512_skx.hpp:343:    //    shifts data left by 3 and 6 qwords(lanes) and gets rolling sum in all lanes
+src/modules/imgproc/src/sumpixels.avx512_skx.hpp:379:    //    shifts data left by 3 and 6 qwords(lanes) and gets rolling sum in all lanes
+src/modules/imgproc/src/sumpixels.avx512_skx.hpp:412:    //    shifts data left by 3 and 6 qwords(lanes) and gets rolling sum in all lanes
+src/modules/imgproc/src/smooth.dispatch.cpp:246:        //printf("%3d: adj_v=%8.3f(%8.3f+%8.3f)  v0=%d   ed_err=%8.3f\n", i, (double)adj_v, (double)(kernel_bitexact[i] * fractionMultiplier_sd), (double)err0, (int)v0, (double)err);
+src/modules/imgproc/src/smooth.dispatch.cpp:256:    //printf("center = %g ===> %g  ===> %g\n", (double)(kernel_bitexact[n2_] * fractionMultiplier), (double)adj_v_center, (double)v_center);
+src/modules/imgproc/src/smooth.dispatch.cpp:275:        //printf("%03d: %d\n", i, res[i].raw());
+src/modules/imgproc/src/smooth.dispatch.cpp:357:    sprintf(build_opts, "-D %s %s%s", borderMap[borderType & ~BORDER_ISOLATED],
+src/modules/imgproc/src/hough.cpp:2191:                //printf("[%c]. cx=%.1f, cy=%.1f, r=%.1f, weight=%d, count=%d, max_runlen=%d, mask=%016llx\n",
+src/modules/imgproc/src/imgwarp.cpp:1478:    //printf("%s\n", retval);
+src/modules/imgproc/src/box_filter.dispatch.cpp:92:    sprintf(build_opts, "-D %s %s", borderMap[borderType], normalize ? "-D NORMALIZE" : "");
+src/modules/imgproc/src/box_filter.dispatch.cpp:199:        sprintf(build_options, "-D cn=%d "
+src/modules/imgproc/src/deriv.cpp:387:    sprintf(build_opts, "-D %s %s%s", borderMap[borderType],
+src/modules/imgproc/src/deriv.cpp:687:    sprintf(build_opts, "-D %s %s", borderMap[borderType],

@@ -1,0 +1,309 @@
+src/modules/core/test/test_rand.cpp:181:            ts->printf( cvtest::TS::LOG, "RNG output depends on the array lengths (some generated numbers get lost?)" );
+src/modules/core/test/test_rand.cpp:229:                ts->printf( cvtest::TS::LOG, "Uniform RNG gave values out of the range [%g,%g) on channel %d/%d\n",
+src/modules/core/test/test_rand.cpp:236:                ts->printf( cvtest::TS::LOG, "Normal RNG gave too many values out of the range (%g+4*%g,%g+4*%g) on channel %d/%d\n",
+src/modules/core/test/test_rand.cpp:245:                ts->printf( cvtest::TS::LOG, "RNG failed Chi-square test "
+src/modules/core/test/test_rand.cpp:297:                ts->printf( cvtest::TS::LOG, "RNG failed %d-dim sphere volume test (got %g instead of %g)\n",
+src/modules/core/test/test_rand.cpp:299:                ts->printf( cvtest::TS::LOG, "depth = %d, N0 = %d\n", depth, N0);
+src/modules/core/test/test_hal_core.cpp:116:        printf("%s (N=%d, %s): hal time=%.2fusec, ocv time=%.2fusec\n",
+src/modules/core/test/test_hal_core.cpp:195:        printf("%s (%d x %d, %s): hal time=%.2fusec, ocv time=%.2fusec\n",
+src/modules/core/test/test_ds.cpp:445:    ts->printf( cvtest::TS::LOG, "file %s, line %d: %s\n(\"%s\" failed).\n"
+src/modules/core/test/test_ds.cpp:1116:                    //printf("%d. %d. %d-th size = %d\n", gen, iter, i, sseq->count );
+src/modules/core/test/test_ds.cpp:2043:                    ts->printf( cvtest::TS::LOG, "%s", event );
+src/modules/core/test/test_ds.cpp:2047:                            ts->printf( cvtest::TS::LOG, ": (%d,%d)", a, b );
+src/modules/core/test/test_ds.cpp:2049:                            ts->printf( cvtest::TS::LOG, ": %d", a );
+src/modules/core/test/test_ds.cpp:2052:                    ts->printf( cvtest::TS::LOG, "\n" );
+src/modules/core/test/test_mat.cpp:162:        sprintf( msg, "bad accuracy with srcType = %s, dstType = %s, opType = %s, dim = %s",
+src/modules/core/test/test_mat.cpp:164:        ts->printf( cvtest::TS::LOG, msg );
+src/modules/core/test/test_mat.cpp:498:        sprintf(ptr, "%4d ", idx[k]);
+src/modules/core/test/test_mat.cpp:499:        ptr += strlen(ptr);
+src/modules/core/test/test_mat.cpp:648:            ts->printf(cvtest::TS::LOG, "one of cvSetReal3D, cvSetRealND, cvSet3D, cvSetND "
+src/modules/core/test/test_mat.cpp:671:                            ts->printf(cvtest::TS::LOG, "forEach is not correct.\n"
+src/modules/core/test/test_mat.cpp:688:            ts->printf(cvtest::TS::LOG, "forEach is not correct because total is invalid.\n");
+src/modules/core/test/test_mat.cpp:716:                                    ts->printf(cvtest::TS::LOG, "forEach is not correct.\n"
+src/modules/core/test/test_mat.cpp:739:            ts->printf(cvtest::TS::LOG, "forEach is not correct because total is invalid.\n");
+src/modules/core/test/test_mat.cpp:823:                ts->printf(cvtest::TS::LOG, "%d. immediately after SparseMat[%s]=%.20g the current value is %.20g\n",
+src/modules/core/test/test_mat.cpp:844:            ts->printf(cvtest::TS::LOG, "%d: The number of non-zero elements before/after converting to/from dense matrix is not correct: %d/%d (while it should be %d)\n",
+src/modules/core/test/test_mat.cpp:854:            ts->printf(cvtest::TS::LOG, "%d: The norms are different: %.20g/%.20g/%.20g vs %.20g/%.20g/%.20g\n",
+src/modules/core/test/test_mat.cpp:885:                ts->printf(cvtest::TS::LOG, "SparseMat M[%s] = %g/%g/%g (while it should be %g)\n", sidx.c_str(), val1, val2, val3, val0 );
+src/modules/core/test/test_mat.cpp:911:                ts->printf(cvtest::TS::LOG, "SparseMat: after deleting M[%s], it is =%g/%g (while it should be 0)\n", sidx.c_str(), val1, val2 );
+src/modules/core/test/test_mat.cpp:920:            ts->printf(cvtest::TS::LOG, "The number of non-zero elements after removing all the elements = %d (while it should be 0)\n", nz );
+src/modules/core/test/test_mat.cpp:932:            ts->printf(cvtest::TS::LOG, "%d. Sparse: The value and positions of minimum/maximum elements are different from the reference values and positions:\n\t"
+src/modules/core/test/test_mat.cpp:944:            ts->printf(cvtest::TS::LOG, "%d. Dense: The value and positions of minimum/maximum elements are different from the reference values and positions:\n\t"
+src/modules/core/test/test_mat.cpp:1078:            ts->printf(cvtest::TS::LOG, "%s incorrect depth of dst (%d instead of %d)\n",
+src/modules/core/test/test_mat.cpp:1084:            ts->printf(cvtest::TS::LOG, "%s incorrect size of dst (%d x %d instead of %d x %d)\n",
+src/modules/core/test/test_mat.cpp:1090:            ts->printf(cvtest::TS::LOG, "%s: incorrect channels count of dst (%d instead of %d)\n",
+src/modules/core/test/test_mat.cpp:1098:            ts->printf(cvtest::TS::LOG, "%s: there are incorrect elements in dst (part of them is %f)\n",
+src/modules/core/test/test_mat.cpp:1127:            ts->printf(cvtest::TS::LOG, "%s incorrect count of matrices in dst (%d instead of %d)\n",
+src/modules/core/test/test_mat.cpp:1135:                ts->printf(cvtest::TS::LOG, "%s incorrect size of dst[%d] (%d x %d instead of %d x %d)\n",
+src/modules/core/test/test_mat.cpp:1141:                ts->printf(cvtest::TS::LOG, "%s: incorrect depth of dst[%d] (%d instead of %d)\n",
+src/modules/core/test/test_mat.cpp:1147:                ts->printf(cvtest::TS::LOG, "%s: incorrect channels count of dst[%d] (%d instead of %d)\n",
+src/modules/core/test/test_mat.cpp:1156:            ts->printf(cvtest::TS::LOG, "%s: there are incorrect elements in dst (part of them is %f)\n",
+src/modules/core/test/test_mat.cpp:1408:    printf("before: node size=%d bytes, data size=%.0f Mbytes\n", nodeSize0, dataSize0);
+src/modules/core/test/test_mat.cpp:1417:    printf("after: data size=%.0f Mbytes, threshold=%.0f MBytes\n", dataSize1, threshold);
+src/modules/core/test/test_rotatedrect.cpp:101:    ts->printf( cvtest::TS::LOG, "RotatedRect end points don't match those supplied in constructor");
+src/modules/core/test/test_operations.cpp:426:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_operations.cpp:454:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_operations.cpp:491:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_operations.cpp:811:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_operations.cpp:952:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_operations.cpp:1294:                ts->printf(cvtest::TS::LOG, ".");
+src/modules/core/test/test_umat.cpp:865:        ts->printf(cvtest::TS::LOG, "%s\n", e.s.c_str());
+src/modules/core/test/test_umat.cpp:874:    printf("Use OpenCL: %s\nHave OpenCL: %s\n",
+src/modules/core/test/test_umat.cpp:1038:            printf("range: %d, %d -- begin\n", range.start, range.end);
+src/modules/core/test/test_umat.cpp:1041:                printf("%d: %d map...\n", range.start, i);
+src/modules/core/test/test_umat.cpp:1044:                printf("%d: %d unmap...\n", range.start, i);
+src/modules/core/test/test_umat.cpp:1047:            printf("range: %d, %d -- end\n", range.start, range.end);
+src/modules/core/test/test_umat.cpp:1082:            printf("i = %d... %s\n", i, e.what());
+src/modules/core/test/test_umat.cpp:1087:            printf("i = %d...\n", i);
+src/modules/core/test/test_umat.cpp:1125:        printf("exception... %s\n", e.what());
+src/modules/core/test/test_umat.cpp:1130:        printf("exception... \n");
+src/modules/core/test/test_umat.cpp:1215:        printf(".\n"); fflush(stdout);
+src/modules/core/test/test_umat.cpp:1246:        printf(".\n"); fflush(stdout);
+src/modules/core/test/test_io.cpp:174:                ts->printf( cvtest::TS::LOG, "filename %s can not be read\n", !mem ? filename.c_str() : content.c_str());
+src/modules/core/test/test_io.cpp:187:                ts->printf( cvtest::TS::LOG, "the read scalars are not correct\n" );
+src/modules/core/test/test_io.cpp:202:                ts->printf( cvtest::TS::LOG, "the read matrix is not correct at (%d, %d)\n",
+src/modules/core/test/test_io.cpp:214:                ts->printf( cvtest::TS::LOG, "the read nd-matrix is not correct\n" );
+src/modules/core/test/test_io.cpp:226:                ts->printf( cvtest::TS::LOG, "readObj method: the read nd matrix is not correct at (%d,%d)\n",
+src/modules/core/test/test_io.cpp:238:                ts->printf( cvtest::TS::LOG, "the read sparse matrix is not correct\n" );
+src/modules/core/test/test_io.cpp:255:                ts->printf( cvtest::TS::LOG, "the test list is incorrect\n" );
+src/modules/core/test/test_io.cpp:299:                ts->printf( cvtest::TS::LOG, "the test map is incorrect\n" );
+src/modules/core/test/test_io.cpp:488:    sprintf(arr, "sprintf is hell %d", 666);
+src/modules/core/test/test_io.cpp:560:            printf("sizeof(data_t)=%d, u1=%p u2=%p i1=%p i2=%p i3=%p d1=%p d2=%p i4=%p\n", (int)sizeof(data_t),
+src/modules/core/test/test_io.cpp:698:                printf("i = %d\n", i);
+src/modules/core/test/test_io.cpp:723:                    printf("i = %d, j = %d\n", i, j);
+src/modules/core/test/test_io.cpp:1704:            sprintf(key, "KEY%d", i);
+src/modules/core/test/test_io.cpp:1705:            sprintf(val0, "VALUE%d", i);
+src/modules/core/test/test_intrin_utils.hpp:1459:        printf("test_loadstore_fp16_f32 ...\n");
+src/modules/core/test/test_intrin_utils.hpp:1485:        printf("test_loadstore_fp16 ...\n");
+src/modules/core/test/test_intrin_utils.hpp:1512:        printf("test_float_cvt_fp16 ...\n");
+src/modules/core/test/test_intrin_utils.hpp:1573:#define DUMP_ENTRY(type) printf("SIMD%d: %s\n", 8*(int)sizeof(v_uint8), CV__TRACE_FUNCTION);
+src/modules/core/test/test_lpsolver.cpp:119:    printf("res=%d\n",res);
+src/modules/core/test/test_lpsolver.cpp:120:    printf("scalar %g\n",z.dot(A));
+src/modules/core/test/test_lpsolver.cpp:136:    printf("res=%d\n",res);
+src/modules/core/test/test_lpsolver.cpp:137:    printf("scalar %g\n",z.dot(A));
+src/modules/core/test/test_math.cpp:2407:            ts->printf( cvtest::TS::LOG, "too big diff = %g\n", div );
+src/modules/core/test/test_math.cpp:2410:                ts->printf( cvtest::TS::LOG, "ar2[%d]=%g\n", j, ar2[j]);
+src/modules/core/test/test_math.cpp:2411:            ts->printf(cvtest::TS::LOG, "\n");
+src/modules/core/test/test_math.cpp:2414:                ts->printf( cvtest::TS::LOG, "r[%d]=(%g, %g)\n", j, r[j].real(), r[j].imag());
+src/modules/core/test/test_math.cpp:2415:            ts->printf( cvtest::TS::LOG, "\n" );
+src/modules/core/test/test_math.cpp:2417:                ts->printf( cvtest::TS::LOG, "ar[%d]=(%g, %g)\n", j, ar[j].real(), ar[j].imag());
+src/modules/core/test/test_math.cpp:2540:            ts->printf(cvtest::TS::LOG, "There are result angles that are out of range [0, 360] (part of them is %f)\n",
+src/modules/core/test/test_math.cpp:2549:            ts->printf(cvtest::TS::LOG, "There are incorrect result angles (in degrees) (part of them is %f)\n",
+src/modules/core/test/test_math.cpp:2558:            ts->printf(cvtest::TS::LOG, "There are incorrect result angles (in radians)\n");
+src/modules/core/include/opencv2/core/cuda.hpp:1012:    //! gets free and total device memory
+src/modules/core/include/opencv2/core/private.hpp:560:            printf("%s: IPP implementation is running\n", CV_Func);         \
+src/modules/core/include/opencv2/core/private.hpp:567:            printf("%s: Plain implementation is running\n", CV_Func);       \
+src/modules/core/include/opencv2/core.hpp:2387:        printf("%d. diff = %g\n", i, norm(vec, reconstructed, NORM_L2));
+src/modules/core/include/opencv2/core/base.hpp:332:@param args printf-like formatted error message in parentheses
+src/modules/core/include/opencv2/core/operations.hpp:58:#    define CV_FORMAT_PRINTF(string_idx, first_to_check) __attribute__ ((format (printf, string_idx, first_to_check)))
+src/modules/core/include/opencv2/core/operations.hpp:413:/** @brief Returns a text string formatted using the printf-like expression.
+src/modules/core/include/opencv2/core/operations.hpp:415:The function acts like sprintf but forms and returns an STL string. It can be used to form an error
+src/modules/core/include/opencv2/core/operations.hpp:417:@param fmt printf-compatible formatting specifiers.
+src/modules/core/include/opencv2/core/mat.hpp:2624:            printf("(");
+src/modules/core/include/opencv2/core/mat.hpp:2626:                printf("%d%s", n->idx[i], i < dims-1 ? ", " : ")");
+src/modules/core/include/opencv2/core/mat.hpp:2627:            printf(": %g\n", it.value<float>());
+src/modules/core/include/opencv2/core/mat.hpp:2630:        printf("Element sum is %g\n", s);
+src/modules/core/include/opencv2/core/core_c.h:530:        printf("M");
+src/modules/core/include/opencv2/core/core_c.h:532:            printf("[%d]", idx[i]);
+src/modules/core/include/opencv2/core/core_c.h:533:        printf("=%g\n", val);
+src/modules/core/include/opencv2/core/core_c.h:538:    printf("nTotal sum = %g\n", sum);
+src/modules/core/include/opencv2/core/core_c.h:2267:                printf("
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:63:        printf("=== Function stats ===\n");
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:64:        printf("Name: \n");
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:65:        printf("sharedSizeBytes    = %d\n", attrs.sharedSizeBytes);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:66:        printf("constSizeBytes     = %d\n", attrs.constSizeBytes);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:67:        printf("localSizeBytes     = %d\n", attrs.localSizeBytes);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:68:        printf("maxThreadsPerBlock = %d\n", attrs.maxThreadsPerBlock);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:69:        printf("numRegs            = %d\n", attrs.numRegs);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:70:        printf("ptxVersion         = %d\n", attrs.ptxVersion);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:71:        printf("binaryVersion      = %d\n", attrs.binaryVersion);
+src/modules/core/include/opencv2/core/cuda/funcattrib.hpp:72:        printf("\n");
+src/modules/core/include/opencv2/core/opencl/ocl_defs.hpp:33:            printf("%s: OpenCL implementation is running\n", CV_Func);      \
+src/modules/core/include/opencv2/core/opencl/ocl_defs.hpp:40:            printf("%s: Plain implementation is running\n", CV_Func);       \
+src/modules/core/src/umatrix.cpp:143:    //printf("%d lock(%d)\n", cv::utils::getThreadID(), (int)idx);
+src/modules/core/src/umatrix.cpp:150:    //printf("%d unlock(%d)\n", cv::utils::getThreadID(), (int)idx);
+src/modules/core/src/dxt.cpp:2593:    // printf("%d x %d (%d, %d)\n", rows, cols, isRowWise, isContinuous);
+src/modules/core/src/persistence_json.cpp:102:        len = (int)strlen(str);
+src/modules/core/src/persistence_json.cpp:144:            key_len = strlen(key);
+src/modules/core/src/persistence_json.cpp:153:            data_len = strlen(data);
+src/modules/core/src/persistence_json.cpp:238:        int len = static_cast<int>(strlen(comment));
+src/modules/core/src/persistence_json.cpp:263:                len = (int)strlen(comment);
+src/modules/core/src/persistence_json.cpp:308:                        ptr = fs->gets();
+src/modules/core/src/persistence_json.cpp:318:                                ptr = fs->gets();
+src/modules/core/src/persistence_json.cpp:334:                                ptr = fs->gets();
+src/modules/core/src/persistence_json.cpp:342:                                    ptr = fs->gets();
+src/modules/core/src/persistence_json.cpp:371:                    ptr = fs->gets();
+src/modules/core/src/persistence_json.cpp:523:                            ptr = fs->gets();
+src/modules/core/src/trace.cpp:122:    bool printf(const char* format, ...)
+src/modules/core/src/trace.cpp:141:        return this->printf("l,%lld,\"%s\",%d,\"%s\",0x%llX\n",
+src/modules/core/src/trace.cpp:150:        bool ok = this->printf("b,%d,%lld,%lld,%lld",
+src/modules/core/src/trace.cpp:158:                ok &= this->printf(",parentThread=%d,parent=%lld",
+src/modules/core/src/trace.cpp:162:        ok &= this->printf("\n");
+src/modules/core/src/trace.cpp:168:        bool ok = this->printf("e,%d,%lld,%lld,%lld,%lld",
+src/modules/core/src/trace.cpp:175:            ok &= this->printf(",skip=%d", (int)result.currentSkippedRegions);
+src/modules/core/src/trace.cpp:178:            ok &= this->printf(",tIPP=%lld", (long long int)result.durationImplIPP);
+src/modules/core/src/trace.cpp:182:            ok &= this->printf(",tOCL=%lld", (long long int)result.durationImplOpenCL);
+src/modules/core/src/trace.cpp:186:            ok &= this->printf(",tOVX=%lld", (long long int)result.durationImplOpenVX);
+src/modules/core/src/trace.cpp:188:        ok &= this->printf("\n");
+src/modules/core/src/trace.cpp:193:        return this->printf("a,%d,%lld,%lld,\"%s\",\"%s\"\n",
+src/modules/core/src/trace.cpp:832:            msg.printf("#thread file: %s\n", pos);
+src/modules/core/src/trace.cpp:1087:        __itt_metadata_str_add(domain, region->pImpl->itt_id, (*arg.ppExtra)->ittHandle_name, value, strlen(value));
+src/modules/core/src/out.cpp:73:        void valueToStr8u()  { sprintf(buf, "%3d", (int)mtx.ptr<uchar>(row, col)[cn]); }
+src/modules/core/src/out.cpp:74:        void valueToStr8s()  { sprintf(buf, "%3d", (int)mtx.ptr<schar>(row, col)[cn]); }
+src/modules/core/src/out.cpp:75:        void valueToStr16u() { sprintf(buf, "%d", (int)mtx.ptr<ushort>(row, col)[cn]); }
+src/modules/core/src/out.cpp:76:        void valueToStr16s() { sprintf(buf, "%d", (int)mtx.ptr<short>(row, col)[cn]); }
+src/modules/core/src/out.cpp:77:        void valueToStr32s() { sprintf(buf, "%d", mtx.ptr<int>(row, col)[cn]); }
+src/modules/core/src/out.cpp:78:        void valueToStr32f() { sprintf(buf, floatFormat, mtx.ptr<float>(row, col)[cn]); }
+src/modules/core/src/out.cpp:79:        void valueToStr64f() { sprintf(buf, floatFormat, mtx.ptr<double>(row, col)[cn]); }
+src/modules/core/src/out.cpp:80:        void valueToStr16f() { sprintf(buf, floatFormat, (float)mtx.ptr<float16_t>(row, col)[cn]); }
+src/modules/core/src/out.cpp:154:                        sprintf(buf, "\n(:, :, %d) = \n", cn+1);
+src/modules/core/src/out.cpp:157:                    sprintf(buf, "(:, :, %d) = \n", cn+1);
+src/modules/core/src/persistence.cpp:22:    size_t len1 = strlen(s1);
+src/modules/core/src/persistence.cpp:23:    size_t len2 = strlen(s2);
+src/modules/core/src/persistence.cpp:69:                sprintf( buf, "%d.0", ivalue );
+src/modules/core/src/persistence.cpp:71:                sprintf( buf, "%d.", ivalue );
+src/modules/core/src/persistence.cpp:77:            sprintf( buf, fmt, value );
+src/modules/core/src/persistence.cpp:90:            strcpy( buf, ".Nan" );
+src/modules/core/src/persistence.cpp:92:            strcpy( buf, (int)ieee754_hi < 0 ? "-.Inf" : ".Inf" );
+src/modules/core/src/persistence.cpp:111:                sprintf( buf, "%d.0", ivalue );
+src/modules/core/src/persistence.cpp:113:                sprintf( buf, "%d.", ivalue );
+src/modules/core/src/persistence.cpp:119:                sprintf(buf, "%.4e", value);
+src/modules/core/src/persistence.cpp:121:                sprintf(buf, "%.8e", value);
+src/modules/core/src/persistence.cpp:133:            strcpy( buf, ".Nan" );
+src/modules/core/src/persistence.cpp:135:            strcpy( buf, (int)ieee754 < 0 ? "-.Inf" : ".Inf" );
+src/modules/core/src/persistence.cpp:164:    sprintf(dt, "%d%c", cn, symbol);
+src/modules/core/src/persistence.cpp:171:    int i = 0, k = 0, len = dt ? (int)strlen(dt) : 0;
+src/modules/core/src/persistence.cpp:592:                        CV_Assert( strlen(encoding) < 1000 );
+src/modules/core/src/persistence.cpp:594:                        sprintf(buf, "<?xml version=\"1.0\" encoding=\"%s\"?>\n", encoding);
+src/modules/core/src/persistence.cpp:612:                        const char* ptr0 = this->gets(xml_buf_size);
+src/modules/core/src/persistence.cpp:623:                            ptr += strlen(substr);
+src/modules/core/src/persistence.cpp:699:                strbufsize = strlen(strbuf);
+src/modules/core/src/persistence.cpp:705:            char* buf = this->gets(16);
+src/modules/core/src/persistence.cpp:710:            if(strncmp( bufPtr, yaml_signature, strlen(yaml_signature) ) == 0)
+src/modules/core/src/persistence.cpp:712:            else if(strncmp( bufPtr, json_signature, strlen(json_signature) ) == 0)
+src/modules/core/src/persistence.cpp:714:            else if(strncmp( bufPtr, xml_signature, strlen(xml_signature) ) == 0)
+src/modules/core/src/persistence.cpp:784:            std::copy(str, str + strlen(str), std::back_inserter(outbuf));
+src/modules/core/src/persistence.cpp:806:    char* gets( size_t maxCount )
+src/modules/core/src/persistence.cpp:845:            int delta = (int)strlen(ptr);
+src/modules/core/src/persistence.cpp:856:    char* gets()
+src/modules/core/src/persistence.cpp:858:        char* ptr = this->gets(0);
+src/modules/core/src/persistence.cpp:868:            size_t l = strlen(ptr);
+src/modules/core/src/persistence.cpp:1897:        strcpy( name, stubname );
+src/modules/core/src/persistence.cpp:2330:            len = (int)strlen((const char*)value);
+src/modules/core/src/arithm.cpp:115:    sprintf(opts, "-D %s%s -D %s%s -D dstT=%s -D DEPTH_dst=%d -D dstT_C1=%s -D workST=%s -D cn=%d -D rowsPerWI=%d",
+src/modules/core/src/arithm.cpp:513:    sprintf(opts, "-D %s%s -D %s -D srcT1=%s -D srcT1_C1=%s -D srcT2=%s -D srcT2_C1=%s "
+src/modules/core/src/system.cpp:695:                    size_t len = strlen(g_hwFeatureNames[i]);
+src/modules/core/src/system.cpp:1274:    sprintf(buf, "Unknown %s code %d", status >= 0 ? "status":"error", status);
+src/modules/core/src/ocl.cpp:91:#   define LOG_BUFFER_POOL printf
+src/modules/core/src/ocl.cpp:99:#define CV_OPENCL_SVM_TRACE_P printf("line %d (ocl.cpp): ", __LINE__); printf
+src/modules/core/src/ocl.cpp:106:#define CV_OPENCL_SVM_TRACE_ERROR_P printf("Error on line %d (ocl.cpp): ", __LINE__); printf
+src/modules/core/src/ocl.cpp:597:        : fileName_(fileName), sourceSignature_(sourceSignature), sourceSignatureSize_(sourceSignature_ ? strlen(sourceSignature_) : 0)
+src/modules/core/src/ocl.cpp:3738:        printf("%s\n", msg.c_str());
+src/modules/core/src/ocl.cpp:3962:                (const unsigned char*)sourceCodeStaticStr, strlen(sourceCodeStaticStr), buildOptions);
+src/modules/core/src/ocl.cpp:4305:        printf("OpenCL program build log: %s/%s\nStatus %d: %s\n%s\n%s\n",
+src/modules/core/src/ocl.cpp:4641:                    printf("\nWARNING: OpenCV-OpenCL:\n"
+src/modules/core/src/ocl.cpp:6065:                /*printf("new_sz0=%d, new_sz1=%d, membuf_ofs=%d, total=%d (%08x), new_dstrawofs=%d (%08x)\n",
+src/modules/core/src/ocl.cpp:6717:        sprintf(buf, "convert_%s", typestr);
+src/modules/core/src/ocl.cpp:6720:        sprintf(buf, "convert_%s%s_rte", typestr, (ddepth < CV_32S ? "_sat" : ""));
+src/modules/core/src/ocl.cpp:6722:        sprintf(buf, "convert_%s_sat", typestr);
+src/modules/core/src/downhill_simplex.cpp:44:#define dprintf(x) printf x
+src/modules/core/src/cuda_info.cpp:200:        const size_t len = strlen(set_as_str);
+src/modules/core/src/cuda_info.cpp:906:    printf("*** CUDA Device Query (Runtime API) version (CUDART static linking) *** \n\n");
+src/modules/core/src/cuda_info.cpp:907:    printf("Device count: %d\n", count);
+src/modules/core/src/cuda_info.cpp:927:        printf("\nDevice %d: \"%s\"\n", dev, prop.name);
+src/modules/core/src/cuda_info.cpp:928:        printf("  CUDA Driver Version / Runtime Version          %d.%d / %d.%d\n", driverVersion/1000, driverVersion%100, runtimeVersion/1000, runtimeVersion%100);
+src/modules/core/src/cuda_info.cpp:929:        printf("  CUDA Capability Major/Minor version number:    %d.%d\n", prop.major, prop.minor);
+src/modules/core/src/cuda_info.cpp:930:        printf("  Total amount of global memory:                 %.0f MBytes (%llu bytes)\n", (float)prop.totalGlobalMem/1048576.0f, (unsigned long long) prop.totalGlobalMem);
+src/modules/core/src/cuda_info.cpp:934:            printf("  (%2d) Multiprocessors x (%2d) CUDA Cores/MP:     %d CUDA Cores\n", prop.multiProcessorCount, cores, cores * prop.multiProcessorCount);
+src/modules/core/src/cuda_info.cpp:936:        printf("  GPU Clock Speed:                               %.2f GHz\n", prop.clockRate * 1e-6f);
+src/modules/core/src/cuda_info.cpp:938:        printf("  Max Texture Dimension Size (x,y,z)             1D=(%d), 2D=(%d,%d), 3D=(%d,%d,%d)\n",
+src/modules/core/src/cuda_info.cpp:941:        printf("  Max Layered Texture Size (dim) x layers        1D=(%d) x %d, 2D=(%d,%d) x %d\n",
+src/modules/core/src/cuda_info.cpp:945:        printf("  Total amount of constant memory:               %u bytes\n", (int)prop.totalConstMem);
+src/modules/core/src/cuda_info.cpp:946:        printf("  Total amount of shared memory per block:       %u bytes\n", (int)prop.sharedMemPerBlock);
+src/modules/core/src/cuda_info.cpp:947:        printf("  Total number of registers available per block: %d\n", prop.regsPerBlock);
+src/modules/core/src/cuda_info.cpp:948:        printf("  Warp size:                                     %d\n", prop.warpSize);
+src/modules/core/src/cuda_info.cpp:949:        printf("  Maximum number of threads per block:           %d\n", prop.maxThreadsPerBlock);
+src/modules/core/src/cuda_info.cpp:950:        printf("  Maximum sizes of each dimension of a block:    %d x %d x %d\n", prop.maxThreadsDim[0], prop.maxThreadsDim[1], prop.maxThreadsDim[2]);
+src/modules/core/src/cuda_info.cpp:951:        printf("  Maximum sizes of each dimension of a grid:     %d x %d x %d\n", prop.maxGridSize[0], prop.maxGridSize[1],  prop.maxGridSize[2]);
+src/modules/core/src/cuda_info.cpp:952:        printf("  Maximum memory pitch:                          %u bytes\n", (int)prop.memPitch);
+src/modules/core/src/cuda_info.cpp:953:        printf("  Texture alignment:                             %u bytes\n", (int)prop.textureAlignment);
+src/modules/core/src/cuda_info.cpp:955:        printf("  Concurrent copy and execution:                 %s with %d copy engine(s)\n", (prop.deviceOverlap ? "Yes" : "No"), prop.asyncEngineCount);
+src/modules/core/src/cuda_info.cpp:956:        printf("  Run time limit on kernels:                     %s\n", prop.kernelExecTimeoutEnabled ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:957:        printf("  Integrated GPU sharing Host Memory:            %s\n", prop.integrated ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:958:        printf("  Support host page-locked memory mapping:       %s\n", prop.canMapHostMemory ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:960:        printf("  Concurrent kernel execution:                   %s\n", prop.concurrentKernels ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:961:        printf("  Alignment requirement for Surfaces:            %s\n", prop.surfaceAlignment ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:962:        printf("  Device has ECC support enabled:                %s\n", prop.ECCEnabled ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:963:        printf("  Device is using TCC driver mode:               %s\n", prop.tccDriver ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:964:        printf("  Device supports Unified Addressing (UVA):      %s\n", prop.unifiedAddressing ? "Yes" : "No");
+src/modules/core/src/cuda_info.cpp:965:        printf("  Device PCI Bus ID / PCI location ID:           %d / %d\n", prop.pciBusID, prop.pciDeviceID );
+src/modules/core/src/cuda_info.cpp:966:        printf("  Compute Mode:\n");
+src/modules/core/src/cuda_info.cpp:967:        printf("      %s \n", computeMode[prop.computeMode]);
+src/modules/core/src/cuda_info.cpp:970:    printf("\n");
+src/modules/core/src/cuda_info.cpp:971:    printf("deviceQuery, CUDA Driver = CUDART");
+src/modules/core/src/cuda_info.cpp:972:    printf(", CUDA Driver Version  = %d.%d", driverVersion / 1000, driverVersion % 100);
+src/modules/core/src/cuda_info.cpp:973:    printf(", CUDA Runtime Version = %d.%d", runtimeVersion/1000, runtimeVersion%100);
+src/modules/core/src/cuda_info.cpp:974:    printf(", NumDevs = %d\n\n", count);
+src/modules/core/src/cuda_info.cpp:1002:        printf("Device %d:  \"%s\"  %.0fMb", dev, prop.name, (float)prop.totalGlobalMem/1048576.0f);
+src/modules/core/src/cuda_info.cpp:1003:        printf(", sm_%d%d%s", prop.major, prop.minor, arch_str);
+src/modules/core/src/cuda_info.cpp:1007:            printf(", %d cores", cores * prop.multiProcessorCount);
+src/modules/core/src/cuda_info.cpp:1009:        printf(", Driver/Runtime ver.%d.%d/%d.%d\n", driverVersion/1000, driverVersion%100, runtimeVersion/1000, runtimeVersion%100);
+src/modules/core/src/lpsolver.cpp:55:    printf("\tprint simplex state\n");
+src/modules/core/src/lpsolver.cpp:57:    printf("v=%g\n",v);
+src/modules/core/src/lpsolver.cpp:59:    printf("here c goes\n");
+src/modules/core/src/lpsolver.cpp:62:    printf("non-basic: ");
+src/modules/core/src/lpsolver.cpp:64:    printf("\n");
+src/modules/core/src/lpsolver.cpp:66:    printf("here b goes\n");
+src/modules/core/src/lpsolver.cpp:68:    printf("basic: ");
+src/modules/core/src/lpsolver.cpp:71:    printf("\n");
+src/modules/core/src/command_line_parser.cpp:378:        printf("\nERRORS:\n%s\n", impl->error_message.c_str());
+src/modules/core/src/command_line_parser.cpp:386:        printf("%s\n", impl->about_message.c_str());
+src/modules/core/src/command_line_parser.cpp:388:    printf("Usage: %s [params] ", impl->app_name.c_str());
+src/modules/core/src/command_line_parser.cpp:395:            printf("%s ", name.c_str());
+src/modules/core/src/command_line_parser.cpp:399:    printf("\n\n");
+src/modules/core/src/command_line_parser.cpp:405:            printf("\t");
+src/modules/core/src/command_line_parser.cpp:411:                    printf("--");
+src/modules/core/src/command_line_parser.cpp:415:                    printf("-");
+src/modules/core/src/command_line_parser.cpp:417:                printf("%s", k.c_str());
+src/modules/core/src/command_line_parser.cpp:421:                    printf(", ");
+src/modules/core/src/command_line_parser.cpp:427:                printf(" (value:%s)", dv.c_str());
+src/modules/core/src/command_line_parser.cpp:429:            printf("\n\t\t%s\n", impl->data[i].help_message.c_str());
+src/modules/core/src/command_line_parser.cpp:432:    printf("\n");
+src/modules/core/src/command_line_parser.cpp:438:            printf("\t");
+src/modules/core/src/command_line_parser.cpp:442:            printf("%s", k.c_str());
+src/modules/core/src/command_line_parser.cpp:447:                printf(" (value:%s)", dv.c_str());
+src/modules/core/src/command_line_parser.cpp:449:            printf("\n\t\t%s\n", impl->data[i].help_message.c_str());
+src/modules/core/src/persistence_xml.cpp:66:        len = (int)strlen( key );
+src/modules/core/src/persistence_xml.cpp:163:        len = (int)strlen(str);
+src/modules/core/src/persistence_xml.cpp:211:                        sprintf( data, "#x%02x", (uchar)c );
+src/modules/core/src/persistence_xml.cpp:236:        int len = (int)strlen(data);
+src/modules/core/src/persistence_xml.cpp:289:        len = (int)strlen(comment);
+src/modules/core/src/persistence_xml.cpp:302:            sprintf( ptr, "<!-- %s -->", comment );
+src/modules/core/src/persistence_xml.cpp:303:            len = (int)strlen(ptr);
+src/modules/core/src/persistence_xml.cpp:307:            strcpy( ptr, "<!--" );
+src/modules/core/src/persistence_xml.cpp:328:                    len = (int)strlen(comment);
+src/modules/core/src/persistence_xml.cpp:337:            sprintf( ptr, "-->" );
+src/modules/core/src/persistence_xml.cpp:417:                ptr = fs->gets();
+src/modules/core/src/parallel_impl.cpp:163:                printf("T%03d: ", id + 2);
+src/modules/core/src/parallel_impl.cpp:164:            printf("wait=% 10.1f   ping=% 6.1f",
+src/modules/core/src/parallel_impl.cpp:168:                printf("   wake=% 6.1f",
+src/modules/core/src/parallel_impl.cpp:172:                printf("   exec=% 6.1f - % 6.1f   tasksDone=%5u   free=% 6.1f",
+src/modules/core/src/parallel_impl.cpp:178:                    printf(" active=%s\n", keepActive ? "true" : "false");
+src/modules/core/src/parallel_impl.cpp:180:                    printf("\n");
+src/modules/core/src/parallel_impl.cpp:183:                printf("   ------------------------------------------------------------------------------\n");
+src/modules/core/src/persistence.hpp:140:    virtual char* gets() = 0;
+src/modules/core/src/datastructs.cpp:357:    str.len = len >= 0 ? len : (int)strlen(ptr);
+src/modules/core/src/utils/filesystem.cpp:212:    return cv::String(buf.data(), (size_t)strlen(buf.data()));
+src/modules/core/src/persistence_yml.cpp:43:            sprintf(buf, "!!binary |");
+src/modules/core/src/persistence_yml.cpp:52:                sprintf( buf, "!!%s %c", type_name, c );
+src/modules/core/src/persistence_yml.cpp:62:            sprintf( buf, "!!%s", type_name );
+src/modules/core/src/persistence_yml.cpp:125:        len = (int)strlen(str);
+src/modules/core/src/persistence_yml.cpp:155:                        sprintf( data, "x%02x", c );
+src/modules/core/src/persistence_yml.cpp:202:            keylen = (int)strlen(key);
+src/modules/core/src/persistence_yml.cpp:211:            datalen = (int)strlen(data);
+src/modules/core/src/persistence_yml.cpp:276:        int len = (int)strlen(comment);
+src/modules/core/src/persistence_yml.cpp:301:                len = (int)strlen(comment);
+src/modules/core/src/persistence_yml.cpp:354:                ptr = fs->gets();
+src/modules/core/src/persistence_yml.cpp:366:                    int l = (int)strlen(ptr);
+src/modules/core/src/persistence_yml.cpp:455:                const size_t headingLength = strlen(yamlTypeHeading);
+src/modules/core/src/opencl/runtime/opencl_core.cpp:73:        if ((strlen(envPath) == sizeof(disabled_str) - 1) &&

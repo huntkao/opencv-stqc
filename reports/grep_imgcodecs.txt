@@ -1,0 +1,24 @@
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/include/opencv2/imgcodecs.hpp:65:       IMREAD_UNCHANGED            = -1, //!< If set, return the loaded image as is (with alpha channel, otherwise it gets cropped). Ignore EXIF orientation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.cpp:413:        strm.putBytes( fmtSignSunRas, (int)strlen(fmtSignSunRas) );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.cpp:48://#define DBG(...) printf(__VA_ARGS__)
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:550:    strm.putBytes( fmtSignBmp, (int)strlen(fmtSignBmp) );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:602:        //printf("bunt\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:607:        //printf("gray\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:470:    int header_sz = sprintf(buffer, "P%c\n%d %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:475:        int sz = sprintf(&buffer[header_sz], "%d\n", (1 << depth) - 1);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:563:                            sprintf( ptr, "% 4d", data[x + 2] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:565:                            sprintf( ptr, "% 4d", data[x + 1] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:567:                            sprintf( ptr, "% 4d", data[x] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:577:                            sprintf( ptr, "% 6d", ((const ushort *)data)[x + 2] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:579:                            sprintf( ptr, "% 6d", ((const ushort *)data)[x + 1] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:581:                            sprintf( ptr, "% 6d", ((const ushort *)data)[x] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:594:                            sprintf( ptr, "% 4d", data[x] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:602:                            sprintf( ptr, "% 6d", ((const ushort *)data)[x] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:690:    tmp += sprintf( buffer, "P7\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:691:    tmp += sprintf( buffer + tmp, "WIDTH %d\n", width);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:692:    tmp += sprintf( buffer + tmp, "HEIGHT %d\n", height);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:693:    tmp += sprintf( buffer + tmp, "DEPTH %d\n", img.channels());
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:694:    tmp += sprintf( buffer + tmp, "MAXVAL %d\n", (1 << img.elemSize1()*8) - 1);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:696:        tmp += sprintf( buffer + tmp, "TUPLTYPE %s\n", fmt->name );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:697:    sprintf( buffer + tmp, "ENDHDR\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:699:    strm.putBytes( buffer, (int)strlen(buffer) );

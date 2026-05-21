@@ -1,0 +1,442 @@
+diff --git a/modules/core/src/arithm.cpp b/modules/core/src/arithm.cpp
+index 2672ea1..6e5d9e0 100644
+--- a/modules/core/src/arithm.cpp
++++ b/modules/core/src/arithm.cpp
+@@ -112,7 +112,7 @@ static bool ocl_binary_op(InputArray _src1, InputArray _src2, OutputArray _dst,
+     const int dstType1 = CV_MAKETYPE(dstDepth, 1);
+     const int scalarType = CV_MAKETYPE(srcdepth, scalarcn);
+ 
+-    sprintf(opts, "-D %s%s -D %s%s -D dstT=%s -D DEPTH_dst=%d -D dstT_C1=%s -D workST=%s -D cn=%d -D rowsPerWI=%d",
++    snprintf(opts, sizeof(opts), "-D %s%s -D %s%s -D dstT=%s -D DEPTH_dst=%d -D dstT_C1=%s -D workST=%s -D cn=%d -D rowsPerWI=%d",
+             haveMask ? "MASK_" : "", haveScalar ? "UNARY_OP" : "BINARY_OP", oclop2str[oclop],
+             doubleSupport ? " -D DOUBLE_SUPPORT" : "",
+             bitwise ? ocl::memopTypeToStr(dstType) : ocl::typeToStr(dstType),
+@@ -510,7 +510,7 @@ static bool ocl_arithm_op(InputArray _src1, InputArray _src2, OutputArray _dst,
+     int scalarcn = kercn == 3 ? 4 : kercn, rowsPerWI = d.isIntel() ? 4 : 1;
+ 
+     char cvtstr[4][32], opts[1024];
+-    sprintf(opts, "-D %s%s -D %s -D srcT1=%s -D srcT1_C1=%s -D srcT2=%s -D srcT2_C1=%s "
++    snprintf(opts, sizeof(opts), "-D %s%s -D %s -D srcT1=%s -D srcT1_C1=%s -D srcT2=%s -D srcT2_C1=%s "
+             "-D dstT=%s -D DEPTH_dst=%d -D dstT_C1=%s -D workT=%s -D workST=%s -D scaleT=%s -D wdepth=%d -D convertToWT1=%s "
+             "-D convertToWT2=%s -D convertToDT=%s%s -D cn=%d -D rowsPerWI=%d -D convertFromU=%s",
+             (haveMask ? "MASK_" : ""), (haveScalar ? "UNARY_OP" : "BINARY_OP"),
+diff --git a/modules/core/src/array.cpp b/modules/core/src/array.cpp
+index 057dd4b..0aa9a20 100644
+--- a/modules/core/src/array.cpp
++++ b/modules/core/src/array.cpp
+@@ -302,7 +302,7 @@ cvCloneMatND( const CvMatND* src )
+         CV_Error( CV_StsBadArg, "Bad CvMatND header" );
+ 
+     CV_Assert( src->dims <= CV_MAX_DIM );
+-    int sizes[CV_MAX_DIM];
++    int sizes[CV_MAX_DIM] = {};
+ 
+     for( int i = 0; i < src->dims; i++ )
+         sizes[i] = src->dim[i].size;
+@@ -1726,7 +1726,7 @@ cvPtr1D( const CvArr* arr, int idx, int* _type )
+         {
+             int i, n = m->dims;
+             CV_DbgAssert( n <= CV_MAX_DIM );
+-            int _idx[CV_MAX_DIM];
++            int _idx[CV_MAX_DIM] = {};
+ 
+             for( i = n - 1; i >= 0; i-- )
+             {
+diff --git a/modules/core/src/cuda_info.cpp b/modules/core/src/cuda_info.cpp
+index 2558ec8..3a57883 100644
+--- a/modules/core/src/cuda_info.cpp
++++ b/modules/core/src/cuda_info.cpp
+@@ -942,15 +942,15 @@ void cv::cuda::printCudaDeviceInfo(int device)
+             prop.maxTexture1DLayered[0], prop.maxTexture1DLayered[1],
+             prop.maxTexture2DLayered[0], prop.maxTexture2DLayered[1], prop.maxTexture2DLayered[2]);
+ 
+-        printf("  Total amount of constant memory:               %u bytes\n", (int)prop.totalConstMem);
+-        printf("  Total amount of shared memory per block:       %u bytes\n", (int)prop.sharedMemPerBlock);
++        printf("  Total amount of constant memory:               %u bytes\n", (unsigned int)prop.totalConstMem);
++        printf("  Total amount of shared memory per block:       %u bytes\n", (unsigned int)prop.sharedMemPerBlock);
+         printf("  Total number of registers available per block: %d\n", prop.regsPerBlock);
+         printf("  Warp size:                                     %d\n", prop.warpSize);
+         printf("  Maximum number of threads per block:           %d\n", prop.maxThreadsPerBlock);
+         printf("  Maximum sizes of each dimension of a block:    %d x %d x %d\n", prop.maxThreadsDim[0], prop.maxThreadsDim[1], prop.maxThreadsDim[2]);
+         printf("  Maximum sizes of each dimension of a grid:     %d x %d x %d\n", prop.maxGridSize[0], prop.maxGridSize[1],  prop.maxGridSize[2]);
+-        printf("  Maximum memory pitch:                          %u bytes\n", (int)prop.memPitch);
+-        printf("  Texture alignment:                             %u bytes\n", (int)prop.textureAlignment);
++        printf("  Maximum memory pitch:                          %u bytes\n", (unsigned int)prop.memPitch);
++        printf("  Texture alignment:                             %u bytes\n", (unsigned int)prop.textureAlignment);
+ 
+         printf("  Concurrent copy and execution:                 %s with %d copy engine(s)\n", (prop.deviceOverlap ? "Yes" : "No"), prop.asyncEngineCount);
+         printf("  Run time limit on kernels:                     %s\n", prop.kernelExecTimeoutEnabled ? "Yes" : "No");
+diff --git a/modules/core/src/hal_internal.cpp b/modules/core/src/hal_internal.cpp
+index 60f96c0..afff4cf 100644
+--- a/modules/core/src/hal_internal.cpp
++++ b/modules/core/src/hal_internal.cpp
+@@ -100,7 +100,7 @@ template <typename fptype> static inline int
+ lapack_LU(fptype* a, size_t a_step, int m, fptype* b, size_t b_step, int n, int* info)
+ {
+     int lda = (int)(a_step / sizeof(fptype)), sign = 0;
+-    int* piv = new int[m];
++    int* piv = new int[m]();
+ 
+     transpose_square_inplace(a, lda, m);
+ 
+diff --git a/modules/core/src/matrix_c.cpp b/modules/core/src/matrix_c.cpp
+index 1c3e588..d4b8cc3 100644
+--- a/modules/core/src/matrix_c.cpp
++++ b/modules/core/src/matrix_c.cpp
+@@ -64,8 +64,8 @@ static Mat cvMatNDToMat(const CvMatND* m, bool copyData)
+         return thiz;
+     thiz.datastart = thiz.data = m->data.ptr;
+     thiz.flags |= CV_MAT_TYPE(m->type);
+-    int _sizes[CV_MAX_DIM];
+-    size_t _steps[CV_MAX_DIM];
++    int _sizes[CV_MAX_DIM] = {};
++    size_t _steps[CV_MAX_DIM] = {};
+ 
+     int d = m->dims;
+     for( int i = 0; i < d; i++ )
+diff --git a/modules/core/src/ocl.cpp b/modules/core/src/ocl.cpp
+index 0a82424..1c7fee6 100644
+--- a/modules/core/src/ocl.cpp
++++ b/modules/core/src/ocl.cpp
+@@ -6714,12 +6714,12 @@ const char* convertTypeStr(int sdepth, int ddepth, int cn, char* buf)
+         (ddepth == CV_16S && sdepth <= CV_8S) ||
+         (ddepth == CV_16U && sdepth == CV_8U))
+     {
+-        sprintf(buf, "convert_%s", typestr);
++        snprintf(buf, 32, "convert_%s", typestr);  // callers provide char[32]
+     }
+     else if( sdepth >= CV_32F )
+-        sprintf(buf, "convert_%s%s_rte", typestr, (ddepth < CV_32S ? "_sat" : ""));
++        snprintf(buf, 32, "convert_%s%s_rte", typestr, (ddepth < CV_32S ? "_sat" : ""));
+     else
+-        sprintf(buf, "convert_%s_sat", typestr);
++        snprintf(buf, 32, "convert_%s_sat", typestr);
+ 
+     return buf;
+ }
+diff --git a/modules/core/src/out.cpp b/modules/core/src/out.cpp
+index aad8429..8a7d7e1 100644
+--- a/modules/core/src/out.cpp
++++ b/modules/core/src/out.cpp
+@@ -70,14 +70,14 @@ namespace cv
+         char braces[5];
+ 
+         void (FormattedImpl::*valueToStr)();
+-        void valueToStr8u()  { sprintf(buf, "%3d", (int)mtx.ptr<uchar>(row, col)[cn]); }
+-        void valueToStr8s()  { sprintf(buf, "%3d", (int)mtx.ptr<schar>(row, col)[cn]); }
+-        void valueToStr16u() { sprintf(buf, "%d", (int)mtx.ptr<ushort>(row, col)[cn]); }
+-        void valueToStr16s() { sprintf(buf, "%d", (int)mtx.ptr<short>(row, col)[cn]); }
+-        void valueToStr32s() { sprintf(buf, "%d", mtx.ptr<int>(row, col)[cn]); }
+-        void valueToStr32f() { sprintf(buf, floatFormat, mtx.ptr<float>(row, col)[cn]); }
+-        void valueToStr64f() { sprintf(buf, floatFormat, mtx.ptr<double>(row, col)[cn]); }
+-        void valueToStr16f() { sprintf(buf, floatFormat, (float)mtx.ptr<float16_t>(row, col)[cn]); }
++        void valueToStr8u()  { snprintf(buf, sizeof(buf), "%3d", (int)mtx.ptr<uchar>(row, col)[cn]); }
++        void valueToStr8s()  { snprintf(buf, sizeof(buf), "%3d", (int)mtx.ptr<schar>(row, col)[cn]); }
++        void valueToStr16u() { snprintf(buf, sizeof(buf), "%d", (int)mtx.ptr<ushort>(row, col)[cn]); }
++        void valueToStr16s() { snprintf(buf, sizeof(buf), "%d", (int)mtx.ptr<short>(row, col)[cn]); }
++        void valueToStr32s() { snprintf(buf, sizeof(buf), "%d", mtx.ptr<int>(row, col)[cn]); }
++        void valueToStr32f() { snprintf(buf, sizeof(buf), floatFormat, mtx.ptr<float>(row, col)[cn]); }
++        void valueToStr64f() { snprintf(buf, sizeof(buf), floatFormat, mtx.ptr<double>(row, col)[cn]); }
++        void valueToStr16f() { snprintf(buf, sizeof(buf), floatFormat, (float)mtx.ptr<float16_t>(row, col)[cn]); }
+         void valueToStrOther() { buf[0] = 0; }
+ 
+     public:
+@@ -151,10 +151,10 @@ namespace cv
+                         }
+                         else
+                             row = 0;
+-                        sprintf(buf, "\n(:, :, %d) = \n", cn+1);
++                        snprintf(buf, sizeof(buf), "\n(:, :, %d) = \n", cn+1);
+                         return buf;
+                     }
+-                    sprintf(buf, "(:, :, %d) = \n", cn+1);
++                    snprintf(buf, sizeof(buf), "(:, :, %d) = \n", cn+1);
+                     return buf;
+                 case STATE_EPILOGUE:
+                     state = STATE_FINISHED;
+diff --git a/modules/core/src/persistence.cpp b/modules/core/src/persistence.cpp
+index 4bf52a3..750e191 100644
+--- a/modules/core/src/persistence.cpp
++++ b/modules/core/src/persistence.cpp
+@@ -52,7 +52,7 @@ char* itoa( int _val, char* buffer, int /*radix*/ )
+     return ptr;
+ }
+ 
+-char* doubleToString( char* buf, double value, bool explicitZero )
++char* doubleToString( char* buf, size_t buf_size, double value, bool explicitZero )
+ {
+     Cv64suf val;
+     unsigned ieee754_hi;
+@@ -66,15 +66,14 @@ char* doubleToString( char* buf, double value, bool explicitZero )
+         if( ivalue == value )
+         {
+             if( explicitZero )
+-                sprintf( buf, "%d.0", ivalue );
++                snprintf( buf, buf_size, "%d.0", ivalue );
+             else
+-                sprintf( buf, "%d.", ivalue );
++                snprintf( buf, buf_size, "%d.", ivalue );
+         }
+         else
+         {
+-            static const char* fmt = "%.16e";
+             char* ptr = buf;
+-            sprintf( buf, fmt, value );
++            snprintf( buf, buf_size, "%.16e", value );
+             if( *ptr == '+' || *ptr == '-' )
+                 ptr++;
+             for( ; cv_isdigit(*ptr); ptr++ )
+@@ -87,15 +86,15 @@ char* doubleToString( char* buf, double value, bool explicitZero )
+     {
+         unsigned ieee754_lo = (unsigned)val.u;
+         if( (ieee754_hi & 0x7fffffff) + (ieee754_lo != 0) > 0x7ff00000 )
+-            strcpy( buf, ".Nan" );
++            snprintf( buf, buf_size, ".Nan" );
+         else
+-            strcpy( buf, (int)ieee754_hi < 0 ? "-.Inf" : ".Inf" );
++            snprintf( buf, buf_size, "%s", (int)ieee754_hi < 0 ? "-.Inf" : ".Inf" );
+     }
+ 
+     return buf;
+ }
+ 
+-char* floatToString( char* buf, float value, bool halfprecision, bool explicitZero )
++char* floatToString( char* buf, size_t buf_size, float value, bool halfprecision, bool explicitZero )
+ {
+     Cv32suf val;
+     unsigned ieee754;
+@@ -108,17 +107,17 @@ char* floatToString( char* buf, float value, bool halfprecision, bool explicitZe
+         if( ivalue == value )
+         {
+             if( explicitZero )
+-                sprintf( buf, "%d.0", ivalue );
++                snprintf( buf, buf_size, "%d.0", ivalue );
+             else
+-                sprintf( buf, "%d.", ivalue );
++                snprintf( buf, buf_size, "%d.", ivalue );
+         }
+         else
+         {
+             char* ptr = buf;
+             if (halfprecision)
+-                sprintf(buf, "%.4e", value);
++                snprintf(buf, buf_size, "%.4e", value);
+             else
+-                sprintf(buf, "%.8e", value);
++                snprintf(buf, buf_size, "%.8e", value);
+             if( *ptr == '+' || *ptr == '-' )
+                 ptr++;
+             for( ; cv_isdigit(*ptr); ptr++ )
+@@ -130,9 +129,9 @@ char* floatToString( char* buf, float value, bool halfprecision, bool explicitZe
+     else
+     {
+         if( (ieee754 & 0x7fffffff) != 0x7f800000 )
+-            strcpy( buf, ".Nan" );
++            snprintf( buf, buf_size, ".Nan" );
+         else
+-            strcpy( buf, (int)ieee754 < 0 ? "-.Inf" : ".Inf" );
++            snprintf( buf, buf_size, "%s", (int)ieee754 < 0 ? "-.Inf" : ".Inf" );
+     }
+ 
+     return buf;
+@@ -161,7 +160,7 @@ char* encodeFormat(int elem_type, char* dt)
+ {
+     int cn = (elem_type == CV_SEQ_ELTYPE_PTR/*CV_USRTYPE1*/) ? 1 : CV_MAT_CN(elem_type);
+     char symbol = (elem_type == CV_SEQ_ELTYPE_PTR/*CV_USRTYPE1*/) ? 'r' : typeSymbol(CV_MAT_DEPTH(elem_type));
+-    sprintf(dt, "%d%c", cn, symbol);
++    snprintf(dt, 8, "%d%c", cn, symbol);  // output max 4 chars + null; callers must provide >= 8 bytes
+     return dt + (cn == 1 ? 1 : 0);
+ }
+ 
+@@ -591,7 +590,7 @@ public:
+ 
+                         CV_Assert( strlen(encoding) < 1000 );
+                         char buf[1100];
+-                        sprintf(buf, "<?xml version=\"1.0\" encoding=\"%s\"?>\n", encoding);
++                        snprintf(buf, sizeof(buf), "<?xml version=\"1.0\" encoding=\"%s\"?>\n", encoding);
+                         puts( buf );
+                     }
+                     else
+@@ -1114,15 +1113,15 @@ public:
+                         data += sizeof(int);
+                         break;
+                     case CV_32F:
+-                        ptr = fs::floatToString( buf, *(float*)data, false, explicitZero );
++                        ptr = fs::floatToString( buf, sizeof(buf), *(float*)data, false, explicitZero );
+                         data += sizeof(float);
+                         break;
+                     case CV_64F:
+-                        ptr = fs::doubleToString( buf, *(double*)data, explicitZero );
++                        ptr = fs::doubleToString( buf, sizeof(buf), *(double*)data, explicitZero );
+                         data += sizeof(double);
+                         break;
+                     case CV_16F: /* reference */
+-                        ptr = fs::floatToString( buf, (float)*(float16_t*)data, true, explicitZero );
++                        ptr = fs::floatToString( buf, sizeof(buf), (float)*(float16_t*)data, true, explicitZero );
+                         data += sizeof(float16_t);
+                         break;
+                     default:
+@@ -1894,7 +1893,7 @@ std::string FileStorage::getDefaultObjectName(const std::string& _filename)
+     *name = '\0';
+     name = name_buf.data();
+     if( strcmp( name, "_" ) == 0 )
+-        strcpy( name, stubname );
++        return std::string(stubname);
+     return name;
+ }
+ 
+diff --git a/modules/core/src/persistence.hpp b/modules/core/src/persistence.hpp
+index 05c7adc..365ccf5 100644
+--- a/modules/core/src/persistence.hpp
++++ b/modules/core/src/persistence.hpp
+@@ -86,8 +86,8 @@ namespace fs
+ {
+ int strcasecmp(const char* str1, const char* str2);
+ char* itoa( int _val, char* buffer, int /*radix*/ );
+-char* floatToString( char* buf, float value, bool halfprecision, bool explicitZero );
+-char* doubleToString( char* buf, double value, bool explicitZero );
++char* floatToString( char* buf, size_t buf_size, float value, bool halfprecision, bool explicitZero );
++char* doubleToString( char* buf, size_t buf_size, double value, bool explicitZero );
+ 
+ int calcStructSize( const char* dt, int initial_size );
+ int calcElemSize( const char* dt, int initial_size );
+diff --git a/modules/core/src/persistence_json.cpp b/modules/core/src/persistence_json.cpp
+index 667895f..34f8607 100644
+--- a/modules/core/src/persistence_json.cpp
++++ b/modules/core/src/persistence_json.cpp
+@@ -87,7 +87,7 @@ public:
+     void write( const char* key, double value )
+     {
+         char buf[128];
+-        writeScalar( key, fs::doubleToString( buf, value, true ));
++        writeScalar( key, fs::doubleToString( buf, sizeof(buf), value, true ));
+     }
+ 
+     void write(const char* key, const char* str, bool quote)
+diff --git a/modules/core/src/persistence_xml.cpp b/modules/core/src/persistence_xml.cpp
+index 52b5374..20fdaf2 100644
+--- a/modules/core/src/persistence_xml.cpp
++++ b/modules/core/src/persistence_xml.cpp
+@@ -148,7 +148,7 @@ public:
+     void write( const char* key, double value )
+     {
+         char buf[128];
+-        writeScalar( key, fs::doubleToString( buf, value, false ) );
++        writeScalar( key, fs::doubleToString( buf, sizeof(buf), value, false ) );
+     }
+ 
+     void write(const char* key, const char* str, bool quote)
+@@ -208,7 +208,9 @@ public:
+                     }
+                     else
+                     {
+-                        sprintf( data, "#x%02x", (uchar)c );
++                        data[0] = '#'; data[1] = 'x';
++                        data[2] = "0123456789abcdef"[((uchar)c) >> 4];
++                        data[3] = "0123456789abcdef"[((uchar)c) & 0xf];
+                         data += 4;
+                     }
+                     *data++ = ';';
+@@ -298,13 +300,13 @@ public:
+ 
+         if( !multiline )
+         {
+-            ptr = fs->resizeWriteBuffer( ptr, len + 9 );
+-            sprintf( ptr, "<!-- %s -->", comment );
++            ptr = fs->resizeWriteBuffer( ptr, len + 10 );
++            snprintf( ptr, (size_t)len + 10, "<!-- %s -->", comment );
+             len = (int)strlen(ptr);
+         }
+         else
+         {
+-            strcpy( ptr, "<!--" );
++            memcpy( ptr, "<!--", 4 );
+             len = 4;
+         }
+ 
+@@ -334,7 +336,7 @@ public:
+                 fs->setBufferPtr(ptr);
+                 ptr = fs->flush();
+             }
+-            sprintf( ptr, "-->" );
++            memcpy( ptr, "-->", 3 );
+             fs->setBufferPtr(ptr + 3);
+             fs->flush();
+         }
+diff --git a/modules/core/src/persistence_yml.cpp b/modules/core/src/persistence_yml.cpp
+index 3f3742b..1007fab 100644
+--- a/modules/core/src/persistence_yml.cpp
++++ b/modules/core/src/persistence_yml.cpp
+@@ -40,7 +40,7 @@ public:
+         {
+             /* reset struct flag. in order not to print ']' */
+             struct_flags = FileNode::SEQ;
+-            sprintf(buf, "!!binary |");
++            snprintf(buf, sizeof(buf), "!!binary |");
+             data = buf;
+         }
+         else if( FileNode::isFlow(struct_flags))
+@@ -49,7 +49,7 @@ public:
+             struct_flags |= FileNode::FLOW;
+ 
+             if( type_name )
+-                sprintf( buf, "!!%s %c", type_name, c );
++                snprintf(buf, sizeof(buf), "!!%s %c", type_name, c);
+             else
+             {
+                 buf[0] = c;
+@@ -59,7 +59,7 @@ public:
+         }
+         else if( type_name )
+         {
+-            sprintf( buf, "!!%s", type_name );
++            snprintf(buf, sizeof(buf), "!!%s", type_name);
+             data = buf;
+         }
+ 
+@@ -110,7 +110,7 @@ public:
+     void write( const char* key, double value )
+     {
+         char buf[128];
+-        writeScalar( key, fs::doubleToString( buf, value, false ));
++        writeScalar( key, fs::doubleToString( buf, sizeof(buf), value, false ));
+     }
+ 
+     void write(const char* key, const char* str, bool quote)
+@@ -152,7 +152,9 @@ public:
+                         *data++ = 't';
+                     else
+                     {
+-                        sprintf( data, "x%02x", c );
++                        data[0] = 'x';
++                        data[1] = "0123456789abcdef"[((uchar)c) >> 4];
++                        data[2] = "0123456789abcdef"[((uchar)c) & 0xf];
+                         data += 3;
+                     }
+                 }
+diff --git a/modules/core/src/system.cpp b/modules/core/src/system.cpp
+index 3acf770..47fa25b 100644
+--- a/modules/core/src/system.cpp
++++ b/modules/core/src/system.cpp
+@@ -89,7 +89,11 @@ static bool param_dumpErrors = utils::getConfigurationParameterBool("OPENCV_DUMP
+ );
+ 
+ void* allocSingletonBuffer(size_t size) { return fastMalloc(size); }
+-void* allocSingletonNewBuffer(size_t size) { return malloc(size); }
++void* allocSingletonNewBuffer(size_t size) {
++    void* p = malloc(size);
++    if (!p) CV_Error(cv::Error::StsNoMem, "Out of memory");
++    return p;
++}
+ 
+ 
+ } // namespace cv
+@@ -1271,7 +1275,7 @@ CV_IMPL const char* cvErrorStr( int status )
+     case CV_OpenGlApiCallError :     return "OpenGL API call";
+     };
+ 
+-    sprintf(buf, "Unknown %s code %d", status >= 0 ? "status":"error", status);
++    snprintf(buf, sizeof(buf), "Unknown %s code %d", status >= 0 ? "status":"error", status);
+     return buf;
+ }
+ 

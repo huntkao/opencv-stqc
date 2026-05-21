@@ -1,0 +1,108 @@
+diff --git a/modules/calib3d/src/calibinit.cpp b/modules/calib3d/src/calibinit.cpp
+index d763013..cb80166 100644
+--- a/modules/calib3d/src/calibinit.cpp
++++ b/modules/calib3d/src/calibinit.cpp
+@@ -1266,6 +1266,7 @@ int ChessBoardDetector::cleanFoundConnectedQuads(std::vector<ChessBoardQuad*>& q
+             }
+         }
+ 
++        CV_Assert(min_box_area_index >= 0);
+         ChessBoardQuad *q0 = quad_group[min_box_area_index];
+ 
+         // remove any references to this quad as a neighbor
+diff --git a/modules/calib3d/src/chessboard.hpp b/modules/calib3d/src/chessboard.hpp
+index 4c862ec..a49b319 100644
+--- a/modules/calib3d/src/chessboard.hpp
++++ b/modules/calib3d/src/chessboard.hpp
+@@ -166,7 +166,11 @@ class Chessboard: public cv::Feature2D
+             Parameters(int scale,int _max_points):
+                 min_scale(scale),
+                 max_scale(scale),
+-                max_points(_max_points)
++                max_points(_max_points),
++                max_tests(50),
++                super_resolution(false),
++                larger(false),
++                marker(false)
+             {
+                 chessboard_size = cv::Size(9,6);
+             }
+diff --git a/modules/calib3d/src/circlesgrid.cpp b/modules/calib3d/src/circlesgrid.cpp
+index 42e0e65..f7e0df9 100644
+--- a/modules/calib3d/src/circlesgrid.cpp
++++ b/modules/calib3d/src/circlesgrid.cpp
+@@ -1334,6 +1334,8 @@ size_t CirclesGridFinder::findLongestPath(std::vector<Graph> &basisGraphs, Path
+   }
+ 
+   //int bestPathIdx = rand() % longestPaths.size();
++  if (bestPathIdx < 0)
++      return bestGraphIdx;
+   bestPath = longestPaths.at(bestPathIdx);
+   bool needReverse = (bestGraphIdx == 0 && keypoints[bestPath.lastVertex].x < keypoints[bestPath.firstVertex].x)
+       || (bestGraphIdx == 1 && keypoints[bestPath.lastVertex].y < keypoints[bestPath.firstVertex].y);
+diff --git a/modules/calib3d/src/epnp.h b/modules/calib3d/src/epnp.h
+index a66596b..2315cdf 100644
+--- a/modules/calib3d/src/epnp.h
++++ b/modules/calib3d/src/epnp.h
+@@ -69,8 +69,8 @@ class epnp {
+ 
+   void estimate_R_and_t(double R[3][3], double t[3]);
+ 
+-  void copy_R_and_t(const double R_dst[3][3], const double t_dst[3],
+-            double R_src[3][3], double t_src[3]);
++  void copy_R_and_t(const double R_src[3][3], const double t_src[3],
++            double R_dst[3][3], double t_dst[3]);
+ 
+ 
+   double uc, vc, fu, fv;
+diff --git a/modules/calib3d/src/rho.cpp b/modules/calib3d/src/rho.cpp
+index 341b6b9..df09dcf 100644
+--- a/modules/calib3d/src/rho.cpp
++++ b/modules/calib3d/src/rho.cpp
+@@ -328,7 +328,7 @@ struct RHO_HEST_REFC : RHO_HEST{
+     public:
+     RHO_HEST_REFC();
+     private: /* Forbid copying. */
+-    RHO_HEST_REFC(const RHO_HEST_REFC&);
++    RHO_HEST_REFC(const RHO_HEST_REFC&) = delete;
+     public:
+     ~RHO_HEST_REFC();
+ 
+@@ -553,6 +553,7 @@ unsigned rhoHest(Ptr<RHO_HEST> p,       /* Homography estimation context. */
+  */
+ 
+ RHO_HEST_REFC::RHO_HEST_REFC() : initialized(0){
++    prng.s[0] = prng.s[1] = 0;
+     arg.src = 0;
+     arg.dst = 0;
+     arg.inl = 0;
+@@ -604,13 +605,7 @@ RHO_HEST_REFC::RHO_HEST_REFC() : initialized(0){
+     lm.Jte = 0;
+ }
+ 
+-/**
+- * Private copy constructor for RHO_HEST_REFC. Disabled.
+- */
+-
+-RHO_HEST_REFC::RHO_HEST_REFC(const RHO_HEST_REFC&) : initialized(0){
+-
+-}
++/* Copy constructor deleted via = delete in class declaration. */
+ 
+ /**
+  * Destructor for RHO_HEST_REFC.
+diff --git a/modules/calib3d/src/usac.hpp b/modules/calib3d/src/usac.hpp
+index c18de92..83a1a53 100644
+--- a/modules/calib3d/src/usac.hpp
++++ b/modules/calib3d/src/usac.hpp
+@@ -421,9 +421,7 @@ struct SPRT_history {
+     double epsilon, delta, A;
+     // number of samples processed by test
+     int tested_samples; // k
+-    SPRT_history () {
+-        tested_samples = 0;
+-    }
++    SPRT_history () : epsilon(0), delta(0), A(0), tested_samples(0) {}
+ };
+ 
+ ///////////////////////////////// SPRT VERIFIER /////////////////////////////////////////

@@ -1,0 +1,130 @@
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:84:        ts->printf( cvtest::TS::LOG, "chessboard_timing_list.dat can not be read or is not valid" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:113:            ts->printf( cvtest::TS::LOG, "one of chessboard images can't be read: %s\n", filename.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:118:        ts->printf(cvtest::TS::LOG, "%s: chessboard %d:\n", imgname.c_str(), is_chessboard);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:130:            ts->printf( cvtest::TS::LOG, "Error: chessboard was %sdetected in the image %s\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:137:            ts->printf( cvtest::TS::LOG, "Warning: results differ cvCheckChessboard %d, cvFindChessboardCorners %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:143:        ts->printf(cvtest::TS::LOG, "    cvCheckChessboard time s: %f, us per pixel: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners_timing.cpp:147:        ts->printf(cvtest::TS::LOG, "    cvFindChessboard time s: %f, us per pixel: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:123:            //printf("dx = %f\n", dx);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:125:        //printf("\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:184:    ts->printf(cvtest::TS::LOG, "\nRunning batch %s\n", filename.c_str());
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:209:        ts->printf( cvtest::TS::LOG, "%s can not be read or is not valid\n", (folder + filename).c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:210:        ts->printf( cvtest::TS::LOG, "fs.isOpened=%d, board_list.empty=%d, board_list.isSeq=%d,board_list.size()%2=%d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:231:            ts->printf( cvtest::TS::LOG, "one of chessboard images can't be read: %s\n", img_file.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:269:                ts->printf(cvtest::TS::LOG, "chessboard image has a wrong sharpness in %s. Expected %f but measured %f\n", img_file.c_str(),sharpness,s[0]);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:277:            ts->printf( cvtest::TS::LOG, "chessboard is detected incorrectly in %s\n", img_file.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:295:    //        printf("called find4QuadCornerSubpix\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:301:                ts->printf( cvtest::TS::LOG, "Image %s: bad accuracy of adjusted corners %f\n", img_file.c_str(), err );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:305:            ts->printf(cvtest::TS::LOG, "Error on %s is %f\n", img_file.c_str(), err);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:326:    ts->printf(cvtest::TS::LOG, "Average error is %f (%d patterns have been found)\n", sum_error, count);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:395:        ts->printf( cvtest::TS::LOG, "Internal Error: unsupported chessboard pattern" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:436:            ts->printf( cvtest::TS::LOG, "Chess board skipped - too small" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:450:            ts->printf( cvtest::TS::LOG, "Chess board corners not found\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:577:            ts->printf( cvtest::TS::LOG, "Internal Error: ray and plane are parallel" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:613:            ts->printf( cvtest::TS::LOG, "Chess board corners not found\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_chesscorners.cpp:620:            ts->printf( cvtest::TS::LOG, "bad accuracy of corner guesses" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:100://        printf("dist %d = %f\n", (int)i, min_dist);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:106://    printf("sum_dist = %f, set1.size() = %d, mean_dist = %f\n", sum_dist, (int)set1.size(), mean_dist);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:159:            ts->printf(cvtest::TS::LOG, "Warning: chessboard was not detected! Writing image to test.png\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:160:            ts->printf(cvtest::TS::LOG, "Size = %d, %d\n", pattern_size.width, pattern_size.height);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:161:            ts->printf(cvtest::TS::LOG, "Intrinsic params: fx = %f, fy = %f, cx = %f, cy = %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:164:            ts->printf(cvtest::TS::LOG, "Distortion matrix: %f, %f, %f, %f, %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:178:            ts->printf(cvtest::TS::LOG, "findChessboardCorners returns invalid corner coordinates!\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:192:            ts->printf(cvtest::TS::LOG, "findCornerSubpix returns invalid corner coordinates!\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:197:        ts->printf(cvtest::TS::LOG, "Error after findChessboardCorners: %f, after findCornerSubPix: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:205:            ts->printf(cvtest::TS::LOG, "findCornerSubPix increases average error!\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cornerssubpix.cpp:214:    ts->printf(cvtest::TS::LOG, "Average error after findCornerSubpix: %f\n", sum_dist);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_solvepnp_ransac.cpp:388:                    ts->printf(cvtest::TS::LOG, "Invalid accuracy for %s, failed %d tests from %d, %s, "
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_solvepnp_ransac.cpp:676:                    ts->printf(cvtest::TS::LOG, "Invalid accuracy for %s, failed %d tests from %d, %s, "
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_compose_rt.cpp:180:            ts->printf( cvtest::TS::LOG, "Invalid derivates by r1\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_compose_rt.cpp:189:            ts->printf( cvtest::TS::LOG, "Invalid derivates by r2\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_compose_rt.cpp:198:            ts->printf( cvtest::TS::LOG, "Invalid derivates by t1\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_compose_rt.cpp:207:            ts->printf( cvtest::TS::LOG, "Invalid derivates by t2\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:104:            ts->printf( cvtest::TS::LOG, "Bad shape of camera matrix returned \n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:123:        ts->printf( cvtest::TS::LOG, "%d) Expected  [Fx Fy Cx Cy] = [%.3f %.3f %.3f %.3f]\n", r, fx, fy, cx, cy);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:124:        ts->printf( cvtest::TS::LOG, "%d) Estimated [Fx Fy Cx Cy] = [%.3f %.3f %.3f %.3f]\n", r, fx_e, fy_e, cx_e, cy_e);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:151:        ts->printf( cvtest::TS::LOG, "%d) DistCoeff exp=(%.2f, %.2f, %.4f, %.4f %.2f)\n", r, k1, k2, p1, p2, k3);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:152:        ts->printf( cvtest::TS::LOG, "%d) DistCoeff est=(%.2f, %.2f, %.4f, %.4f %.2f)\n", r, k1_e, k2_e, p1_e, p2_e, k3_e);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:153:        ts->printf( cvtest::TS::LOG, "%d) AbsError = [%.5f %.5f %.5f %.5f %.5f]\n", r, fabs(k1-k1_e), fabs(k2-k2_e), fabs(p1-p1_e), fabs(p2-p2_e), fabs(k3-k3_e));
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:175:                        ts->printf( cvtest::TS::LOG, "%d) ...\n", r);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:178:                        ts->printf( cvtest::TS::LOG, "%d) Bad accuracy in returned tvecs. Index = %d\n", r, i);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:179:                        ts->printf( cvtest::TS::LOG, "%d) norm(tvec_est - tvec) = %f, norm(tvec_exp) = %f \n", r, n1, n2);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:205:                        ts->printf( cvtest::TS::LOG, "%d) ...\n", r);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:208:                        ts->printf( cvtest::TS::LOG, "%d) Bad accuracy in returned rvecs (rotation matrs). Index = %d\n", r, i);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:209:                        ts->printf( cvtest::TS::LOG, "%d) norm(rot_mat_est - rot_mat_exp) = %f, norm(rot_mat_exp) = %f \n", r,
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:333:            ts->printf( cvtest::TS::LOG, "%d) Too big reproject error = %f\n", r, rep_error);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:348:            ts->printf( cvtest::TS::LOG, "%d) Too big reproject error without intrinsics = %f\n", r, rep_errorWOI);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:352:        ts->printf( cvtest::TS::LOG, "%d) Testing solvePnP...\n", r);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:402:            ts->printf( cvtest::TS::LOG, "\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:405:            ts->printf( cvtest::TS::LOG, "artificial corners\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:409:            ts->printf( cvtest::TS::LOG, "findChessboard corners\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:413:            ts->printf( cvtest::TS::LOG, "cornersSubPix corners\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration_artificial.cpp:417:            ts->printf( cvtest::TS::LOG, "4quad corners\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:510:                        ts->printf(cvtest::TS::LOG, "Invalid accuracy (no noise) for method: %s, rvecDiff: %f, epsilon_rvec: %f, tvecDiff: %f, epsilon_tvec: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:550:                        ts->printf(cvtest::TS::LOG, "Invalid accuracy (noise) for method: %s, rvecDiff: %f, epsilon_rvec: %f, tvecDiff: %f, epsilon_tvec: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:592:                        ts->printf(cvtest::TS::LOG, "Invalid accuracy (no noise) for method: %s, rvecDiff: %f, epsilon_rvec: %f, tvecDiff: %f, epsilon_tvec: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_calibration_hand_eye.cpp:632:                        ts->printf(cvtest::TS::LOG, "Invalid accuracy (noise) for method: %s, rvecDiff: %f, epsilon_rvec: %f, tvecDiff: %f, epsilon_tvec: %f\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:43:  This is a regression test for stereo matching algorithms. This test gets some quality metrics
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:412:        ts->printf( cvtest::TS::LOG, "dataPath is empty" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:442:            ts->printf( cvtest::TS::LOG, "file %s can not be read or written\n", fullResultFilename.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:453:        printf("progress: %d%%\n", progress);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:465:            ts->printf( cvtest::TS::LOG, "images or left ground-truth disparities of dataset %s can not be read", datasetName.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:592:        ts->printf( cvtest::TS::LOG, "\nquality of case named %s\n", caseNames[caseIdx].c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:593:        ts->printf( cvtest::TS::LOG, "%s\n", RMS_STR.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:595:        ts->printf( cvtest::TS::LOG, "%s\n", BAD_PXLS_FRACTION_STR.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:597:        ts->printf( cvtest::TS::LOG, "%s\n", ROI_STR.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:621:        ts->printf( cvtest::TS::LOG, "datasetsParams can not be read " );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:642:        ts->printf( cvtest::TS::LOG, "runParams can not be read " );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:659:            ts->printf( cvtest::TS::LOG, "%s = %f\n", string(ERROR_PREFIXES[i]+errName).c_str(), *it );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:673:        ts->printf( cvtest::TS::LOG, "%s = %d\n", ROI_PREFIXES[0].c_str(), calcROI.x );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:674:        ts->printf( cvtest::TS::LOG, "%s = %d\n", ROI_PREFIXES[1].c_str(), calcROI.y );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:675:        ts->printf( cvtest::TS::LOG, "%s = %d\n", ROI_PREFIXES[2].c_str(), calcROI.width );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:676:        ts->printf( cvtest::TS::LOG, "%s = %d\n", ROI_PREFIXES[3].c_str(), calcROI.height );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:709:            ts->printf( cvtest::TS::LOG, "bad accuracy of %s (valid=%f; calc=%f)\n", string(ERROR_PREFIXES[i]+errName).c_str(), *validIt, *calcIt );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_stereomatching.cpp:728:            ts->printf( cvtest::TS::LOG, "bad accuracy of %s (valid=%d; calc=%d)\n", ROI_PREFIXES[i].c_str(), compare[i][1], compare[i][0] );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:334:        ts->printf( cvtest::TS::LOG, "Could not open file with list of test files: %s\n", filename.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:355:            ts->printf( cvtest::TS::LOG,
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:370:            ts->printf( cvtest::TS::LOG, "Image size in test file is incorrect\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:381:            ts->printf( cvtest::TS::LOG, "Pattern size in test file is incorrect\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:394:            ts->printf( cvtest::TS::LOG, "Number of images in test file is incorrect\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:658:                printf("rot mats for frame #%d are very different\n", i);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:703:            ts->printf( cvtest::TS::LOG,
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:710:            ts->printf( cvtest::TS::LOG,
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:917:        ts->printf( cvtest::TS::LOG, "bad fovx (real=%f, good = %f\n", fovx, goodFovx );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:923:        ts->printf( cvtest::TS::LOG, "bad fovy (real=%f, good = %f\n", fovy, goodFovy );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:929:        ts->printf( cvtest::TS::LOG, "bad focalLength (real=%f, good = %f\n", focalLength, goodFocalLength );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:935:        ts->printf( cvtest::TS::LOG, "bad aspectRatio (real=%f, good = %f\n", aspectRatio, goodAspectRatio );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:941:        ts->printf( cvtest::TS::LOG, "bad principalPoint\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1098:            ts->printf( cvtest::TS::LOG, "bad image point\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1121:        ts->printf( cvtest::TS::LOG, "bad dpdrot: too big difference = %g\n", err );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1138:        ts->printf( cvtest::TS::LOG, "bad dpdtvec\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1161:        ts->printf( cvtest::TS::LOG, "bad dpdf\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1182:        ts->printf( cvtest::TS::LOG, "bad dpdc\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1201:        ts->printf( cvtest::TS::LOG, "bad dpddist\n" );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1314:            ts->printf(cvtest::TS::LOG, "Test #%d. The point (%g, %g) was mapped to (%g, %g) which is out of image\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1327:            ts->printf(cvtest::TS::LOG, "Test #%d. The ROI=(%d, %d, %d, %d) is outside of the imge rectangle\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1334:            ts->printf(cvtest::TS::LOG, "Test #%d. The ratio of black pixels inside the valid ROI (~%g%%) is too large\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1361:            ts->printf( cvtest::TS::LOG, "The file %s can not be opened or has invalid content\n", filepath.c_str() );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1384:            ts->printf( cvtest::TS::LOG, "The number of images is 0 or an odd number in the case #%d\n", testcase );
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1403:                ts->printf( cvtest::TS::LOG, "Can not load images %s and %s, testcase %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1413:                ts->printf( cvtest::TS::LOG, "The function could not detect boards (%d x %d) on the images %s and %s, testcase %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1442:            ts->printf( cvtest::TS::LOG, "The average reprojection error is too big (=%g), testcase %d\n", err, testcase);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1457:            ts->printf( cvtest::TS::LOG, "The computed (by rectify) R1 and R2 are not orthogonal,"
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1489:            ts->printf( cvtest::TS::LOG, "A point after rectification is reprojected behind the camera, testcase %d\n", testcase);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1550:            ts->printf( cvtest::TS::LOG, "Points reprojected with a matrix Q and points reconstructed by triangulation are different (tolerance=%g, failed=%d), testcase %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1576:                ts->printf( cvtest::TS::LOG, "Epipolar constraint is violated after correctMatches, testcase %d\n", testcase);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1630:                    ts->printf( cvtest::TS::LOG, "The distance between %s coordinates is too big(=%g) (used calibrated stereo), testcase %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1637:                    ts->printf( cvtest::TS::LOG, "The distance between %s coordinates is too big(=%g) (used uncalibrated stereo), testcase %d\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_cameracalibration.cpp:1645:        ts->printf( cvtest::TS::LOG, "Testcase %d. Max distance (calibrated) =%g\n"
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_homography.cpp:638:    printf("ninliers: %d, inliers err: %.2g\n", ninliers, err);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_homography.cpp:704:    printf("nfeatures1 = %d, nfeatures2=%d, matches=%d, ninliers(RANSAC)=%d, "
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_homography.cpp:728:    printf("npoints = %d\n", npoints);  // npoints = 2
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_reproject_image_to_3d.cpp:151:                    ts->printf(cvtest::TS::LOG, "Missing values are handled improperly\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/test/test_reproject_image_to_3d.cpp:160:                        ts->printf(cvtest::TS::LOG, "case %d. too big error at (%d, %d): %g vs expected %g: res = (%g, %g, %g, w=%g) vs pixel_out = (%g, %g, %g)\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/include/opencv2/calib3d.hpp:354:by its last element, e.g. for a 3D homogeneous vector one gets its 2D cartesian counterpart by:
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/calibinit.cpp:444:        // printf("iBrightMax = %d\n", iBrightMax);
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:119:            printf("************************************************************************************\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:120:            printf("\titr\tnfJ\t\tSUM(r^2)\t\tx\t\tdx\t\tl\t\tlc\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:121:            printf("************************************************************************************\n");
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/levmarq.cpp:180:                printf("%c%10d %10d %15.4e %16.4e %17.4e %16.4e %17.4e\n",
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/calib3d/src/rho.cpp:2108:        /*printf("Lambda: %12.6f  S: %12.6f  newS: %12.6f  Gain: %12.6f\n",

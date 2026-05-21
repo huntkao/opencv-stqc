@@ -1,0 +1,436 @@
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/perf/perf_precomp.hpp:7:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/perf/perf_precomp.hpp:8:information:missingInclude:Include file: "opencv2/imgcodecs.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/precomp.hpp:45:information:missingInclude:Include file: "opencv2/imgcodecs.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/precomp.hpp:46:information:missingInclude:Include file: "opencv2/imgcodecs/legacy/constants_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/precomp.hpp:48:information:missingInclude:Include file: "opencv2/core/utility.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/precomp.hpp:49:information:missingInclude:Include file: "opencv2/core/private.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/precomp.hpp:51:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:78:style:virtualCallInConstructor:Virtual function 'close' is called from destructor '~RBaseStream()' at line 89. Dynamic binding is not used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:96:style:virtualCallInConstructor:Virtual function 'release' is called from destructor '~RBaseStream()' at line 90. Dynamic binding is not used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:135:style:virtualCallInConstructor:Virtual function 'close' is called from destructor '~WBaseStream()' at line 359. Dynamic binding is not used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:151:style:virtualCallInConstructor:Virtual function 'release' is called from destructor '~WBaseStream()' at line 360. Dynamic binding is not used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:303:warning:duplInheritedMember:The class 'RMByteStream' defines member function with name 'getWord' also defined in its parent class 'RLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:322:warning:duplInheritedMember:The class 'RMByteStream' defines member function with name 'getDWord' also defined in its parent class 'RLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:551:warning:duplInheritedMember:The class 'WMByteStream' defines member function with name 'putWord' also defined in its parent class 'WLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:571:warning:duplInheritedMember:The class 'WMByteStream' defines member function with name 'putDWord' also defined in its parent class 'WLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:106:style:missingOverride:The destructor '~RLByteStream' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:119:style:missingOverride:The destructor '~RMByteStream' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:161:style:missingOverride:The destructor '~WLByteStream' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:175:style:missingOverride:The destructor '~WMByteStream' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.hpp:138:style:knownConditionTrueFalse:Return value '(((const int*)"\x00\x01\x02\x03\x04\x05\x06\x07")[0]&255)!=0' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:54:style:knownConditionTrueFalse:Return value '(((const int*)"\x00\x01\x02\x03\x04\x05\x06\x07")[0]&255)!=0' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:230:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:476:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.hpp:138:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:54:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:222:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:198:style:constVariablePointer:Variable 'old' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:121:warning:duplInheritedMember:The class 'RMByteStream' defines member function with name 'getWord' also defined in its parent class 'RLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:122:warning:duplInheritedMember:The class 'RMByteStream' defines member function with name 'getDWord' also defined in its parent class 'RLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:176:warning:duplInheritedMember:The class 'WMByteStream' defines member function with name 'putWord' also defined in its parent class 'WLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:177:warning:duplInheritedMember:The class 'WMByteStream' defines member function with name 'putDWord' also defined in its parent class 'WLByteStream'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:53:warning:uninitMemberVar:Member variable 'BmpDecoder::m_palette' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:66:style:missingOverride:The destructor '~BmpDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:68:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:69:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:72:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:96:style:missingOverride:The destructor '~BmpEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:98:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.hpp:100:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:291:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:400:style:duplicateExpression:Same expression on both sides of '-' because 'y' and 'prev_y' represent the same value.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:286:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:529:style:constVariable:Variable 'zeropad' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_bmp.cpp:209:warning:incorrectStringBooleanError:Conversion of string literal "BMP reader implementation doesn't support large images >= 1Gb" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:88:performance:useInitializationList:Variable 'm_type' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:88:warning:duplInheritedMember:The class 'ExrDecoder' defines member variable with name 'm_type' also defined in its parent class 'BaseImageDecoder'.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:71:style:missingOverride:The destructor '~ExrDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:73:style:missingOverride:The function 'type' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:74:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:75:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:78:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:110:style:missingOverride:The destructor '~ExrEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:112:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:113:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.hpp:114:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:427:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:207:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:328:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:341:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:345:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:350:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:354:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:362:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:407:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:409:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:429:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:449:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:451:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:475:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:476:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:477:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:492:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:494:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:496:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:517:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:526:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:529:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:531:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:535:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:537:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:621:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:627:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:341:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:345:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:350:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:354:portability:invalidPointerCast:Casting between signed char * and float * which have an incompatible binary data representation.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:429:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:475:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:476:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:477:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:492:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:494:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:496:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:526:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:529:portability:invalidPointerCast:Casting from float * to signed int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:531:portability:invalidPointerCast:Casting from float * to signed int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:535:portability:invalidPointerCast:Casting from float * to unsigned int * is not portable due to different binary data representations on different platforms.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:529:style:constVariablePointer:Variable 'si' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_exr.cpp:535:style:constVariablePointer:Variable 'ui' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:44:information:missingInclude:Include file: "cvconfig.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:138:warning:uninitMemberVar:Member variable 'GdalDecoder::hasColorTable' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.hpp:118:style:missingOverride:The destructor '~GdalDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.hpp:123:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.hpp:128:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.hpp:138:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.hpp:147:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:322:warning:nullPointerRedundantCheck:Either the condition 'gdalColorTable==NULL' is redundant or there is possible null pointer dereference: gdalColorTable.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:460:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:380:style:variableScope:The scope of the variable 'nRows' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:380:style:variableScope:The scope of the variable 'nCols' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdal.cpp:374:style:constVariablePointer:Variable 'gdalColorTable' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.hpp:46:information:missingInclude:Include file: "cvconfig.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.hpp:60:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.hpp:61:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.hpp:62:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.hpp:63:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_gdcm.cpp:186:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.cpp:55:performance:useInitializationList:Variable 'm_signature_alt' is assigned in constructor body. Consider performing initialization in initialization list.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:64:style:missingOverride:The destructor '~HdrDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:65:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:66:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:67:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:68:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:69:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:80:style:missingOverride:The destructor '~HdrEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:81:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:82:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_hdr.hpp:83:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.cpp:75:information:missingInclude:Include file: "jpeglib.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.cpp:113:error:unknownMacro:There is an unknown macro here somewhere. Configuration is required. If METHODDEF is a macro then please configure it.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:52:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:58:style:missingOverride:The destructor '~Jpeg2KDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:60:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:61:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:63:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:80:style:missingOverride:The destructor '~Jpeg2KEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:82:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:83:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.hpp:84:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:114:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:135:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:142:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:224:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:225:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:363:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:364:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:429:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:430:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:574:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:590:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:616:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:326:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:373:style:variableScope:The scope of the variable 'y1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:439:style:variableScope:The scope of the variable 'y1' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:224:style:constVariablePointer:Variable 'stream' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:381:style:constVariablePointer:Variable 'pix_row' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:447:style:constVariablePointer:Variable 'pix_row' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:162:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:163:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:184:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:185:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:186:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:187:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000.cpp:188:warning:incorrectStringBooleanError:Conversion of string literal "not supported" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp:12:information:missingInclude:Include file: "opencv2/core/utils/logger.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp:87:error:returnDanglingLifetime:Returning object that will be invalid when returning.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:70:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:71:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:72:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:90:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:91:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.hpp:92:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp:501:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg2000_openjpeg.cpp:651:warning:incorrectStringBooleanError:Conversion of string literal "OpenJPEG2000: missing component data (unsupported / broken input)" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:69:style:missingOverride:The destructor '~PAMDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:71:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:72:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:74:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:75:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:76:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:91:style:missingOverride:The destructor '~PAMEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:93:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:94:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.hpp:96:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:532:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:576:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:705:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:134:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:139:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:149:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:154:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:177:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:178:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:198:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:199:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:591:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:376:style:variableScope:The scope of the variable 'value' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:377:style:variableScope:The scope of the variable 'byte' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:500:style:variableScope:The scope of the variable 'imp_stride' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:661:style:variableScope:The scope of the variable 'x' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:661:style:variableScope:The scope of the variable 'y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:178:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pam.cpp:199:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:19:style:missingOverride:The destructor '~PFMDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:21:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:22:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:25:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:26:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:27:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:42:style:missingOverride:The destructor '~PFMEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:44:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:45:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pfm.hpp:47:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:59:style:missingOverride:The destructor '~PngDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:61:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:62:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:65:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:85:style:missingOverride:The destructor '~PngEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:87:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:88:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.hpp:90:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:243:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:422:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:130:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:327:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:439:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:344:style:variableScope:The scope of the variable 'y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_png.cpp:322:style:constParameterCallback:Parameter 'src' can be declared as pointer to const. However it seems that 'writeDataToBuf' is a callback function, if 'src' is declared with const you might also need to cast function pointer(s).
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:103:warning:uninitMemberVar:Member variable 'PxMDecoder::m_palette' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:90:style:noExplicitConstructor:Class 'PxMEncoder' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:67:style:missingOverride:The destructor '~PxMDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:69:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:70:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:73:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:74:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:75:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:91:style:missingOverride:The destructor '~PxMEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:93:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:94:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.hpp:96:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:182:style:knownConditionTrueFalse:Condition 'm_maxval<(1<<16)' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:302:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:528:style:knownConditionTrueFalse:Condition '!isBigEndian()' is always true
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:296:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:317:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:331:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:346:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:351:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:520:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:521:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:523:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:524:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:540:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:577:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:579:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:581:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:602:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:327:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:331:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_pxm.cpp:92:warning:incorrectStringBooleanError:Conversion of string literal "PXM: ReadNumber(): result is too large" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.cpp:55:warning:uninitMemberVar:Member variable 'SunRasterDecoder::m_palette' is not initialized in the constructor.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:74:style:missingOverride:The destructor '~SunRasterDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:76:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:77:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:80:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:98:style:missingOverride:The destructor '~SunRasterEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:100:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.hpp:102:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.cpp:407:style:variableScope:The scope of the variable 'y' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_sunras.cpp:204:style:constVariablePointer:Variable 'line_end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:58:information:missingInclude:Include file: "tiff.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:59:information:missingInclude:Include file: "tiffio.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:713:style:noExplicitConstructor:Class 'TiffEncoderBufHelper' has a constructor with 1 argument that is not explicit.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:97:style:missingOverride:The destructor '~TiffDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:99:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:100:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:102:style:missingOverride:The function 'nextPage' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:104:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:105:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:106:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:124:style:missingOverride:The destructor '~TiffEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:126:style:missingOverride:The function 'isFormatSupported' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:128:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:130:style:missingOverride:The function 'writemulti' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.hpp:132:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:855:style:knownConditionTrueFalse:Condition '!write_32FC3_SGILOG(img,tif)' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:84:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:418:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:948:style:cstyleCast:C-style reference casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:954:style:cstyleCast:C-style reference casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:975:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:507:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:527:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:531:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:569:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:573:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:221:style:constVariablePointer:Variable 'helper' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:733:style:constParameterCallback:Parameter 'buffer' can be declared as pointer to const. However it seems that 'write' is a callback function, if 'buffer' is declared with const you might also need to cast function pointer(s).
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:491:warning:incorrectStringBooleanError:Conversion of string literal "TIFF tile size is too large: >= 1Gb" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:660:warning:incorrectStringBooleanError:Conversion of string literal "OpenCV TIFF: unsupported depth" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:55:information:missingInclude:Include file: "opencv2/imgproc.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:60:style:missingOverride:The destructor '~WebPDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:62:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:63:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:65:style:missingOverride:The function 'signatureLength' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:66:style:missingOverride:The function 'checkSignature' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:68:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:81:style:missingOverride:The destructor '~WebPEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:83:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.hpp:85:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:88:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:116:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:160:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:181:style:constVariablePointer:Variable 'res_ptr' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:112:warning:incorrectStringBooleanError:Conversion of string literal "File stream error" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:117:warning:incorrectStringBooleanError:Conversion of string literal "Can't read WEBP_HEADER_SIZE bytes" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:158:warning:incorrectStringBooleanError:Conversion of string literal "File stream error" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_webp.cpp:161:warning:incorrectStringBooleanError:Conversion of string literal "Can't read file data" to bool always evaluates to true.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:0:information:toomanyconfigs:Too many #ifdef configurations - cppcheck only checks 12 of 17 configurations. Use --force to check all configurations.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:805:error:doubleFree:Resource handle 'f' freed twice.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:970:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:971:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:973:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:974:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:975:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:242:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:274:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:61:style:missingOverride:The destructor '~JpegDecoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:63:style:missingOverride:The function 'readData' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:64:style:missingOverride:The function 'readHeader' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:67:style:missingOverride:The function 'newDecoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:84:style:missingOverride:The destructor '~JpegEncoder' overrides a destructor in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:86:style:missingOverride:The function 'write' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_jpeg.hpp:87:style:missingOverride:The function 'newEncoder' overrides a function in a base class but is not marked with a 'override' specifier.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:0:information:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:89:error:missingReturn:Found an exit path from function with non-void return type that has missing return statement
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:415:style:knownConditionTrueFalse:Condition 'count==0' is always false
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:333:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:398:style:cstyleCast:C-style pointer casting
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:133:style:variableScope:The scope of the variable 'f' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:175:style:variableScope:The scope of the variable 'i' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:274:style:variableScope:The scope of the variable 'beg_run' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:274:style:variableScope:The scope of the variable 'run_count' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:274:style:variableScope:The scope of the variable 'old_run_count' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:372:style:variableScope:The scope of the variable 'ptr' can be reduced.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:131:style:constParameter:Parameter 'rgbe' can be declared as const array
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:146:style:constParameterPointer:Parameter 'info' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:271:style:constParameterPointer:Parameter 'data' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/rgbe.cpp:372:style:constVariablePointer:Variable 'ptr_end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:274:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:291:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:308:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:309:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:310:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:326:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:327:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:328:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:382:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:432:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:485:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:488:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:511:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:512:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:517:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:522:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:560:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:561:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:562:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:563:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:564:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:565:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:566:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:567:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:574:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:590:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:591:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:592:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:593:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:594:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:595:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:596:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:597:warning:dangerousTypeCast:Potentially invalid type conversion in old-style C cast, clarify/fix with C++ cast
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:401:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:423:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:455:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:480:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:480:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:482:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:493:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:493:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:504:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:504:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:528:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:528:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:551:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:551:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:553:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:581:style:constParameterPointer:Parameter 'indices' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:581:style:constParameterPointer:Parameter 'palette' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:583:style:constVariablePointer:Variable 'end' can be declared as pointer to const
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_precomp.hpp:7:information:missingInclude:Include file: "opencv2/ts.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_precomp.hpp:8:information:missingInclude:Include file: "opencv2/imgcodecs.hpp" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_precomp.hpp:9:information:missingInclude:Include file: "opencv2/imgproc/imgproc_c.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_grfmt.cpp:139:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_jpeg.cpp:99:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_png.cpp:24:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_read_write.cpp:90:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_tiff.cpp:13:information:missingInclude:Include file: "tiff.h" not found.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_tiff.cpp:49:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_webp.cpp:59:error:syntaxError:syntax error
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.cpp:52:style:unusedFunction:The function 'bsIsBigEndian' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/bitstrm.hpp:180:style:unusedFunction:The function 'BSWAP' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/grfmt_tiff.cpp:699:style:unusedFunction:The function 'writeTag' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:667:style:unusedFunction:The function 'imreadmulti' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:748:style:unusedFunction:The function 'imwrite' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:895:style:unusedFunction:The function 'imdecode' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:928:style:unusedFunction:The function 'imencode' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:981:style:unusedFunction:The function 'haveImageReader' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/loadsave.cpp:987:style:unusedFunction:The function 'haveImageWriter' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:122:style:unusedFunction:The function 'icvCvt_Gray2BGR_8u_C1C3R' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:336:style:unusedFunction:The function 'icvCvt_CMYK2BGR_8u_C4C3R' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/src/utils.cpp:356:style:unusedFunction:The function 'icvCvt_CMYK2Gray_8u_C4C1R' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_common.cpp:45:style:unusedFunction:The function 'generateTestImageGrayscale' is never used.
+/Users/huntkao/Project/ivot/opencv-stqc/src/modules/imgcodecs/test/test_precomp.hpp:14:style:unusedFunction:The function 'PrintTo' is never used.
+nofile:0:information:checkersReport:Active checkers: There was critical errors (use --checkers-report=<filename> to see details)
